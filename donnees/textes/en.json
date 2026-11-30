@@ -9,7 +9,7 @@
     "retourHaut": "Back to top",
     "maquette": "Mock-up: forms are simulated and nothing is sent.",
     "evitement": "Skip to content",
-    "mentionIa": "AI-generated illustration",
+    "mentionIa": "AI illustration",
     "pause": "Pause",
     "lecture": "Play",
     "introLigne": "From strategy to experience",
@@ -31,7 +31,9 @@
     "finTitre": "Ready to build what grows your business?",
     "finTexte": "You have a program, an experience or a brand idea you haven’t launched yet, or a sense that your organization needs to change direction. Let’s talk about it.",
     "finBouton": "Let’s talk",
-    "finEcrire": "Or write to"
+    "finEcrire": "Or write to",
+    "noteIa": "Images marked “AI illustration” were generated with AI.",
+    "preuve": "Shortlisted · WXO World Experience Awards 2026"
   },
   "pages": {
     "accueil": {
@@ -136,7 +138,8 @@
       "surtitre": "What we do",
       "titre": "From the first idea to lasting impact.",
       "texte": "Organizations come to us with an idea, a challenge or a goal. We help them assess the opportunity, shape the strategy and turn it into a program or experience people engage with, then measure what it changes.",
-      "bouton": "Not sure which fits? Let’s talk"
+      "bouton": "Not sure which fits? Let’s talk",
+      "glisser": "Swipe to see the three offers."
     },
     "mots": {
       "a": "From strategy",
@@ -152,13 +155,17 @@
       "surtitre": "Selected work",
       "titre": "Work that moves people and businesses forward.",
       "lire": "Read the case",
-      "tout": "See all six projects"
+      "tout": "See all six projects",
+      "onglets": "Show the projects for an audience",
+      "tous": "All audiences",
+      "tousAccroche": "Six projects across education, corporate learning, EdTech and leadership."
     },
     "methode": {
       "surtitre": "How it works",
       "titre": "The Stardust Immersive™ Framework",
       "texte": "Five steps, from a scattered idea to an experience that holds together, and keeps improving.",
-      "region": "The five steps of the framework"
+      "region": "The five steps of the framework",
+      "aide": "Select a step to see its shape."
     },
     "science": {
       "surtitre": "The science behind the experience",
@@ -183,7 +190,23 @@
       "e2": "Opera singer",
       "e2t": "An international career on stage",
       "e3": "Learning designer",
-      "e3t": "Psychology, education, strategy"
+      "e3t": "Psychology, education, strategy",
+      "temoignages": "In their words"
+    },
+    "fit": {
+      "surtitre": "Find your fit",
+      "titre": "Not sure where to start? Two clicks.",
+      "q1": "Who is it for?",
+      "q2": "Where are you today?",
+      "advise": "An idea to explore",
+      "design": "A program to design",
+      "implement": "Something to launch or measure",
+      "vide": "Pick an audience and a starting point: the dust will show you where we would begin.",
+      "commencer": "Start with",
+      "proche": "Closest project",
+      "bouton": "Start with this",
+      "parler": "Let’s talk",
+      "region": "Find your fit: a two-question guide to our offer"
     }
   },
   "work": {
@@ -202,7 +225,13 @@
     "compte": "{n} projects",
     "publicsTitre": "Three audiences",
     "publicsTexte": "Our work spans EdTech, corporate leadership, early childhood curricula and immersive brand experiences. The approach stays the same: strategic design grounded in how people learn, change and grow.",
-    "publicsH2": "One approach, three audiences."
+    "publicsH2": "One approach, three audiences.",
+    "chiffres": "Stardust Immersive in figures",
+    "c1": "projects in this portfolio",
+    "c2": "audiences, one method",
+    "c3": "worldwide · WXO 2026 shortlist",
+    "c3p": "Top ",
+    "c4": "offices: New York and Paris"
   },
   "publics": {
     "education": {
@@ -338,7 +367,7 @@
       "suivant": "Continue",
       "envoyer": "Send (simulated)",
       "merci": "Thank you, your request is ready.",
-      "simule": "Simulated request: nothing has been sent. On the final site, it will reach Stardust Immersive.",
+      "simule": "Simulated request: nothing has been sent. On the final site, it would reach Anna directly, and she would reply to you personally.",
       "recommencer": "New request"
     },
     "suite": {
@@ -357,7 +386,8 @@
       "et": "Eastern Time",
       "cet": "Central European Time"
     },
-    "commencer": "Start your request"
+    "commencer": "Start your request",
+    "anna": "You’ll talk to Anna directly."
   },
   "introuvable": {
     "titre": "This page drifted out of orbit.",
@@ -365,5 +395,23 @@
     "retour": "Back to home",
     "travaux": "See our work",
     "alt": "A glass sphere on an empty floor with a trail of glittering dust"
+  },
+  "fin": {
+    "accueil": {
+      "titre": "Ready to build what grows your business?",
+      "texte": "You have a program, an experience or a brand idea you haven’t launched yet, or a sense that your organization needs to change direction. Let’s talk about it."
+    },
+    "work": {
+      "titre": "Your project could be the next one here.",
+      "texte": "Six projects, three audiences, one method. Tell us what you have in mind, and we will show you where we would start."
+    },
+    "cas": {
+      "titre": "Want to build something like {client}?",
+      "texte": "Tell us about your audience and your goal. We will start where {client} started: with Discovery."
+    },
+    "about": {
+      "titre": "Let’s bring structure and imagination to your next idea.",
+      "texte": "Tell us what you have in mind. The first conversation is where every project starts."
+    }
   }
 }

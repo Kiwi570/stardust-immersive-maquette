@@ -109,7 +109,7 @@ function pied(c) {
     <div>
       <p class="pied-titre">${c.t('commun.piedContact')}</p>
       <ul>
-        <li><a href="mailto:${ct.email}">${ct.email}</a></li>
+        <li><a href="mailto:${ct.email}">${ct.email.split('@')[0]}@<wbr>${ct.email.split('@')[1]}</a></li>
         <li><a href="${ct.linkedin}" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (${c.s('commun.nouvelOnglet')})</span></a></li>
         <li><a href="${ct.fondatrice}" target="_blank" rel="noopener">${c.t('commun.fondee')}<span class="visuellement-cache"> (${c.s('commun.nouvelOnglet')})</span></a></li>
       </ul>
@@ -123,32 +123,38 @@ function pied(c) {
       </ul>
     </div>
   </div>
-  <div class="conteneur pied-bas"><p>${c.t('commun.maquette')}</p><p>${c.t('commun.droits')}</p></div>
+  <div class="conteneur pied-bas"><p>${c.t('commun.maquette')} ${c.t('commun.noteIa')}</p><p>${c.t('commun.droits')}</p></div>
 </footer>`;
 }
 
 function barre(c) {
+  /* Pas de barre sur Contact : elle renverrait vers la page où l'on est déjà. Ailleurs, elle reste cachée tant que
+     l'ouverture de la page (data-masque-barre) est à l'écran : le premier écran a déjà ses boutons. */
+  if (c.page.cle === 'contact') return '';
   return html`<div data-barre-fixe>
   <a class="bouton bouton--contour" href="mailto:${c.site.contact.email}">${c.t('commun.email')}</a>
   <a class="bouton" href="${c.url('contact')}" data-libelle="${c.libelle('contact')}">${c.t('commun.actionEntete')}</a>
 </div>`;
 }
 
-/* Appel final commun à toutes les pages (sauf contact et 404) : la poussière converge vers le bouton (effet « rassemblement »). */
-export function appelFinal(c, { params = '' } = {}) {
+/* Appel final, adapté à chaque type de page (accueil, work, cas, about) : la poussière converge vers le bouton
+   (effet « rassemblement ») ; une preuve courte rappelle le prix WXO sous le bouton. */
+export function appelFinal(c, { params = '', type = 'accueil', vars = {} } = {}) {
+  const remplir = (s) => s.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '');
+  const titre = remplir(c.s(`fin.${type}.titre`)), texte = remplir(c.s(`fin.${type}.texte`));
   return html`<section class="appel" id="appel" data-effet="rassemblement">
   <canvas class="appel-canvas" data-poussiere="rassemblement" aria-hidden="true"></canvas>
   <div class="conteneur appel-contenu">
-    <h2 class="appel-titre" data-anime="lignes">${c.t('commun.finTitre')}</h2>
-    <p class="appel-texte" data-anime>${c.t('commun.finTexte')}</p>
+    <h2 class="appel-titre" data-anime="lignes">${titre}</h2>
+    <p class="appel-texte" data-anime>${texte}</p>
     <p class="appel-actions" data-anime>
       <a class="bouton bouton--grand" href="${c.url('contact', '', params)}" data-libelle="${c.libelle('contact')}" data-survol="magnetique" data-cible-poussiere>${c.t('commun.finBouton')}</a>
       <span class="appel-email">${c.t('commun.finEcrire')} <a href="mailto:${c.site.contact.email}">${c.site.contact.email}</a></span>
     </p>
+    <p class="appel-preuve" data-anime><span class="etoile" aria-hidden="true"></span>${c.t('commun.preuve')}</p>
   </div>
 </section>`;
 }
-
 /* Voile : forme « vague » (donnees/site.json), nuit d'encre, la sphère du logo et le nom de la page d'arrivée. */
 const FORMES_VOILE = ['glisse', 'iris', 'vague', 'rideau'];
 function voile(c) {

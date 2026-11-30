@@ -95,6 +95,45 @@
    "effetsRetires": [],
    "grilleDispenses": {},
    "notes": "Images du site reçues à 13:52 pendant l'analyse. Rapide accueil : 14 échecs (images de partage, contraste des étapes, flash au retour) ; rapide pages : 43 échecs corrigés avant le standard."
+  },
+  {
+   "version": 2,
+   "skill": "v11.1.1",
+   "perimetre": [
+    "accueil",
+    "work",
+    "cas (6 pages, un modèle)",
+    "about",
+    "contact",
+    "404"
+   ],
+   "etapes": [
+    {
+     "etape": "audit UX et design complet (document)",
+     "budget": 40,
+     "debut": "2026-11-30T12:40:00+01:00",
+     "fin": "2026-11-30T14:24:00+01:00"
+    },
+    {
+     "etape": "construction v2 : plan d'amélioration en trois lots",
+     "budget": 120,
+     "debut": "2026-11-30T14:25:00+01:00",
+     "fin": "2026-11-30T14:41:00+01:00"
+    },
+    {
+     "etape": "audit standard, passe des formats, corrections (trois tours)",
+     "budget": 40,
+     "debut": "2026-11-30T14:41:00+01:00",
+     "fin": "2026-11-30T16:28:00+01:00"
+    },
+    {
+     "etape": "livraison",
+     "budget": 5,
+     "debut": "2026-11-30T16:28:00+01:00",
+     "fin": "2026-11-30T16:32:38+01:00"
+    }
+   ],
+   "attentes": []
   }
  ]
 }

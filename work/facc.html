@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-v="1" data-page="cas" data-curseur>
+<html lang="en" data-v="2" data-page="cas" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/modules.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/modules.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F6F3EE">
 <link rel="icon" href="/assets/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -110,28 +110,32 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="menu-pied"><span class="menu-villes">New York | Paris</span><span class="email-texte">anna@stardustimmersive.io</span></p>
 </div>
 <main id="contenu" tabindex="-1">
-<section class="cas-tete sombre" id="debut">
+<section class="cas-tete sombre" id="debut" data-masque-barre>
   <div class="conteneur cas-tete-grille">
-    <div class="cas-tete-texte">
+    <div class="cas-tete-titre" data-iris-centre>
       <p class="fil masque-ecran-tres-bas" data-anime="gsap"><a href="/work" data-libelle="Our work">All projects</a> <span aria-hidden="true">/</span> <span>FACC New York</span></p>
       <h1 class="titre-ouverture cas-titre" data-anime="gsap"><span class="ligne-masque"><span class="ligne">A new perspective on leadership</span></span></h1>
+    </div>
+    <div class="cas-tete-texte">
       <p class="cas-sous masque-ecran-bas" data-anime="gsap">Reinventing leadership training for entrepreneurs and executives.</p>
       <p class="cas-resultat" data-info-cle data-anime="gsap"><span class="etoile" aria-hidden="true"></span>Participants left with tools they could use the next day.</p>
       <p class="cas-actions" data-anime="gsap"><a href="/contact?projet=facc" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Start a similar project</a></p>
     </div>
-    <figure class="media cas-media" data-grok data-iris-centre data-fx="parallaxe" data-fx-force="6" style="--cadrage:47% 45%;aspect-ratio:4 / 3;--cadrage-mobile:50% 45%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAGAABAQADAAAAAAAAAAAAAAAAAAUBAgP/xAAjEAACAgIABQUAAAAAAAAAAAAAAQIDBAYFERIhMRUiMjOB/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABkRAQEAAwEAAAAAAAAAAAAAAAABESFBUf/aAAwDAQACEQMRAD8AobJd6bixyKYJz6yMtwzOn6a2d9j4rh8TxFTTfFSUufcgwxKFH3ZlSY5PVXai9mvusSlTBc2CRKmqq1NZEJrz2BpMJqfH5fhqwB8QxHwwAKB//9k=);background-size:cover;background-position:47% 45%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cas-facc-mobile-640.webp 640w, /assets/images/grok/cas-facc-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 46vw">
-    <img src="/assets/images/grok/cas-facc-1280.webp" srcset="/assets/images/grok/cas-facc-640.webp 640w, /assets/images/grok/cas-facc-960.webp 960w, /assets/images/grok/cas-facc-1280.webp 1280w, /assets/images/grok/cas-facc-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 46vw" alt="An empty small stage with a single microphone stand in a pool of warm light" width="1280" height="960" fetchpriority="high" loading="eager" decoding="async">
-  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+  </div>
+  <div class="cas-bande-cadre">
+    <figure class="media cas-bande" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:47% 45%;--cadrage-mobile:50% 45%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAGAABAQADAAAAAAAAAAAAAAAAAAUBAgP/xAAjEAACAgIABQUAAAAAAAAAAAAAAQIDBAYFERIhMRUiMjOB/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABkRAQEAAwEAAAAAAAAAAAAAAAABESFBUf/aAAwDAQACEQMRAD8AobJd6bixyKYJz6yMtwzOn6a2d9j4rh8TxFTTfFSUufcgwxKFH3ZlSY5PVXai9mvusSlTBc2CRKmqq1NZEJrz2BpMJqfH5fhqwB8QxHwwAKB//9k=);background-size:cover;background-position:47% 45%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cas-facc-mobile-640.webp 640w, /assets/images/grok/cas-facc-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 92vw">
+    <img src="/assets/images/grok/cas-facc-1280.webp" srcset="/assets/images/grok/cas-facc-640.webp 640w, /assets/images/grok/cas-facc-960.webp 960w, /assets/images/grok/cas-facc-1280.webp 1280w, /assets/images/grok/cas-facc-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 92vw" alt="An empty small stage with a single microphone stand in a pool of warm light" width="1280" height="960" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia" data-mention>AI illustration</figcaption>
 </figure>
   </div>
+</section>
+<section class="cas-enjeux" id="context">
   <dl class="conteneur cas-fiche" data-anime="cascade">
     <div><dt>Client</dt><dd>The French-American Chamber of Commerce – New York, a long-established bilingual business network connecting French and American executives across industries.</dd></div>
     <div><dt>Audience</dt><dd>French entrepreneurs and executives based in New York City.</dd></div>
     <div><dt>Our role</dt><dd>Workshop design and facilitation.</dd></div>
   </dl>
-</section>
-<section class="cas-enjeux" id="context">
   <div class="conteneur cas-enjeux-grille">
     <div class="enjeu" data-anime>
       <p class="surtitre"><span class="puce-num">01</span>The context</p>
@@ -145,27 +149,31 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="cas-construit" id="what-we-built">
-  <div class="conteneur">
-    <div class="tete-section">
+  <div class="conteneur construit-grille">
+    <div>
       <p class="surtitre"><span class="puce-num">03</span>What we built</p>
       <p class="construit-texte" data-anime="mots">The Art of Charismatic Leadership, a workshop that teaches leadership presence as a physical and vocal practice rather than a lecture: posture and perception, voice placement and authority, language and timing to influence others. Stage performance techniques were adapted to business settings: investor pitches, difficult conversations and large-group presentations.</p>
     </div>
+    <aside class="construit-capacites" aria-labelledby="capacites-facc">
+      <h2 class="capacites-titre" id="capacites-facc">Capabilities</h2>
+      <ul class="capacites" data-anime="cascade"><li>Workshop Design &amp; Facilitation</li><li>Leadership Presence &amp; Voice Coaching</li><li>Experiential Learning</li><li>Public Speaking &amp; Performance Technique</li><li>Creative Writing</li></ul>
+      <p class="cas-publics"><a href="/work?public=organisations" class="etiquette" data-libelle="Our work">Professionals &amp; Organizations</a><a href="/work?public=communautes" class="etiquette" data-libelle="Our work">Brand &amp; Community Experiences</a></p>
+    </aside>
+  </div>
+  <div class="conteneur">
   </div>
 </section>
 <section class="cas-issue sombre" id="outcome">
   <div class="conteneur cas-issue-grille">
-    <div>
+    <div class="repere" data-effet="repere">
+      <canvas class="repere-canvas" data-poussiere="repere" aria-hidden="true"></canvas>
       <p class="surtitre"><span class="puce-num">04</span>The outcome</p>
+      <p class="repere-valeur" data-anime>Next day</p>
+      <p class="repere-texte" data-anime>tools participants could use right away</p>
+    </div>
+    <div class="issue-detail">
       <ul class="issue-liste" data-anime="cascade"><li>Strong participant feedback.</li><li>The workshop led directly to referrals and new client relationships.</li></ul>
     </div>
-    <div class="cas-orbite" data-visuel aria-hidden="true"><canvas data-poussiere="anneau"></canvas></div>
-  </div>
-</section>
-<section class="cas-capacites" id="capabilities">
-  <div class="conteneur">
-    <p class="surtitre"><span class="puce-num">05</span>Capabilities</p>
-    <ul class="capacites" data-anime="cascade"><li>Workshop Design &amp; Facilitation</li><li>Leadership Presence &amp; Voice Coaching</li><li>Experiential Learning</li><li>Public Speaking &amp; Performance Technique</li><li>Creative Writing</li></ul>
-    <p class="cas-publics"><a href="/work?public=organisations" class="etiquette" data-libelle="Our work">Professionals &amp; Organizations</a><a href="/work?public=communautes" class="etiquette" data-libelle="Our work">Brand &amp; Community Experiences</a></p>
   </div>
 </section>
 <section class="cas-suivant" id="next">
@@ -175,7 +183,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <figure class="media suivant-media" data-grok data-fx="zoom" style="--cadrage:47% 48%;aspect-ratio:16 / 9;--cadrage-mobile:50% 48%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUEBv/EACMQAAICAQMDBQAAAAAAAAAAAAECAAMEESExBRJxBiNRYYH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAGREAAwEBAQAAAAAAAAAAAAAAAAECIRES/9oADAMBAAIRAxEAPwCj6oopbER6W01bkSBl4JWtShOhG51muw5nV8ftUBAra8RbjCmkCzIbbnaXFyloeX0gDGsstNa6tqefiJWx6D7jVMWJG31ETvcLUrmnXY6qK9lA8CZ8ytDyin8iJixonZACY79oC+NoiIDP/9k=);background-size:cover;background-position:47% 48%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cas-leap-illustration-mobile-640.webp 640w, /assets/images/grok/cas-leap-illustration-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 40vw">
     <img src="/assets/images/grok/cas-leap-illustration-1280.webp" srcset="/assets/images/grok/cas-leap-illustration-640.webp 640w, /assets/images/grok/cas-leap-illustration-960.webp 960w, /assets/images/grok/cas-leap-illustration-1280.webp 1280w, /assets/images/grok/cas-leap-illustration-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 40vw" alt="" width="1280" height="960" loading="lazy" decoding="async">
-  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+  </picture><figcaption class="mention-ia" data-mention>AI illustration</figcaption>
 </figure>
     <span class="lien-fleche" aria-hidden="true">Enrollment doubled in under a year. <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
   </a>
@@ -183,12 +191,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="appel" id="appel" data-effet="rassemblement">
   <canvas class="appel-canvas" data-poussiere="rassemblement" aria-hidden="true"></canvas>
   <div class="conteneur appel-contenu">
-    <h2 class="appel-titre" data-anime="lignes">Ready to build what grows your business?</h2>
-    <p class="appel-texte" data-anime>You have a program, an experience or a brand idea you haven’t launched yet, or a sense that your organization needs to change direction. Let’s talk about it.</p>
+    <h2 class="appel-titre" data-anime="lignes">Want to build something like FACC New York?</h2>
+    <p class="appel-texte" data-anime>Tell us about your audience and your goal. We will start where FACC New York started: with Discovery.</p>
     <p class="appel-actions" data-anime>
       <a class="bouton bouton--grand" href="/contact?projet=facc" data-libelle="Contact" data-survol="magnetique" data-cible-poussiere>Let’s talk</a>
       <span class="appel-email">Or write to <a href="mailto:anna@stardustimmersive.io">anna@stardustimmersive.io</a></span>
     </p>
+    <p class="appel-preuve" data-anime><span class="etoile" aria-hidden="true"></span>Shortlisted · WXO World Experience Awards 2026</p>
   </div>
 </section>
 </main>
@@ -206,7 +215,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div>
       <p class="pied-titre">Contact</p>
       <ul>
-        <li><a href="mailto:anna@stardustimmersive.io">anna@stardustimmersive.io</a></li>
+        <li><a href="mailto:anna@stardustimmersive.io">anna@<wbr>stardustimmersive.io</a></li>
         <li><a href="https://www.linkedin.com/company/stardust-immersive" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
         <li><a href="https://www.annacley.com" target="_blank" rel="noopener">Founded by Anna Cley<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
       </ul>
@@ -220,7 +229,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </ul>
     </div>
   </div>
-  <div class="conteneur pied-bas"><p>Mock-up: forms are simulated and nothing is sent.</p><p>© 2026 Stardust Immersive LLC</p></div>
+  <div class="conteneur pied-bas"><p>Mock-up: forms are simulated and nothing is sent. Images marked “AI illustration” were generated with AI.</p><p>© 2026 Stardust Immersive LLC</p></div>
 </footer>
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="mailto:anna@stardustimmersive.io">Email</a>

@@ -24,12 +24,13 @@ export default (c) => {
       <p class="contact-intro" data-anime="gsap">${c.t('contact.texte')}</p>
       <p class="contact-actions" data-anime="gsap"><a class="bouton" href="#form" data-sans-transition data-action-principale data-commencer>${c.t('contact.commencer')}</a></p>
       <div class="contact-coord" data-anime="gsap">
+        <div class="contact-anna">${img(c, 'anna-cley', { alt: '', classe: 'contact-anna-photo', sizes: '56px', ratio: '1 / 1' })}<p>${c.t('contact.anna')}</p></div>
         <p class="contact-ecrire">${c.t('contact.ecrire')}</p>
         <p class="contact-email"><span class="email-texte" data-email>${c.site.contact.email}</span><button type="button" class="copier" data-copier="${c.site.contact.email}" data-libelle-copie="${c.s('commun.copie')}">${c.t('commun.copier')}</button></p>
         <p class="contact-villes">${c.t('contact.info')}</p>
         <p><a class="lien-souligne" href="${c.site.contact.linkedin}" target="_blank" rel="noopener">${c.t('contact.linkedin')}<span class="visuellement-cache"> (${c.s('commun.nouvelOnglet')})</span></a></p>
       </div>
-      ${img(c, 'grok/contact-studio', { priorite: true, classe: 'contact-media arche', sizes: '(max-width: 760px) 80vw, 30vw', ratio: '4 / 5', attrs: 'data-fx="parallaxe" data-fx-force="6"' })}
+      ${img(c, 'grok/contact-studio', { priorite: true, classe: 'contact-media arche', sizes: '(max-width: 760px) 80vw, 34vw', ratio: '4 / 5', attrs: 'data-fx="parallaxe" data-fx-force="6"' })}
     </div>
 
     <div class="fpe" data-module="formulaire-par-etapes" id="form" data-masque-barre>
@@ -58,11 +59,11 @@ export default (c) => {
             <legend class="fpe__legende"><h2 class="fpe__titre" tabindex="-1">${f('q2')}</h2></legend>
             <div class="fpe__grille">
               ${champ('prenom', 'text', 'prenom', 'given-name')}
-              ${champ('nom', 'text', 'nom', 'family-name')}
+              ${champ('nom', 'text', 'nom', 'family-name', false)}
               ${champ('email', 'email', 'email', 'email')}
-              ${champ('tel', 'tel', 'tel', 'tel')}
               ${champ('societe', 'text', 'societe', 'organization')}
-              ${champ('fonction', 'text', 'fonction', 'organization-title')}
+              ${champ('tel', 'tel', 'tel', 'tel', false)}
+              ${champ('fonction', 'text', 'fonction', 'organization-title', false)}
             </div>
           </fieldset>
           <fieldset class="fpe__etape" data-etape="${c.s('contact.form.etape3')}">

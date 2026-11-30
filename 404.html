@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-v="1" data-page="404" data-curseur>
+<html lang="en" data-v="2" data-page="404" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/modules.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/modules.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F6F3EE">
 <link rel="icon" href="/assets/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -110,7 +110,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="menu-pied"><span class="menu-villes">New York | Paris</span><span class="email-texte">anna@stardustimmersive.io</span></p>
 </div>
 <main id="contenu" tabindex="-1">
-<section class="introuvable" id="debut" data-effet="trainee">
+<section class="introuvable" id="debut" data-effet="trainee" data-masque-barre>
   <canvas class="introuvable-canvas" data-poussiere="trainee" aria-hidden="true"></canvas>
   <div class="conteneur introuvable-grille">
     <div>
@@ -122,7 +122,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <figure class="media introuvable-media arche" data-grok data-iris-centre style="--cadrage:78% 52%;aspect-ratio:4 / 5;--cadrage-mobile:59% 52%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAQABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABAABBv/EABwQAAICAwEBAAAAAAAAAAAAAAECAAMEERIhMf/EABYBAQEBAAAAAAAAAAAAAAAAAAIAAf/EABYRAQEBAAAAAAAAAAAAAAAAAAEAAv/aAAwDAQACEQMRAD8A6jOx0sYsPsPStfPLea+mMeypBrUMTWykMAQYZRMm2jrlXBlMsxcYnxZTdaWgC//Z);background-size:cover;background-position:78% 52%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/page-404-mobile-640.webp 640w, /assets/images/grok/page-404-mobile-1080.webp 1080w" sizes="(max-width: 760px) 80vw, 40vw">
     <img src="/assets/images/grok/page-404-1280.webp" srcset="/assets/images/grok/page-404-640.webp 640w, /assets/images/grok/page-404-1280.webp 1280w, /assets/images/grok/page-404-1920.webp 1920w" sizes="(max-width: 760px) 80vw, 40vw" alt="A glass sphere on an empty floor with a trail of glittering dust" width="1280" height="853" fetchpriority="high" loading="eager" decoding="async">
-  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+  </picture><figcaption class="mention-ia" data-mention>AI illustration</figcaption>
 </figure>
   </div>
 </section>
@@ -141,7 +141,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div>
       <p class="pied-titre">Contact</p>
       <ul>
-        <li><a href="mailto:anna@stardustimmersive.io">anna@stardustimmersive.io</a></li>
+        <li><a href="mailto:anna@stardustimmersive.io">anna@<wbr>stardustimmersive.io</a></li>
         <li><a href="https://www.linkedin.com/company/stardust-immersive" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
         <li><a href="https://www.annacley.com" target="_blank" rel="noopener">Founded by Anna Cley<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
       </ul>
@@ -155,7 +155,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </ul>
     </div>
   </div>
-  <div class="conteneur pied-bas"><p>Mock-up: forms are simulated and nothing is sent.</p><p>© 2026 Stardust Immersive LLC</p></div>
+  <div class="conteneur pied-bas"><p>Mock-up: forms are simulated and nothing is sent. Images marked “AI illustration” were generated with AI.</p><p>© 2026 Stardust Immersive LLC</p></div>
 </footer>
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="mailto:anna@stardustimmersive.io">Email</a>

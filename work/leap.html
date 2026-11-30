@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-v="1" data-page="cas" data-curseur>
+<html lang="en" data-v="2" data-page="cas" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/modules.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/modules.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F6F3EE">
 <link rel="icon" href="/assets/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -110,28 +110,32 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="menu-pied"><span class="menu-villes">New York | Paris</span><span class="email-texte">anna@stardustimmersive.io</span></p>
 </div>
 <main id="contenu" tabindex="-1">
-<section class="cas-tete sombre" id="debut">
+<section class="cas-tete sombre" id="debut" data-masque-barre>
   <div class="conteneur cas-tete-grille">
-    <div class="cas-tete-texte">
+    <div class="cas-tete-titre" data-iris-centre>
       <p class="fil masque-ecran-tres-bas" data-anime="gsap"><a href="/work" data-libelle="Our work">All projects</a> <span aria-hidden="true">/</span> <span>LEAP</span></p>
       <h1 class="titre-ouverture cas-titre" data-anime="gsap"><span class="ligne-masque"><span class="ligne">Neuroscience-based, immersive learning for children</span></span></h1>
+    </div>
+    <div class="cas-tete-texte">
       <p class="cas-sous masque-ecran-bas" data-anime="gsap">Multisensory, immersive learning in the classroom — and a blueprint that scaled a business.</p>
       <p class="cas-resultat" data-info-cle data-anime="gsap"><span class="etoile" aria-hidden="true"></span>Enrollment doubled in under a year.</p>
       <p class="cas-actions" data-anime="gsap"><a href="/contact?projet=leap" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Start a similar project</a></p>
     </div>
-    <figure class="media cas-media" data-grok data-iris-centre data-fx="parallaxe" data-fx-force="6" style="--cadrage:47% 48%;aspect-ratio:4 / 3;--cadrage-mobile:50% 48%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUEBv/EACMQAAICAQMDBQAAAAAAAAAAAAECAAMEESExBRJxBiNRYYH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAGREAAwEBAQAAAAAAAAAAAAAAAAECIRES/9oADAMBAAIRAxEAPwCj6oopbER6W01bkSBl4JWtShOhG51muw5nV8ftUBAra8RbjCmkCzIbbnaXFyloeX0gDGsstNa6tqefiJWx6D7jVMWJG31ETvcLUrmnXY6qK9lA8CZ8ytDyin8iJixonZACY79oC+NoiIDP/9k=);background-size:cover;background-position:47% 48%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cas-leap-illustration-mobile-640.webp 640w, /assets/images/grok/cas-leap-illustration-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 46vw">
-    <img src="/assets/images/grok/cas-leap-illustration-1280.webp" srcset="/assets/images/grok/cas-leap-illustration-640.webp 640w, /assets/images/grok/cas-leap-illustration-960.webp 960w, /assets/images/grok/cas-leap-illustration-1280.webp 1280w, /assets/images/grok/cas-leap-illustration-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 46vw" alt="An early-years classroom transformed into outer space with paper planets" width="1280" height="960" fetchpriority="high" loading="eager" decoding="async">
-  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+  </div>
+  <div class="cas-bande-cadre">
+    <figure class="media cas-bande" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:47% 48%;--cadrage-mobile:50% 48%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUEBv/EACMQAAICAQMDBQAAAAAAAAAAAAECAAMEESExBRJxBiNRYYH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAGREAAwEBAQAAAAAAAAAAAAAAAAECIRES/9oADAMBAAIRAxEAPwCj6oopbER6W01bkSBl4JWtShOhG51muw5nV8ftUBAra8RbjCmkCzIbbnaXFyloeX0gDGsstNa6tqefiJWx6D7jVMWJG31ETvcLUrmnXY6qK9lA8CZ8ytDyin8iJixonZACY79oC+NoiIDP/9k=);background-size:cover;background-position:47% 48%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cas-leap-illustration-mobile-640.webp 640w, /assets/images/grok/cas-leap-illustration-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 92vw">
+    <img src="/assets/images/grok/cas-leap-illustration-1280.webp" srcset="/assets/images/grok/cas-leap-illustration-640.webp 640w, /assets/images/grok/cas-leap-illustration-960.webp 960w, /assets/images/grok/cas-leap-illustration-1280.webp 1280w, /assets/images/grok/cas-leap-illustration-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 92vw" alt="An early-years classroom transformed into outer space with paper planets" width="1280" height="960" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia" data-mention>AI illustration</figcaption>
 </figure>
   </div>
+</section>
+<section class="cas-enjeux" id="context">
   <dl class="conteneur cas-fiche" data-anime="cascade">
     <div><dt>Client</dt><dd>A learning center in New York offering homeschool partnership programs and enrichment experiences for local families.</dd></div>
     <div><dt>Audience</dt><dd>Children ages 3–6 and their families; early childhood educators.</dd></div>
     <div><dt>Our role</dt><dd>We conceived and directed the programs, and led curriculum and experiential design, staff training and the operational rollout of on-site classes and off-site field trips.</dd></div>
   </dl>
-</section>
-<section class="cas-enjeux" id="context">
   <div class="conteneur cas-enjeux-grille">
     <div class="enjeu" data-anime>
       <p class="surtitre"><span class="puce-num">01</span>The context</p>
@@ -145,35 +149,62 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="cas-construit" id="what-we-built">
-  <div class="conteneur">
-    <div class="tete-section">
+  <div class="conteneur construit-grille">
+    <div>
       <p class="surtitre"><span class="puce-num">03</span>What we built</p>
       <p class="construit-texte" data-anime="mots">A full suite of immersive learning programs for children ages 3–6, organized into thematic units that turned classrooms into complete sensory environments. Each unit combined early science, multisensory storytelling, hands-on STEAM activities, original music and role play, so that children became the protagonists of their own learning.</p>
     </div>
+    <aside class="construit-capacites" aria-labelledby="capacites-leap">
+      <h2 class="capacites-titre" id="capacites-leap">Capabilities</h2>
+      <ul class="capacites" data-anime="cascade"><li>Program Direction &amp; Curriculum Design</li><li>Experiential &amp; Sensory Learning Design</li><li>Gamified Learning &amp; STEAM Integration</li><li>Music &amp; Story Integration</li><li>Staff Training &amp; Facilitation</li><li>Community Engagement Strategy</li><li>Operational Rollout</li></ul>
+      <p class="cas-publics"><a href="/work?public=education" class="etiquette" data-libelle="Our work">Children &amp; Education</a><a href="/work?public=communautes" class="etiquette" data-libelle="Our work">Brand &amp; Community Experiences</a></p>
+    </aside>
+  </div>
+  <div class="conteneur">
     <h2 class="sous-titre-section">Five thematic units</h2>
-    <ol class="unites" data-anime="cascade">
-      <li class="unite"><figure class="media unite-media" style="--cadrage:50% 58%;aspect-ratio:4 / 5">
+    <div class="unites" data-onglets-zone>
+      <div class="unites-liste" role="tablist" aria-label="Five thematic units" data-onglets>
+        <button type="button" class="unite-onglet" role="tab" id="uo-0" aria-controls="up-0" aria-selected="true" tabindex="0" data-onglet="0"><span class="unite-num">01</span><span class="unite-nom">Space Adventures</span></button><button type="button" class="unite-onglet" role="tab" id="uo-1" aria-controls="up-1" aria-selected="false" tabindex="-1" data-onglet="1"><span class="unite-num">02</span><span class="unite-nom">Ocean Exploration</span></button><button type="button" class="unite-onglet" role="tab" id="uo-2" aria-controls="up-2" aria-selected="false" tabindex="-1" data-onglet="2"><span class="unite-num">03</span><span class="unite-nom">Animal Habitats</span></button><button type="button" class="unite-onglet" role="tab" id="uo-3" aria-controls="up-3" aria-selected="false" tabindex="-1" data-onglet="3"><span class="unite-num">04</span><span class="unite-nom">Whispers of the Woodland</span></button><button type="button" class="unite-onglet" role="tab" id="uo-4" aria-controls="up-4" aria-selected="false" tabindex="-1" data-onglet="4"><span class="unite-num">05</span><span class="unite-nom">Earth Treasures</span></button>
+      </div>
+      <div class="unites-panneaux" data-anime>
+        <div class="unite-panneau est-actif" role="tabpanel" id="up-0" aria-labelledby="uo-0" data-panneau="0">
+          <figure class="media unite-media media--pose" style="--cadrage:50% 58%;aspect-ratio:4 / 5">
   <picture>
-    <img src="/assets/images/leap-espace-960.webp" srcset="/assets/images/leap-espace-640.webp 640w, /assets/images/leap-espace-960.webp 960w" sizes="(max-width: 760px) 70vw, 20vw" alt="Mood board for the Space Adventures unit: nebulae, planets and astronauts" width="960" height="1200" loading="lazy" decoding="async">
+    <img src="/assets/images/leap-espace-960.webp" srcset="/assets/images/leap-espace-640.webp 640w, /assets/images/leap-espace-960.webp 960w" sizes="(max-width: 760px) 92vw, 40vw" alt="Mood board for the Space Adventures unit: nebulae, planets and astronauts" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure><span class="unite-num">01</span><h3>Space Adventures</h3></li><li class="unite"><figure class="media unite-media" style="--cadrage:50% 61%;aspect-ratio:4 / 5;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAeABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgP/xAAkEAABBAEEAgIDAAAAAAAAAAACAAEDBBEFEhMhIkEjMVFhcf/EABcBAAMBAAAAAAAAAAAAAAAAAAMEBQL/xAAfEQACAgEFAQEAAAAAAAAAAAABAgADBBESISJBFFL/2gAMAwEAAhEDEQA/AKZWxlkJ3bH8XErXeFM0+0F2gc7PskB8OCJJCHJbX6VGlksB2+SDeliNofYxM3LIzv8AXt0JCTVAAIhBslIe12/CEN8pFOkYqxLNvMXridctsYvj22E1NHqEsjcYydtna4p6ewdc4zrhH59eTZW3n1IeSQrQ7W+mEUEZYYdVjfy9uTIsdcxsZ4vlb9e0KmOoWJrLRu0ecdljt0IVl4J5QTS0H9T/2Q==);background-size:cover;background-position:50% 61%">
+</figure>
+          <p class="unite-legende"><span class="unite-num">01</span> Space Adventures</p>
+        </div><div class="unite-panneau" role="tabpanel" id="up-1" aria-labelledby="uo-1" data-panneau="1" inert>
+          <figure class="media unite-media media--pose" style="--cadrage:50% 61%;aspect-ratio:4 / 5;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAeABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgP/xAAkEAABBAEEAgIDAAAAAAAAAAACAAEDBBEFEhMhIkEjMVFhcf/EABcBAAMBAAAAAAAAAAAAAAAAAAMEBQL/xAAfEQACAgEFAQEAAAAAAAAAAAABAgADBBESISJBFFL/2gAMAwEAAhEDEQA/AKZWxlkJ3bH8XErXeFM0+0F2gc7PskB8OCJJCHJbX6VGlksB2+SDeliNofYxM3LIzv8AXt0JCTVAAIhBslIe12/CEN8pFOkYqxLNvMXridctsYvj22E1NHqEsjcYydtna4p6ewdc4zrhH59eTZW3n1IeSQrQ7W+mEUEZYYdVjfy9uTIsdcxsZ4vlb9e0KmOoWJrLRu0ecdljt0IVl4J5QTS0H9T/2Q==);background-size:cover;background-position:50% 61%">
   <picture>
-    <img src="/assets/images/leap-ocean-960.webp" srcset="/assets/images/leap-ocean-640.webp 640w, /assets/images/leap-ocean-960.webp 960w" sizes="(max-width: 760px) 70vw, 20vw" alt="Illustration for the Ocean Exploration unit: tropical fish and a dolphin above an open book" width="960" height="1201" loading="lazy" decoding="async">
+    <img src="/assets/images/leap-ocean-960.webp" srcset="/assets/images/leap-ocean-640.webp 640w, /assets/images/leap-ocean-960.webp 960w" sizes="(max-width: 760px) 92vw, 40vw" alt="Illustration for the Ocean Exploration unit: tropical fish and a dolphin above an open book" width="960" height="1201" loading="lazy" decoding="async">
   </picture>
-</figure><span class="unite-num">02</span><h3>Ocean Exploration</h3></li><li class="unite"><figure class="media unite-media" style="--cadrage:50% 42%;aspect-ratio:4 / 5">
+</figure>
+          <p class="unite-legende"><span class="unite-num">02</span> Ocean Exploration</p>
+        </div><div class="unite-panneau" role="tabpanel" id="up-2" aria-labelledby="uo-2" data-panneau="2" inert>
+          <figure class="media unite-media media--pose" style="--cadrage:50% 42%;aspect-ratio:4 / 5">
   <picture>
-    <img src="/assets/images/leap-animaux-960.webp" srcset="/assets/images/leap-animaux-640.webp 640w, /assets/images/leap-animaux-960.webp 960w" sizes="(max-width: 760px) 70vw, 20vw" alt="Illustration for the Animal Habitats unit: birds and an elephant above an open book" width="960" height="1201" loading="lazy" decoding="async">
+    <img src="/assets/images/leap-animaux-960.webp" srcset="/assets/images/leap-animaux-640.webp 640w, /assets/images/leap-animaux-960.webp 960w" sizes="(max-width: 760px) 92vw, 40vw" alt="Illustration for the Animal Habitats unit: birds and an elephant above an open book" width="960" height="1201" loading="lazy" decoding="async">
   </picture>
-</figure><span class="unite-num">03</span><h3>Animal Habitats</h3></li><li class="unite"><figure class="media unite-media" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
+</figure>
+          <p class="unite-legende"><span class="unite-num">03</span> Animal Habitats</p>
+        </div><div class="unite-panneau" role="tabpanel" id="up-3" aria-labelledby="uo-3" data-panneau="3" inert>
+          <figure class="media unite-media media--pose" style="--cadrage:50% 50%;aspect-ratio:4 / 5">
   <picture>
-    <img src="/assets/images/leap-foret-960.webp" srcset="/assets/images/leap-foret-640.webp 640w, /assets/images/leap-foret-960.webp 960w" sizes="(max-width: 760px) 70vw, 20vw" alt="Mood board for the Whispers of the Woodland unit: a tunnel of trees, autumn colours and an owl" width="960" height="1200" loading="lazy" decoding="async">
+    <img src="/assets/images/leap-foret-960.webp" srcset="/assets/images/leap-foret-640.webp 640w, /assets/images/leap-foret-960.webp 960w" sizes="(max-width: 760px) 92vw, 40vw" alt="Mood board for the Whispers of the Woodland unit: a tunnel of trees, autumn colours and an owl" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure><span class="unite-num">04</span><h3>Whispers of the Woodland</h3></li><li class="unite"><figure class="media unite-media" style="--cadrage:50% 45%;aspect-ratio:4 / 5">
+</figure>
+          <p class="unite-legende"><span class="unite-num">04</span> Whispers of the Woodland</p>
+        </div><div class="unite-panneau" role="tabpanel" id="up-4" aria-labelledby="uo-4" data-panneau="4" inert>
+          <figure class="media unite-media media--pose" style="--cadrage:50% 45%;aspect-ratio:4 / 5">
   <picture>
-    <img src="/assets/images/leap-terre-960.webp" srcset="/assets/images/leap-terre-640.webp 640w, /assets/images/leap-terre-960.webp 960w" sizes="(max-width: 760px) 70vw, 20vw" alt="Mood board for the Earth Treasures unit: geodes, crystals and canyon rock" width="960" height="1200" loading="lazy" decoding="async">
+    <img src="/assets/images/leap-terre-960.webp" srcset="/assets/images/leap-terre-640.webp 640w, /assets/images/leap-terre-960.webp 960w" sizes="(max-width: 760px) 92vw, 40vw" alt="Mood board for the Earth Treasures unit: geodes, crystals and canyon rock" width="960" height="1200" loading="lazy" decoding="async">
   </picture>
-</figure><span class="unite-num">05</span><h3>Earth Treasures</h3></li>
-    </ol>
+</figure>
+          <p class="unite-legende"><span class="unite-num">05</span> Earth Treasures</p>
+        </div>
+      </div>
+    </div>
     <h2 class="sous-titre-section">From the project</h2>
     <ul class="documents" data-anime="cascade">
       <li><button type="button" class="document" data-visionneuse-ouvrir="/assets/images/leap-classe-960.webp" data-visionneuse-alt="Collage of LEAP classrooms transformed into immersive space and ocean environments" aria-label="Enlarge: Collage of LEAP classrooms transformed into immersive space and ocean environments"><figure class="media document-media" style="--cadrage:49% 54%;aspect-ratio:1 / 1">
@@ -190,18 +221,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="cas-issue sombre" id="outcome">
   <div class="conteneur cas-issue-grille">
-    <div>
+    <div class="repere" data-effet="repere">
+      <canvas class="repere-canvas" data-poussiere="repere" aria-hidden="true"></canvas>
       <p class="surtitre"><span class="puce-num">04</span>The outcome</p>
+      <p class="repere-valeur" data-anime>×2</p>
+      <p class="repere-texte" data-anime>enrollment in under a year</p>
+    </div>
+    <div class="issue-detail">
       <ul class="issue-liste" data-anime="cascade"><li>Enrollment doubled in under a year.</li><li>The programs drove significant growth in enrollment and community engagement.</li><li>The framework became LEAP’s permanent blueprint for all ongoing early-education programming.</li></ul>
     </div>
-    <div class="cas-orbite" data-visuel aria-hidden="true"><canvas data-poussiere="anneau"></canvas></div>
-  </div>
-</section>
-<section class="cas-capacites" id="capabilities">
-  <div class="conteneur">
-    <p class="surtitre"><span class="puce-num">05</span>Capabilities</p>
-    <ul class="capacites" data-anime="cascade"><li>Program Direction &amp; Curriculum Design</li><li>Experiential &amp; Sensory Learning Design</li><li>Gamified Learning &amp; STEAM Integration</li><li>Music &amp; Story Integration</li><li>Staff Training &amp; Facilitation</li><li>Community Engagement Strategy</li><li>Operational Rollout</li></ul>
-    <p class="cas-publics"><a href="/work?public=education" class="etiquette" data-libelle="Our work">Children &amp; Education</a><a href="/work?public=communautes" class="etiquette" data-libelle="Our work">Brand &amp; Community Experiences</a></p>
   </div>
 </section>
 <section class="cas-suivant" id="next">
@@ -219,12 +247,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="appel" id="appel" data-effet="rassemblement">
   <canvas class="appel-canvas" data-poussiere="rassemblement" aria-hidden="true"></canvas>
   <div class="conteneur appel-contenu">
-    <h2 class="appel-titre" data-anime="lignes">Ready to build what grows your business?</h2>
-    <p class="appel-texte" data-anime>You have a program, an experience or a brand idea you haven’t launched yet, or a sense that your organization needs to change direction. Let’s talk about it.</p>
+    <h2 class="appel-titre" data-anime="lignes">Want to build something like LEAP?</h2>
+    <p class="appel-texte" data-anime>Tell us about your audience and your goal. We will start where LEAP started: with Discovery.</p>
     <p class="appel-actions" data-anime>
       <a class="bouton bouton--grand" href="/contact?projet=leap" data-libelle="Contact" data-survol="magnetique" data-cible-poussiere>Let’s talk</a>
       <span class="appel-email">Or write to <a href="mailto:anna@stardustimmersive.io">anna@stardustimmersive.io</a></span>
     </p>
+    <p class="appel-preuve" data-anime><span class="etoile" aria-hidden="true"></span>Shortlisted · WXO World Experience Awards 2026</p>
   </div>
 </section>
 </main>
@@ -242,7 +271,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div>
       <p class="pied-titre">Contact</p>
       <ul>
-        <li><a href="mailto:anna@stardustimmersive.io">anna@stardustimmersive.io</a></li>
+        <li><a href="mailto:anna@stardustimmersive.io">anna@<wbr>stardustimmersive.io</a></li>
         <li><a href="https://www.linkedin.com/company/stardust-immersive" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
         <li><a href="https://www.annacley.com" target="_blank" rel="noopener">Founded by Anna Cley<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
       </ul>
@@ -256,7 +285,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </ul>
     </div>
   </div>
-  <div class="conteneur pied-bas"><p>Mock-up: forms are simulated and nothing is sent.</p><p>© 2026 Stardust Immersive LLC</p></div>
+  <div class="conteneur pied-bas"><p>Mock-up: forms are simulated and nothing is sent. Images marked “AI illustration” were generated with AI.</p><p>© 2026 Stardust Immersive LLC</p></div>
 </footer>
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="mailto:anna@stardustimmersive.io">Email</a>

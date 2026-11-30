@@ -1,11 +1,11 @@
 /* Stardust Immersive : effets propres au client. Le socle gère l'ouverture, les transitions, l'en-tête, le menu,
    les boucles, les mesures et la bibliothèque d'effets posée par attributs dans les pages.
-   Effets propres (data-effet, liste dans _audit/config.json) : poussiere, methode, trajectoire, rassemblement,
-   couvertures, anneau, capacites, horloges, suite, trainee, logos. */
-import { demarrer, versObjet, quand, suivre, lacher } from './socle/index.js?v=1';
-import { Poussiere, pointsImage } from './poussiere.js?v=1';
-import { init as initTemoignages } from './modules/temoignages-en-pile.js?v=1';
-import { init as initFormulaire } from './modules/formulaire-par-etapes.js?v=1';
+   Effets propres (data-effet, liste dans _audit/config.json) : poussiere, methode, fit, repere, trajectoire,
+   rassemblement, anneau, capacites, horloges, suite, trainee, logos. */
+import { demarrer, versObjet, quand, suivre, lacher } from './socle/index.js?v=2';
+import { Poussiere, pointsImage } from './poussiere.js?v=2';
+import { init as initTemoignages } from './modules/temoignages-en-pile.js?v=2';
+import { init as initFormulaire } from './modules/formulaire-par-etapes.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -26,16 +26,31 @@ function arrivee(tl, t0) {
   /* Premier écran vivant après l'ouverture : l'image de l'accueil se resserre lentement (lancée à part, hors de la durée de l'intro). */
   const heroImg = $('.hero-media img');
   if (heroImg) tl.call(() => gsap.fromTo(heroImg, { scale: 1.09 }, { scale: 1, duration: 5, ease: 'power2.out' }), null, t0 + 0.1);
-  const couv = $$('.couverture');
-  if (couv.length) tl.fromTo(couv, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.8, stagger: 0.07, ease: 'power3.out' }, t0 + 0.15);
+  /* Work : les chiffres montent et comptent jusqu'à leur valeur. */
+  const chiffres = $$('.chiffres .chiffre');
+  if (chiffres.length) {
+    tl.fromTo(chiffres, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.7, stagger: 0.08, ease: 'power3.out' }, t0 + 0.3);
+    $$('.chiffres [data-compte]').forEach((el, i) => tl.call(() => compter(el, 1.3), null, t0 + 0.35 + i * 0.08));
+  }
+  const arche = $('.hero-media');
+  if (arche) tl.call(() => reflet(arche), null, t0 + 0.9);
   return tl;
 }
+/* Compteur : chiffres à largeur fixe (CSS), place du chiffre final réservée, rien autour ne bouge. */
+function compter(el, duree = 1.2) {
+  const n = +el.dataset.compte; if (!gsap || !n) { el.textContent = String(n); return; }
+  const o = { v: 0 }; el.textContent = '0';
+  gsap.to(o, { v: n, duration: duree, ease: 'power2.out', onUpdate: () => { el.textContent = String(Math.round(o.v)); } });
+}
+/* Reflet de lumière qui traverse l'arche : deux passages à l'arrivée, puis à chaque survol. */
+function reflet(el) { el.classList.remove('reflet'); void el.offsetWidth; el.classList.add('reflet'); }
 function etatFinal() {
   if (!gsap) return;
   gsap.set('.titre-ouverture', { opacity: 1 });
   gsap.set('.titre-ouverture .ligne', { yPercent: 0, y: 0 });
   gsap.set($$(ELEMENTS), { opacity: 1, y: 0 });
-  gsap.set('.couverture', { opacity: 1, y: 0 });
+  gsap.set('.chiffres .chiffre', { opacity: 1, y: 0 });
+  $$('.chiffres [data-compte]').forEach((el) => { el.textContent = el.dataset.compte; });
   gsap.set('.hero-media img', { scale: 1 });
   $$('.ouverture-logo, .ouverture-nom, .ouverture-ligne').forEach((e) => { e.style.opacity = ''; });
 }
@@ -73,9 +88,23 @@ function jouer() {
 function poussiereHero() {
   const cv = $('[data-poussiere="hero"]'); if (!cv) return;
   const media = $('.hero-media');
-  const p = new Poussiere(cv, { n: 230, theme: 'clair', amplitude: 18, graine: 5, centre: media });
+  /* Premier écran vivant : flottement lent permanent (option vivant) et grains qui s'écartent autour de la souris. */
+  const p = new Poussiere(cv, { n: 230, theme: 'clair', amplitude: 18, graine: 5, centre: media, vivant: 0.24, souris: true });
   p.forme('grille', { boite: (r) => ({ x: r.width * 0.04, y: r.height * 0.08, w: r.width * 0.92, h: r.height * 0.84 }) });
   if (ST) ST.create({ trigger: cv.closest('section'), start: 'top top', end: 'bottom top', onUpdate: (s) => { p.kCible = Math.min(1, s.progress * 1.5); p.reveiller(); } });
+  quand('pret', () => p.reveiller(1));
+  if (media && window.matchMedia('(hover: hover)').matches) media.addEventListener('mouseenter', () => { if (!media.classList.contains('reflet-en-cours')) reflet(media); });
+  if (media) media.addEventListener('animationstart', () => media.classList.add('reflet-en-cours'));
+  if (media) media.addEventListener('animationend', () => media.classList.remove('reflet-en-cours'));
+}
+
+/* Work : la poussière s'ordonne en structure à mesure qu'on descend vers les projets. */
+function poussiereWork() {
+  const cv = $('[data-poussiere="work"]'); if (!cv) return;
+  const p = new Poussiere(cv, { n: 200, theme: 'clair', amplitude: 16, graine: 13 });
+  p.forme('structure', { boite: (r) => ({ x: r.width * 0.52, y: r.height * 0.1, w: r.width * 0.44, h: r.height * 0.5 }) });
+  p.kCible = 0.15;
+  if (ST) ST.create({ trigger: cv.closest('section'), start: 'top top', end: 'bottom 30%', onUpdate: (s) => { p.kCible = 0.15 + 0.85 * s.progress; p.reveiller(); } });
   quand('pret', () => p.reveiller(1));
 }
 
@@ -85,34 +114,113 @@ function methode() {
   const etapes = $$('.etape', section), num = $('[data-methode-num]', section);
   const p = new Poussiere(cv, { n: 300, theme: 'sombre', amplitude: 22, graine: 9 });
   const boite = (r) => { const s = Math.min(r.width, r.height) * 0.9; return { x: (r.width - s) / 2, y: (r.height - s) / 2, w: s, h: s }; };
-  let courant = -1;
+  let courant = -1, manuel = false;
   const aller = (i) => {
     if (i === courant) return; courant = i;
     p.forme(etapes[i].dataset.forme || 'nuage', { boite });
-    etapes.forEach((e, k) => e.classList.toggle('est-active', k === i));
+    etapes.forEach((e, k) => { e.classList.toggle('est-active', k === i); const b = $('.etape-bouton', e); if (b) b.setAttribute('aria-pressed', String(k === i)); });
     if (num) num.textContent = etapes[i].querySelector('.etape-num').textContent;
   };
   aller(0);
-  if (!ST) return;
-  /* Ordinateur : le cadre reste collé, l'étape courante se calcule sur la position (pas de onToggle seul). */
+  /* Un clic sur une étape : la forme change, et le défilement ne la reprend plus. */
+  etapes.forEach((e, i) => { const b = $('.etape-bouton', e); if (b) b.addEventListener('click', () => { manuel = true; p.kCible = 1; aller(i); p.reveiller(); }); });
+  if (!ST) { p.kCible = 1; return; }
   const mm = gsap.matchMedia();
+  /* Ordinateur : l'étape suit la position dans la liste tant que le visiteur n'a pas choisi. */
   mm.add('(min-width: 761px) and (min-height: 561px)', () => {
-    const st = ST.create({ trigger: $('.etapes', section), start: 'top 55%', end: 'bottom 55%',
+    const suivre = (s) => { if (!manuel && s.progress > 0) aller(Math.min(etapes.length - 1, Math.floor(s.progress * etapes.length))); };
+    const st = ST.create({ trigger: $('.etapes', section), start: 'top 70%', end: 'bottom 50%',
       onEnter: () => { p.kCible = 1; }, onEnterBack: () => { p.kCible = 1; }, onLeaveBack: () => { p.kCible = 0.25; p.reveiller(); },
-      onUpdate: (s) => { aller(Math.min(etapes.length - 1, Math.floor(s.progress * etapes.length))); p.reveiller(0.6); },
-      onRefresh: (s) => { if (s.progress > 0) aller(Math.min(etapes.length - 1, Math.floor(s.progress * etapes.length))); } });
+      onUpdate: (s) => { suivre(s); p.reveiller(0.6); }, onRefresh: suivre });
     return () => st.kill();
   });
-  /* Téléphone : une seule fois, les cinq formes se succèdent quand la scène entre à l'écran. */
+  /* Téléphone : les cinq formes se succèdent une fois à l'entrée de la scène, sauf si le visiteur touche une étape. */
   mm.add('(max-width: 760px), (max-height: 560px)', () => {
     let fait = false, minuterie = 0;
     const st = ST.create({ trigger: cv, start: 'top 80%', end: 'bottom 20%', onUpdate: () => p.reveiller(0.5),
       onEnter: () => {
         p.kCible = 1; if (fait) return; fait = true;
-        let i = 0; const suite = () => { aller(i); if (++i < etapes.length) minuterie = setTimeout(suite, 1300); }; suite();
+        let i = 0; const suite = () => { if (manuel) return; aller(i); if (++i < etapes.length) minuterie = setTimeout(suite, 1300); }; suite();
       } });
     return () => { st.kill(); clearTimeout(minuterie); };
   });
+}
+
+/* ——— Find your fit : deux choix, l'offre conseillée se dessine en poussière, le formulaire s'ouvre prérempli ——— */
+function chargerGlyphe(svg) {
+  return new Promise((ok, ko) => {
+    const source = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 72 72" width="288" height="288"><g fill="none" stroke="#000" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">${svg.innerHTML}</g></svg>`;
+    const im = new Image();
+    im.onload = () => ok(im); im.onerror = ko;
+    im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(source);
+  });
+}
+function fit() {
+  const zone = $('[data-effet="fit"]'); if (!zone) return;
+  let D; try { D = JSON.parse($('[data-fit-donnees]', zone).textContent); } catch { return; }
+  const cv = $('[data-poussiere="fit"]', zone);
+  const p = new Poussiere(cv, { n: 240, theme: 'sombre', amplitude: 14, graine: 41, grains: 0.9 });
+  const boite = (r) => { const s = Math.min(r.width * 0.7, r.height * 0.42); return { x: (r.width - s) / 2, y: r.height * 0.05, w: s, h: s }; };
+  p.forme('nuage', { boite }); p.kCible = 0.6;
+  const points = {};
+  ['advise', 'design', 'implement'].forEach((k) => {
+    const g = $(`[data-glyphe="${k}"]`);
+    if (g) chargerGlyphe(g).then((im) => { points[k] = pointsImage(im, p.n, 5); }).catch(() => {});
+  });
+  const offre = $('[data-fit-offre]', zone), texte = $('[data-fit-texte]', zone), projet = $('[data-fit-projet]', zone), bouton = $('[data-fit-bouton]', zone);
+  const maj = () => {
+    const pub = ($('input[name="fit-public"]:checked', zone) || {}).value, et = ($('input[name="fit-etape"]:checked', zone) || {}).value;
+    if (pub && et) {
+      const slug = D.fit[pub][et], pr = D.projets[slug], of = D.offres[et];
+      offre.textContent = of.nom; texte.textContent = of.texte;
+      projet.textContent = `${pr.nom}: ${pr.resultat}`; projet.href = pr.url;
+      bouton.href = `${D.contact}?public=${pub}&projet=${slug}`;
+      zone.classList.add('est-choisi');
+      p.forme(`glyphe-${et}`, { boite, points: points[et] }); p.kCible = 1;
+    } else {
+      zone.classList.remove('est-choisi');
+      p.forme(pub || et ? 'anneau' : 'nuage', { boite }); p.kCible = pub || et ? 1 : 0.6;
+    }
+    p.reveiller(1);
+  };
+  $$('input', zone).forEach((r) => r.addEventListener('change', maj));
+  if (ST) ST.create({ trigger: zone, start: 'top 90%', end: 'bottom 10%', onUpdate: () => p.reveiller(0.6) });
+}
+
+/* ——— Onglets (projets par public sur l'accueil, unités de LEAP) : clavier compris, hauteur constante ——— */
+function onglets() {
+  $$('[data-onglets]').forEach((liste) => {
+    const zone = liste.closest('[data-onglets-zone]') || liste.closest('section');
+    const boutons = $$('[data-onglet]', liste), panneaux = $$('[data-panneau]', zone);
+    const choisir = (k, focus = false) => {
+      boutons.forEach((b) => { const ok = b.dataset.onglet === k; b.setAttribute('aria-selected', String(ok)); b.tabIndex = ok ? 0 : -1; if (ok && focus) b.focus(); });
+      panneaux.forEach((pn) => { const ok = pn.dataset.panneau === k; pn.classList.toggle('est-actif', ok); pn.inert = !ok; });
+    };
+    boutons.forEach((b, i) => {
+      b.addEventListener('click', () => choisir(b.dataset.onglet));
+      b.addEventListener('keydown', (e) => {
+        const j = { ArrowRight: i + 1, ArrowDown: i + 1, ArrowLeft: i - 1, ArrowUp: i - 1, Home: 0, End: boutons.length - 1 }[e.key];
+        if (j === undefined) return;
+        e.preventDefault(); choisir(boutons[(j + boutons.length) % boutons.length].dataset.onglet, true);
+      });
+    });
+  });
+}
+
+/* ——— Résultat des études de cas : le chiffre compte et une pluie d'or se forme autour ——— */
+function repere() {
+  const zone = $('[data-effet="repere"]'); if (!zone) return;
+  const cv = $('[data-poussiere="repere"]', zone);
+  const p = new Poussiere(cv, { n: 150, theme: 'sombre', amplitude: 12, graine: 53 });
+  const valeur = $('.repere-valeur', zone);
+  p.forme('pulsation', { boite: (r) => { const v = valeur.getBoundingClientRect(); const s = Math.max(v.height * 2.2, 200); return { x: v.left - r.left + Math.min(v.width, 360) / 2 - s / 2, y: v.top - r.top + v.height / 2 - s / 2, w: s, h: s }; } });
+  const n = $('[data-compte]', zone);
+  const hors = n && n.getBoundingClientRect().top > window.innerHeight;
+  if (hors) n.textContent = '0';
+  if (!ST) { p.kCible = 1; if (n) n.textContent = n.dataset.compte; return; }
+  ST.create({ trigger: zone, start: 'top 80%', end: 'bottom 20%', once: false,
+    onEnter: () => { p.kCible = 1; p.reveiller(1); if (hors && n.textContent === '0') compter(n, 1.2); },
+    onUpdate: () => p.reveiller(0.5) });
 }
 
 function rassemblement() {
@@ -169,13 +277,6 @@ function capacites() {
   ST.create({ trigger: ul, start: 'top 80%', end: 'bottom 45%', onUpdate: (s) => poser(s.progress), onRefresh: (s) => poser(s.progress) });
 }
 
-/* ——— Couvertures de Work : le ruban glisse au défilement ——— */
-function couvertures() {
-  const piste = $('.couvertures-piste'); if (!piste || !ST) return;
-  gsap.fromTo(piste, { x: 0 }, { x: () => -Math.max(0, piste.scrollWidth - window.innerWidth) * 0.6, ease: 'none',
-    scrollTrigger: { trigger: '.work-tete', start: 'top top', end: 'bottom top', scrub: 0.5, invalidateOnRefresh: true } });
-}
-
 /* ——— Contact : trait du déroulé, horloges des deux bureaux ——— */
 function suite() {
   const ol = $('[data-effet="suite"]'); if (!ol || !ST) return;
@@ -209,9 +310,15 @@ function filtres() {
     if (!boutons.some((b) => b.dataset.filtre === f)) f = 'tous';
     boutons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filtre === f)));
     let n = 0;
+    const total = items.filter((it) => f === 'tous' || it.dataset.publics.split(' ').includes(f)).length;
     items.forEach((it) => {
       const ok = f === 'tous' || it.dataset.publics.split(' ').includes(f);
-      if (ok) n++;
+      if (ok) {
+        /* Grille alternée : même règle que source/pages/work.mjs (rangées paires, carte large à gauche) ;
+           une dernière carte seule sur sa rangée est large. */
+        const v = n++, large = (v === total - 1 && total % 2 === 1) || (Math.floor(v / 2) % 2 === 0 ? v % 2 === 0 : v % 2 === 1);
+        it.classList.toggle('projet--large', large); it.classList.toggle('projet--etroit', !large);
+      }
       if (ok && it.classList.contains('est-masque')) { it.classList.remove('est-masque'); it.classList.remove('entre'); void it.offsetWidth; it.classList.add('entre'); }
       else if (!ok) it.classList.add('est-masque');
     });
@@ -271,9 +378,20 @@ function modules() {
       court: 'Write at least {n} characters.', format: 'This format is not recognized.', nombre: 'Check the value.', erreurs: '{n} field(s) to correct.',
       etape: 'Step {n} of {total}', vide: 'Not specified' } });
     const go = $('[data-commencer]');
-    if (go) go.addEventListener('click', (e) => { e.preventDefault(); const r = $('input[name="intention"]', fpe); fpe.scrollIntoView({ block: 'start' }); if (r) r.focus({ preventScroll: true }); });
+    if (go) go.addEventListener('click', (e) => { e.preventDefault(); history.replaceState(history.state, '', '#form'); const r = $('input[name="intention"]', fpe); fpe.scrollIntoView({ block: 'start' }); if (r) r.focus({ preventScroll: true }); });
     fpe.addEventListener('formulaire:envoye', () => { setTimeout(() => { const fin = $('.fpe__fin', fpe); if (fin && fin.getBoundingClientRect().top < 0) fin.scrollIntoView({ block: 'start' }); }, 80); });
   }
+}
+
+/* Téléphone : points de progression sous les trois offres qui défilent au doigt. */
+function pointsPiliers() {
+  const liste = $('.piliers'), points = $$('.piliers-points span');
+  if (!liste || !points.length || !('IntersectionObserver' in window)) return;
+  const cartes = $$('.pilier', liste);
+  const io = new IntersectionObserver((entrees) => entrees.forEach((e) => {
+    if (e.isIntersecting) { const i = cartes.indexOf(e.target); points.forEach((p, k) => p.classList.toggle('est-actif', k === i)); }
+  }), { root: liste, threshold: 0.6 });
+  cartes.forEach((c) => io.observe(c));
 }
 
 /* En-tête : une ombre discrète dès qu'on a quitté le haut de la page. */
@@ -284,7 +402,7 @@ function ombreEntete() {
 
 demarrer({
   preparer() {
-    const etapes = [poussiereHero, methode, rassemblement, anneaux, trainee, trajectoires, capacites, couvertures, suite, horloges, filtres, visionneuse, copier, modules, ombreEntete];
+    const etapes = [poussiereHero, poussiereWork, methode, fit, onglets, repere, rassemblement, anneaux, trainee, trajectoires, capacites, suite, horloges, filtres, visionneuse, copier, modules, pointsPiliers, ombreEntete];
     etapes.forEach((f) => { try { f(); } catch (err) { console.error('[site]', f.name, err); } });
   },
   jouer,

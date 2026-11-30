@@ -9,7 +9,7 @@ export const page = { cle: 'about', fichier: 'about', imagePartage: 'anna-cley-7
 export default (c) => {
   const D = c.donnees.contenu;
   return html`
-<section class="about-tete" id="debut" data-effet="anneau">
+<section class="about-tete" id="debut" data-effet="anneau" data-masque-barre>
   <canvas class="about-canvas" data-poussiere="anneau" aria-hidden="true"></canvas>
   <div class="conteneur about-tete-texte">
     <p class="surtitre" data-anime="gsap">${c.t('about.surtitre')}</p>
@@ -20,7 +20,7 @@ export default (c) => {
   </div>
 </section>
 
-<section class="about-image" data-fx="plein-ecran" aria-label="${c.s('about.alt')}">
+<section class="about-image" data-fx="plein-ecran" style="--fx-longueur:170svh" aria-label="${c.s('about.alt')}">
   <div data-collant>
     ${img(c, 'grok/about-ouverture', { classe: 'about-image-media', sizes: '100vw' })}
     <p class="about-image-mots" aria-hidden="true"><span data-fx-ecarte="g">${c.t('about.mot1')}</span><span data-fx-ecarte="d"><em>${c.t('about.mot2')}</em></span></p>
@@ -48,20 +48,14 @@ export default (c) => {
       <p class="surtitre">${c.t('about.pour.surtitre')}</p>
       <h2 data-anime="lignes">${c.t('about.pour.titre')}</h2>
     </div>
-    <div class="pour-grille">
-      <article class="pour-carte">
-        ${img(c, 'grok/public-education', { classe: 'pour-media', sizes: '(max-width: 760px) 92vw, 30vw', ratio: '4 / 3', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
-        <h3>${c.t('about.pour.enfants')}</h3><p>${c.t('about.pour.enfantsTexte')}</p>
-      </article>
-      <article class="pour-carte">
-        ${img(c, 'gi-equipe', { classe: 'pour-media', sizes: '(max-width: 760px) 92vw, 30vw', ratio: '4 / 3', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
-        <h3>${c.t('about.pour.pros')}</h3><p>${c.t('about.pour.prosTexte')}</p>
-      </article>
-      <article class="pour-carte">
-        ${img(c, 'tiny-ecrans-3', { classe: 'pour-media', sizes: '(max-width: 760px) 92vw, 30vw', ratio: '4 / 3', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
-        <h3>${c.t('about.pour.partenaires')}</h3><p>${c.t('about.pour.partenairesTexte')}</p>
-      </article>
-    </div>
+    <ol class="trois-publics-liste" data-anime="cascade">
+      ${[['enfants', 'education'], ['pros', 'organisations'], ['partenaires', 'communautes']].map(([k, f], i) => html`<li>
+        <svg class="orbite" viewBox="0 0 80 80" aria-hidden="true" data-visuel><circle cx="40" cy="40" r="30"/><circle class="orbite-sphere" cx="${[62, 18, 40][i]}" cy="${[20, 40, 70][i]}" r="6"/></svg>
+        <h3>${c.t(`about.pour.${k}`)}</h3>
+        <p>${c.t(`about.pour.${k}Texte`)}</p>
+        ${c.lien('work', { params: `public=${f}`, classe: 'lien-fleche', texte: html`${c.t('accueil.publics.lien')} ${fleche}` })}
+      </li>`)}
+    </ol>
   </div>
 </section>
 
@@ -110,6 +104,6 @@ export default (c) => {
   </div>
 </section>
 
-${appelFinal(c)}
+${appelFinal(c, { type: 'about' })}
 `;
 };

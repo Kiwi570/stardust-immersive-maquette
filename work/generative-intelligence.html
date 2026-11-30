@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-v="1" data-page="cas" data-curseur>
+<html lang="en" data-v="2" data-page="cas" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/modules.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/modules.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F6F3EE">
 <link rel="icon" href="/assets/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -110,28 +110,32 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="menu-pied"><span class="menu-villes">New York | Paris</span><span class="email-texte">anna@stardustimmersive.io</span></p>
 </div>
 <main id="contenu" tabindex="-1">
-<section class="cas-tete sombre" id="debut">
+<section class="cas-tete sombre" id="debut" data-masque-barre>
   <div class="conteneur cas-tete-grille">
-    <div class="cas-tete-texte">
+    <div class="cas-tete-titre" data-iris-centre>
       <p class="fil masque-ecran-tres-bas" data-anime="gsap"><a href="/work" data-libelle="Our work">All projects</a> <span aria-hidden="true">/</span> <span>Generative Intelligence</span></p>
       <h1 class="titre-ouverture cas-titre" data-anime="gsap"><span class="ligne-masque"><span class="ligne">Generative Intelligence</span></span></h1>
+    </div>
+    <div class="cas-tete-texte">
       <p class="cas-sous masque-ecran-bas" data-anime="gsap">Creative intelligence training &amp; development for an AI-powered world.</p>
       <p class="cas-resultat" data-info-cle data-anime="gsap"><span class="etoile" aria-hidden="true"></span>A clear, structured, market-ready corporate offer.</p>
       <p class="cas-actions" data-anime="gsap"><a href="/contact?projet=generative-intelligence" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Start a similar project</a></p>
     </div>
-    <figure class="media cas-media" data-iris-centre data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 52%;aspect-ratio:4 / 3;--cadrage-mobile:50% 52%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAMEBQYC/8QAIxAAAQMDBAIDAAAAAAAAAAAAAQACAwQREgUhMUEUM0JRcf/EABYBAQEBAAAAAAAAAAAAAAAAAAEDAv/EABkRAAMBAQEAAAAAAAAAAAAAAAABAjERQf/aAAwDAQACEQMRAD8Ag1GOQac2IMyaDtbpR0kBqaF0YeC5o+XAWiQPGMeZkDBy0blVmSCWnEcIMYvYkhSb6bS4ZFIxkFQ60l3cEfaLzPBFTyuxkzd3ZFtTPoOq8Oj0z0SfqsvaBQS2A4KIoXpSMOV04B078hfftERNaEn/2Q==);background-size:cover;background-position:50% 52%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/gi-atelier-mobile-640.webp 640w, /assets/images/gi-atelier-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 46vw">
-    <img src="/assets/images/gi-atelier-1280.webp" srcset="/assets/images/gi-atelier-640.webp 640w, /assets/images/gi-atelier-960.webp 960w, /assets/images/gi-atelier-1280.webp 1280w, /assets/images/gi-atelier-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 46vw" alt="Two participants drawing on black paper during a creative intelligence workshop" width="1280" height="960" fetchpriority="high" loading="eager" decoding="async">
+  </div>
+  <div class="cas-bande-cadre">
+    <figure class="media cas-bande" data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 52%;--cadrage-mobile:50% 52%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAMEBQYC/8QAIxAAAQMDBAIDAAAAAAAAAAAAAQACAwQREgUhMUEUM0JRcf/EABYBAQEBAAAAAAAAAAAAAAAAAAEDAv/EABkRAAMBAQEAAAAAAAAAAAAAAAABAjERQf/aAAwDAQACEQMRAD8Ag1GOQac2IMyaDtbpR0kBqaF0YeC5o+XAWiQPGMeZkDBy0blVmSCWnEcIMYvYkhSb6bS4ZFIxkFQ60l3cEfaLzPBFTyuxkzd3ZFtTPoOq8Oj0z0SfqsvaBQS2A4KIoXpSMOV04B078hfftERNaEn/2Q==);background-size:cover;background-position:50% 52%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/gi-atelier-mobile-640.webp 640w, /assets/images/gi-atelier-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 92vw">
+    <img src="/assets/images/gi-atelier-1280.webp" srcset="/assets/images/gi-atelier-640.webp 640w, /assets/images/gi-atelier-960.webp 960w, /assets/images/gi-atelier-1280.webp 1280w, /assets/images/gi-atelier-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 92vw" alt="Two participants drawing on black paper during a creative intelligence workshop" width="1280" height="960" fetchpriority="high" loading="eager" decoding="async">
   </picture>
 </figure>
   </div>
+</section>
+<section class="cas-enjeux" id="context">
   <dl class="conteneur cas-fiche" data-anime="cascade">
     <div><dt>Client</dt><dd>Gaia Orion, a Canadian-based artist and creativity facilitator, supported by a team of experts.</dd></div>
     <div><dt>Audience</dt><dd>Corporate teams; HR and L&amp;D leaders; design, innovation and marketing teams.</dd></div>
     <div><dt>Our role</dt><dd>Audience strategy, offer and training architecture, messaging aligned for corporate decision-makers.</dd></div>
   </dl>
-</section>
-<section class="cas-enjeux" id="context">
   <div class="conteneur cas-enjeux-grille">
     <div class="enjeu" data-anime>
       <p class="surtitre"><span class="puce-num">01</span>The context</p>
@@ -145,11 +149,18 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="cas-construit" id="what-we-built">
-  <div class="conteneur">
-    <div class="tete-section">
+  <div class="conteneur construit-grille">
+    <div>
       <p class="surtitre"><span class="puce-num">03</span>What we built</p>
       <p class="construit-texte" data-anime="mots">A full corporate learning offer centered on creative intelligence for teams in fast-changing, AI-influenced environments: workshops, training series and strategic sessions, each tied to specific organizational goals and learning outcomes. Creative practice, reflective exercises and applied thinking let participants actively create rather than passively consume. We refined target audiences, structured the offer and training architecture, and aligned the marketing for corporate decision-makers, while preserving Gaia’s methodology.</p>
     </div>
+    <aside class="construit-capacites" aria-labelledby="capacites-generative-intelligence">
+      <h2 class="capacites-titre" id="capacites-generative-intelligence">Capabilities</h2>
+      <ul class="capacites" data-anime="cascade"><li>Target Audience Strategy</li><li>Corporate Learning Offer Design</li><li>Learning Experience Structuring</li><li>Creative Intelligence Positioning</li><li>Messaging &amp; Marketing Alignment</li><li>Experience-to-Product Translation</li></ul>
+      <p class="cas-publics"><a href="/work?public=organisations" class="etiquette" data-libelle="Our work">Professionals &amp; Organizations</a></p>
+    </aside>
+  </div>
+  <div class="conteneur">
     <h2 class="sous-titre-section">From the project</h2>
     <div class="galerie-cas galerie-cas--3">
       <figure class="media galerie-cas-media" data-anime="rideau" style="--cadrage:50% 60%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAQABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMFAQT/xAAfEAABBAIDAQEAAAAAAAAAAAADAAECBBESITFRBRP/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABkRAAMAAwAAAAAAAAAAAAAAAAABERITIf/aAAwDAQACEQMRAD8Az5kgctOWcMmXLAIu+hNVPoDhDLfrtJ+mZdVirVgJ52TcZ4z6pt8g0laI3CZ9Yk2k3bIUk8giMQgytKeOm8Qhro84f//Z);background-size:cover;background-position:50% 60%">
@@ -170,26 +181,24 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="cas-issue sombre" id="outcome">
   <div class="conteneur cas-issue-grille">
-    <div>
+    <div class="repere" data-effet="repere">
+      <canvas class="repere-canvas" data-poussiere="repere" aria-hidden="true"></canvas>
       <p class="surtitre"><span class="puce-num">04</span>The outcome</p>
+      <p class="repere-valeur" data-anime>Market-ready</p>
+      <p class="repere-texte" data-anime>a corporate offer that speaks clearly to executives</p>
+    </div>
+    <div class="issue-detail">
       <ul class="issue-liste" data-anime="cascade"><li>“A clear, structured, and market-ready corporate offer that speaks clearly to corporate executives.”</li><li>A strong positioning in corporate learning, aligned with HR, L&amp;D and innovation teams.</li><li>A framework built for consistent delivery, clearer communication and more partnership opportunities.</li></ul>
       <p><a class="lien-fleche" href="https://gaiaorion.com/pages/corporate-creative-programs" target="_blank" rel="noopener">Gaia Orion’s corporate programs <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visuellement-cache"> (opens in a new tab)</span></a></p>
-    </div>
-    <figure class="cas-citation" data-anime="rideau">
-      <blockquote><p>Working with Anna Cley has been invaluable, most notable is her attention to details…</p></blockquote>
-      <figcaption><figure class="media cas-citation-photo" style="--cadrage:58% 64%;aspect-ratio:1 / 1">
+      <figure class="cas-citation" data-anime="rideau">
+        <blockquote><p>Working with Anna Cley has been invaluable, most notable is her attention to details…</p></blockquote>
+        <figcaption><figure class="media cas-citation-photo" style="--cadrage:58% 64%;aspect-ratio:1 / 1">
   <picture>
     <img src="/assets/images/temoin-gaia-320.webp" srcset="/assets/images/temoin-gaia-160.webp 160w, /assets/images/temoin-gaia-320.webp 320w" sizes="56px" alt="Gaia Orion" width="320" height="320" loading="lazy" decoding="async">
   </picture>
 </figure><span><strong>Gaia Orion</strong> CEO, Generative Intelligence</span></figcaption>
-    </figure>
-  </div>
-</section>
-<section class="cas-capacites" id="capabilities">
-  <div class="conteneur">
-    <p class="surtitre"><span class="puce-num">05</span>Capabilities</p>
-    <ul class="capacites" data-anime="cascade"><li>Target Audience Strategy</li><li>Corporate Learning Offer Design</li><li>Learning Experience Structuring</li><li>Creative Intelligence Positioning</li><li>Messaging &amp; Marketing Alignment</li><li>Experience-to-Product Translation</li></ul>
-    <p class="cas-publics"><a href="/work?public=organisations" class="etiquette" data-libelle="Our work">Professionals &amp; Organizations</a></p>
+      </figure>
+    </div>
   </div>
 </section>
 <section class="cas-suivant" id="next">
@@ -199,7 +208,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <figure class="media suivant-media" data-grok data-fx="zoom" style="--cadrage:50% 55%;aspect-ratio:16 / 9;--cadrage-mobile:50% 55%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAQFBgP/xAAjEAACAgIBBAIDAAAAAAAAAAABAgADBBEhBRIUMUFRUnGR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgAB/8QAFhEBAQEAAAAAAAAAAAAAAAAAAQAC/9oADAMBAAIRAxEAPwDq+quHxlA/ITCxKj5TntOt+5Y112SigVsADskzwycjxCQhPc33CsgqrqKzSWJ0dRMvI6oqU7Ze740IiNBSXRvxVxxIMhVYcqD+xEQatzQZNaD0i/yIiGV//9k=);background-size:cover;background-position:50% 55%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cas-scrpt-mobile-640.webp 640w, /assets/images/grok/cas-scrpt-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 40vw">
     <img src="/assets/images/grok/cas-scrpt-1280.webp" srcset="/assets/images/grok/cas-scrpt-640.webp 640w, /assets/images/grok/cas-scrpt-960.webp 960w, /assets/images/grok/cas-scrpt-1280.webp 1280w, /assets/images/grok/cas-scrpt-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 40vw" alt="" width="1280" height="960" loading="lazy" decoding="async">
-  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+  </picture><figcaption class="mention-ia" data-mention>AI illustration</figcaption>
 </figure>
     <span class="lien-fleche" aria-hidden="true">Narrative-driven learning that works at digital scale. <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
   </a>
@@ -207,12 +216,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="appel" id="appel" data-effet="rassemblement">
   <canvas class="appel-canvas" data-poussiere="rassemblement" aria-hidden="true"></canvas>
   <div class="conteneur appel-contenu">
-    <h2 class="appel-titre" data-anime="lignes">Ready to build what grows your business?</h2>
-    <p class="appel-texte" data-anime>You have a program, an experience or a brand idea you haven’t launched yet, or a sense that your organization needs to change direction. Let’s talk about it.</p>
+    <h2 class="appel-titre" data-anime="lignes">Want to build something like Generative Intelligence?</h2>
+    <p class="appel-texte" data-anime>Tell us about your audience and your goal. We will start where Generative Intelligence started: with Discovery.</p>
     <p class="appel-actions" data-anime>
       <a class="bouton bouton--grand" href="/contact?projet=generative-intelligence" data-libelle="Contact" data-survol="magnetique" data-cible-poussiere>Let’s talk</a>
       <span class="appel-email">Or write to <a href="mailto:anna@stardustimmersive.io">anna@stardustimmersive.io</a></span>
     </p>
+    <p class="appel-preuve" data-anime><span class="etoile" aria-hidden="true"></span>Shortlisted · WXO World Experience Awards 2026</p>
   </div>
 </section>
 </main>
@@ -230,7 +240,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div>
       <p class="pied-titre">Contact</p>
       <ul>
-        <li><a href="mailto:anna@stardustimmersive.io">anna@stardustimmersive.io</a></li>
+        <li><a href="mailto:anna@stardustimmersive.io">anna@<wbr>stardustimmersive.io</a></li>
         <li><a href="https://www.linkedin.com/company/stardust-immersive" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
         <li><a href="https://www.annacley.com" target="_blank" rel="noopener">Founded by Anna Cley<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
       </ul>
@@ -244,7 +254,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </ul>
     </div>
   </div>
-  <div class="conteneur pied-bas"><p>Mock-up: forms are simulated and nothing is sent.</p><p>© 2026 Stardust Immersive LLC</p></div>
+  <div class="conteneur pied-bas"><p>Mock-up: forms are simulated and nothing is sent. Images marked “AI illustration” were generated with AI.</p><p>© 2026 Stardust Immersive LLC</p></div>
 </footer>
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="mailto:anna@stardustimmersive.io">Email</a>

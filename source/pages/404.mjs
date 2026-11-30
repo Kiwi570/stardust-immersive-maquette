@@ -5,7 +5,7 @@ import { img, titreLignes } from '../gabarits/outils.mjs';
 export const page = { cle: '404', fichier: '404', partage: false };
 
 export default (c) => html`
-<section class="introuvable" id="debut" data-effet="trainee">
+<section class="introuvable" id="debut" data-effet="trainee" data-masque-barre>
   <canvas class="introuvable-canvas" data-poussiere="trainee" aria-hidden="true"></canvas>
   <div class="conteneur introuvable-grille">
     <div>

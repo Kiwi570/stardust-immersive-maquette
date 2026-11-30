@@ -2,7 +2,7 @@
   "nom": "Stardust Immersive",
   "adresse": "https://stardust-immersive-maquette.vercel.app",
   "siteActuel": "www.stardustimmersive.io",
-  "version": 1,
+  "version": 2,
   "langues": ["en"],
   "navigation": ["accueil", "work", "about", "contact"],
   "actionEntete": { "page": "contact" },

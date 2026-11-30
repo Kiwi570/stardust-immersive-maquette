@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-v="1" data-page="about" data-curseur>
+<html lang="en" data-v="2" data-page="about" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/modules.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/modules.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F6F3EE">
 <link rel="icon" href="/assets/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -110,7 +110,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="menu-pied"><span class="menu-villes">New York | Paris</span><span class="email-texte">anna@stardustimmersive.io</span></p>
 </div>
 <main id="contenu" tabindex="-1">
-<section class="about-tete" id="debut" data-effet="anneau">
+<section class="about-tete" id="debut" data-effet="anneau" data-masque-barre>
   <canvas class="about-canvas" data-poussiere="anneau" aria-hidden="true"></canvas>
   <div class="conteneur about-tete-texte">
     <p class="surtitre" data-anime="gsap">About Stardust Immersive</p>
@@ -120,12 +120,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img class="about-sphere" src="/assets/images/marque.png" alt="" width="96" height="82" data-iris-centre>
   </div>
 </section>
-<section class="about-image" data-fx="plein-ecran" aria-label="A large bright studio prepared for an immersive learning session">
+<section class="about-image" data-fx="plein-ecran" style="--fx-longueur:170svh" aria-label="A large bright studio prepared for an immersive learning session">
   <div data-collant>
     <figure class="media about-image-media" data-grok style="--cadrage:39% 56%;--cadrage-mobile:54% 61%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/about-ouverture-mobile-640.webp 640w, /assets/images/grok/about-ouverture-mobile-1080.webp 1080w" sizes="100vw">
     <img src="/assets/images/grok/about-ouverture-1280.webp" srcset="/assets/images/grok/about-ouverture-640.webp 640w, /assets/images/grok/about-ouverture-1280.webp 1280w, /assets/images/grok/about-ouverture-1920.webp 1920w" sizes="100vw" alt="A large bright studio prepared for an immersive learning session, light specks projected on the far wall" width="1280" height="720" loading="lazy" decoding="async">
-  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+  </picture><figcaption class="mention-ia" data-mention>AI illustration</figcaption>
 </figure>
     <p class="about-image-mots" aria-hidden="true"><span data-fx-ecarte="g">Learning</span><span data-fx-ecarte="d"><em>ecosystems</em></span></p>
     <p class="about-image-legende" data-fx-apres>We combine strategic thinking, creativity, design, business acumen and an understanding of human engagement.</p>
@@ -150,32 +150,24 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="surtitre">Who we design for</p>
       <h2 data-anime="lignes">From the classroom to the boardroom.</h2>
     </div>
-    <div class="pour-grille">
-      <article class="pour-carte">
-        <figure class="media pour-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:44% 50%;aspect-ratio:4 / 3">
-  <picture>
-    <img src="/assets/images/grok/public-education-1280.webp" srcset="/assets/images/grok/public-education-640.webp 640w, /assets/images/grok/public-education-960.webp 960w, /assets/images/grok/public-education-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 30vw" alt="A classroom corner turned into an underwater world with soft blue-green light" width="1280" height="1280" loading="lazy" decoding="async">
-  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
-</figure>
-        <h3>Children</h3><p>Educational programs and learning environments where children experiment, imagine, collaborate and think critically.</p>
-      </article>
-      <article class="pour-carte">
-        <figure class="media pour-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:43% 58%;aspect-ratio:4 / 3">
-  <picture>
-    <img src="/assets/images/gi-equipe-1280.webp" srcset="/assets/images/gi-equipe-640.webp 640w, /assets/images/gi-equipe-960.webp 960w, /assets/images/gi-equipe-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 30vw" alt="Participants talking around a table during a team workshop" width="1280" height="853" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <h3>Professionals &amp; organizations</h3><p>Leadership, learning, community and engagement experiences: communication, culture, adaptability and the human skills of the AI era.</p>
-      </article>
-      <article class="pour-carte">
-        <figure class="media pour-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:62% 53%;aspect-ratio:4 / 3">
-  <picture>
-    <img src="/assets/images/tiny-ecrans-3-1280.webp" srcset="/assets/images/tiny-ecrans-3-640.webp 640w, /assets/images/tiny-ecrans-3-960.webp 960w, /assets/images/tiny-ecrans-3-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 30vw" alt="TINY app screens with illustrated nature and ocean activities" width="1280" height="720" loading="lazy" decoding="async">
-  </picture>
-</figure>
-        <h3>Partners &amp; brands</h3><p>Brand-aligned educational programs and community experiences.</p>
-      </article>
-    </div>
+    <ol class="trois-publics-liste" data-anime="cascade">
+      <li>
+        <svg class="orbite" viewBox="0 0 80 80" aria-hidden="true" data-visuel><circle cx="40" cy="40" r="30"/><circle class="orbite-sphere" cx="62" cy="20" r="6"/></svg>
+        <h3>Children</h3>
+        <p>Educational programs and learning environments where children experiment, imagine, collaborate and think critically.</p>
+        <a href="/work?public=education" class="lien-fleche" data-libelle="Our work">See the projects <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </li><li>
+        <svg class="orbite" viewBox="0 0 80 80" aria-hidden="true" data-visuel><circle cx="40" cy="40" r="30"/><circle class="orbite-sphere" cx="18" cy="40" r="6"/></svg>
+        <h3>Professionals &amp; organizations</h3>
+        <p>Leadership, learning, community and engagement experiences: communication, culture, adaptability and the human skills of the AI era.</p>
+        <a href="/work?public=organisations" class="lien-fleche" data-libelle="Our work">See the projects <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </li><li>
+        <svg class="orbite" viewBox="0 0 80 80" aria-hidden="true" data-visuel><circle cx="40" cy="40" r="30"/><circle class="orbite-sphere" cx="40" cy="70" r="6"/></svg>
+        <h3>Partners &amp; brands</h3>
+        <p>Brand-aligned educational programs and community experiences.</p>
+        <a href="/work?public=communautes" class="lien-fleche" data-libelle="Our work">See the projects <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </li>
+    </ol>
   </div>
 </section>
 <section class="approche sombre" id="approach">
@@ -227,12 +219,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="appel" id="appel" data-effet="rassemblement">
   <canvas class="appel-canvas" data-poussiere="rassemblement" aria-hidden="true"></canvas>
   <div class="conteneur appel-contenu">
-    <h2 class="appel-titre" data-anime="lignes">Ready to build what grows your business?</h2>
-    <p class="appel-texte" data-anime>You have a program, an experience or a brand idea you haven’t launched yet, or a sense that your organization needs to change direction. Let’s talk about it.</p>
+    <h2 class="appel-titre" data-anime="lignes">Let’s bring structure and imagination to your next idea.</h2>
+    <p class="appel-texte" data-anime>Tell us what you have in mind. The first conversation is where every project starts.</p>
     <p class="appel-actions" data-anime>
       <a class="bouton bouton--grand" href="/contact" data-libelle="Contact" data-survol="magnetique" data-cible-poussiere>Let’s talk</a>
       <span class="appel-email">Or write to <a href="mailto:anna@stardustimmersive.io">anna@stardustimmersive.io</a></span>
     </p>
+    <p class="appel-preuve" data-anime><span class="etoile" aria-hidden="true"></span>Shortlisted · WXO World Experience Awards 2026</p>
   </div>
 </section>
 </main>
@@ -250,7 +243,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div>
       <p class="pied-titre">Contact</p>
       <ul>
-        <li><a href="mailto:anna@stardustimmersive.io">anna@stardustimmersive.io</a></li>
+        <li><a href="mailto:anna@stardustimmersive.io">anna@<wbr>stardustimmersive.io</a></li>
         <li><a href="https://www.linkedin.com/company/stardust-immersive" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
         <li><a href="https://www.annacley.com" target="_blank" rel="noopener">Founded by Anna Cley<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
       </ul>
@@ -264,7 +257,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </ul>
     </div>
   </div>
-  <div class="conteneur pied-bas"><p>Mock-up: forms are simulated and nothing is sent.</p><p>© 2026 Stardust Immersive LLC</p></div>
+  <div class="conteneur pied-bas"><p>Mock-up: forms are simulated and nothing is sent. Images marked “AI illustration” were generated with AI.</p><p>© 2026 Stardust Immersive LLC</p></div>
 </footer>
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="mailto:anna@stardustimmersive.io">Email</a>

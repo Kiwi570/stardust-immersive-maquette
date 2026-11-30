@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-v="1" data-page="work" data-curseur>
+<html lang="en" data-v="2" data-page="work" data-curseur>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,15 +35,15 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/modules.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/modules.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F6F3EE">
 <link rel="icon" href="/assets/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -110,7 +110,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   <p class="menu-pied"><span class="menu-villes">New York | Paris</span><span class="email-texte">anna@stardustimmersive.io</span></p>
 </div>
 <main id="contenu" tabindex="-1">
-<section class="work-tete" id="debut">
+<section class="work-tete" id="debut" data-effet="poussiere" data-masque-barre>
+  <canvas class="work-canvas" data-poussiere="work" aria-hidden="true"></canvas>
   <div class="conteneur work-tete-texte">
     <p class="surtitre" data-anime="gsap">Our work</p>
     <h1 class="titre-ouverture work-titre" data-anime="gsap"><span class="ligne-masque"><span class="ligne">We build transformative experiences</span></span><span class="ligne-masque"><span class="ligne">for executives, employees,</span></span><span class="ligne-masque"><span class="ligne">and young children, <em>too.</em></span></span></h1>
@@ -118,35 +119,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="work-intro masque-ecran-bas">Every project here started with a question: what would it take to make this unforgettable and measurably effective?</p>
       <p class="work-actions"><a class="bouton" href="#projects" data-action-principale data-survol="magnetique">Browse the projects</a><span class="work-info" data-info-cle>6 projects · education, corporate learning, EdTech, leadership</span></p>
     </div>
-  </div>
-  <div class="couvertures" data-effet="couvertures" aria-hidden="true">
-    <div class="couvertures-piste">
-      <div class="couverture" style="--i:0"><figure class="media couverture-media" style="--cadrage:50% 61%;aspect-ratio:4 / 3;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAeABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgP/xAAkEAABBAEEAgIDAAAAAAAAAAACAAEDBBEFEhMhIkEjMVFhcf/EABcBAAMBAAAAAAAAAAAAAAAAAAMEBQL/xAAfEQACAgEFAQEAAAAAAAAAAAABAgADBBESISJBFFL/2gAMAwEAAhEDEQA/AKZWxlkJ3bH8XErXeFM0+0F2gc7PskB8OCJJCHJbX6VGlksB2+SDeliNofYxM3LIzv8AXt0JCTVAAIhBslIe12/CEN8pFOkYqxLNvMXridctsYvj22E1NHqEsjcYydtna4p6ewdc4zrhH59eTZW3n1IeSQrQ7W+mEUEZYYdVjfy9uTIsdcxsZ4vlb9e0KmOoWJrLRu0ecdljt0IVl4J5QTS0H9T/2Q==);background-size:cover;background-position:50% 61%">
-  <picture>
-    <img src="/assets/images/leap-ocean-960.webp" srcset="/assets/images/leap-ocean-640.webp 640w, /assets/images/leap-ocean-960.webp 960w" sizes="(max-width: 760px) 60vw, 26vw" alt="" width="960" height="1201" fetchpriority="high" loading="eager" decoding="async">
-  </picture>
-</figure><span class="couverture-client">LEAP</span></div><div class="couverture" style="--i:1" data-iris-centre><figure class="media couverture-media" style="--cadrage:57% 39%;aspect-ratio:4 / 3;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAOABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQCAwX/xAAgEAABBAICAwEAAAAAAAAAAAABAAIDEQQTBRIhIjFB/8QAFgEBAQEAAAAAAAAAAAAAAAAABAMF/8QAGhEAAgMBAQAAAAAAAAAAAAAAAAECAxESYf/aAAwDAQACEQMRAD8Aa5XHmyMXrCAfNkH9UOK47LkxnuA1StPgWtPaREWUKTcR04XYfSLRomlc5Y/SjjxK5x2yNMjB1FoRJjRaNvsJALsH7aFXvAbodj1H/9k=);background-size:cover;background-position:57% 39%">
-  <picture>
-    <img src="/assets/images/tiny-ecrans-2-1280.webp" srcset="/assets/images/tiny-ecrans-2-640.webp 640w, /assets/images/tiny-ecrans-2-960.webp 960w, /assets/images/tiny-ecrans-2-1280.webp 1280w" sizes="(max-width: 760px) 60vw, 26vw" alt="" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
-  </picture>
-</figure><span class="couverture-client">TINY</span></div><div class="couverture" style="--i:2"><figure class="media couverture-media" style="--cadrage:50% 60%;aspect-ratio:4 / 3;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAQABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMFAQT/xAAfEAABBAIDAQEAAAAAAAAAAAADAAECBBESITFRBRP/xAAVAQEBAAAAAAAAAAAAAAAAAAACA//EABkRAAMAAwAAAAAAAAAAAAAAAAABERITIf/aAAwDAQACEQMRAD8Az5kgctOWcMmXLAIu+hNVPoDhDLfrtJ+mZdVirVgJ52TcZ4z6pt8g0laI3CZ9Yk2k3bIUk8giMQgytKeOm8Qhro84f//Z);background-size:cover;background-position:50% 60%">
-  <picture>
-    <img src="/assets/images/gi-salle-1280.webp" srcset="/assets/images/gi-salle-640.webp 640w, /assets/images/gi-salle-960.webp 960w, /assets/images/gi-salle-1280.webp 1280w" sizes="(max-width: 760px) 60vw, 26vw" alt="" width="1280" height="853" fetchpriority="high" loading="eager" decoding="async">
-  </picture>
-</figure><span class="couverture-client">Generative Intelligence</span></div><div class="couverture" style="--i:3"><figure class="media couverture-media" style="--cadrage:50% 58%;aspect-ratio:4 / 3">
-  <picture>
-    <img src="/assets/images/leap-espace-960.webp" srcset="/assets/images/leap-espace-640.webp 640w, /assets/images/leap-espace-960.webp 960w" sizes="(max-width: 760px) 60vw, 26vw" alt="" width="960" height="1200" loading="lazy" decoding="async">
-  </picture>
-</figure><span class="couverture-client">LEAP</span></div><div class="couverture" style="--i:4"><figure class="media couverture-media" style="--cadrage:71% 49%;aspect-ratio:4 / 3">
-  <picture>
-    <img src="/assets/images/tiny-ecrans-4-1280.webp" srcset="/assets/images/tiny-ecrans-4-640.webp 640w, /assets/images/tiny-ecrans-4-960.webp 960w, /assets/images/tiny-ecrans-4-1280.webp 1280w" sizes="(max-width: 760px) 60vw, 26vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
-  </picture>
-</figure><span class="couverture-client">TINY</span></div><div class="couverture" style="--i:5"><figure class="media couverture-media" style="--cadrage:54% 50%;aspect-ratio:4 / 3">
-  <picture>
-    <img src="/assets/images/gi-crayons-1280.webp" srcset="/assets/images/gi-crayons-640.webp 640w, /assets/images/gi-crayons-960.webp 960w, /assets/images/gi-crayons-1280.webp 1280w" sizes="(max-width: 760px) 60vw, 26vw" alt="" width="1280" height="853" loading="lazy" decoding="async">
-  </picture>
-</figure><span class="couverture-client">Generative Intelligence</span></div>
-    </div>
+    <dl class="chiffres" aria-label="Stardust Immersive in figures" data-iris-centre>
+      <div class="chiffre"><dt>projects in this portfolio</dt><dd><span class="chiffre-n" data-compte="6" style="--chiffres:1">6</span></dd></div><div class="chiffre"><dt>audiences, one method</dt><dd><span class="chiffre-n" data-compte="3" style="--chiffres:1">3</span></dd></div><div class="chiffre"><dt>worldwide · WXO 2026 shortlist</dt><dd><span class="chiffre-avant">Top </span><span class="chiffre-n" data-compte="12" style="--chiffres:2">12</span></dd></div><div class="chiffre"><dt>offices: New York and Paris</dt><dd><span class="chiffre-n" data-compte="2" style="--chiffres:1">2</span></dd></div>
+    </dl>
   </div>
 </section>
 <section class="projets" id="projects" data-filtres-section>
@@ -157,12 +132,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <p class="projets-etat visuellement-cache" aria-live="polite" data-filtres-etat></p>
     <ul class="projets-grille" data-anime="cascade" data-filtres-liste>
-      <li class="projet" data-publics="education communautes" style="--i:0">
+      <li class="projet projet--large" data-publics="education communautes" style="--i:0">
         <a class="projet-lien" href="/work/leap" data-libelle="LEAP">
-          <figure class="media projet-media" data-grok style="--cadrage:47% 48%;aspect-ratio:4 / 3;--cadrage-mobile:50% 48%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUEBv/EACMQAAICAQMDBQAAAAAAAAAAAAECAAMEESExBRJxBiNRYYH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAGREAAwEBAQAAAAAAAAAAAAAAAAECIRES/9oADAMBAAIRAxEAPwCj6oopbER6W01bkSBl4JWtShOhG51muw5nV8ftUBAra8RbjCmkCzIbbnaXFyloeX0gDGsstNa6tqefiJWx6D7jVMWJG31ETvcLUrmnXY6qK9lA8CZ8ytDyin8iJixonZACY79oC+NoiIDP/9k=);background-size:cover;background-position:47% 48%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cas-leap-illustration-mobile-640.webp 640w, /assets/images/grok/cas-leap-illustration-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 44vw">
-    <img src="/assets/images/grok/cas-leap-illustration-1280.webp" srcset="/assets/images/grok/cas-leap-illustration-640.webp 640w, /assets/images/grok/cas-leap-illustration-960.webp 960w, /assets/images/grok/cas-leap-illustration-1280.webp 1280w, /assets/images/grok/cas-leap-illustration-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 44vw" alt="An early-years classroom transformed into outer space with paper planets" width="1280" height="960" loading="lazy" decoding="async">
-  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+          <figure class="media projet-media" data-grok style="--cadrage:47% 48%;--cadrage-mobile:50% 48%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUEBv/EACMQAAICAQMDBQAAAAAAAAAAAAECAAMEESExBRJxBiNRYYH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAGREAAwEBAQAAAAAAAAAAAAAAAAECIRES/9oADAMBAAIRAxEAPwCj6oopbER6W01bkSBl4JWtShOhG51muw5nV8ftUBAra8RbjCmkCzIbbnaXFyloeX0gDGsstNa6tqefiJWx6D7jVMWJG31ETvcLUrmnXY6qK9lA8CZ8ytDyin8iJixonZACY79oC+NoiIDP/9k=);background-size:cover;background-position:47% 48%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cas-leap-illustration-mobile-640.webp 640w, /assets/images/grok/cas-leap-illustration-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 56vw">
+    <img src="/assets/images/grok/cas-leap-illustration-1280.webp" srcset="/assets/images/grok/cas-leap-illustration-640.webp 640w, /assets/images/grok/cas-leap-illustration-960.webp 960w, /assets/images/grok/cas-leap-illustration-1280.webp 1280w, /assets/images/grok/cas-leap-illustration-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 56vw" alt="An early-years classroom transformed into outer space with paper planets" width="1280" height="960" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia" data-mention>AI illustration</figcaption>
 </figure>
           <span class="projet-client">LEAP</span>
           <span class="projet-titre">Neuroscience-based, immersive learning for children</span>
@@ -171,11 +146,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           <span class="projet-publics"><span>Children &amp; Education</span><span>Brand &amp; Community Experiences</span></span>
           <span class="lien-fleche" aria-hidden="true">Read the case <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
-      </li><li class="projet" data-publics="education" style="--i:1">
+      </li><li class="projet projet--etroit" data-publics="education" style="--i:1">
         <a class="projet-lien" href="/work/tiny-treasures" data-libelle="Tiny Treasures">
-          <figure class="media projet-media" style="--cadrage:50% 58%;aspect-ratio:4 / 3;--cadrage-mobile:50% 58%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAeABgDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUCAwQG/8QAIRAAAgICAQUBAQAAAAAAAAAAAQIAAwQRIQUSEzFRMkH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAgT/xAAaEQADAQEBAQAAAAAAAAAAAAAAARECITGB/9oADAMBAAIRAxEAPwDo6mux1Uk7Ttm3HyFu/BBMWjJDVFW/g0JV0/qApuKWV6J4BEDOlKK07B41y1nTsAYRbmZKeQOQda+bhL+kUR43UmakbKByPepetlmRpm0WA44lNYrrZm8Y7VHqTTPfQKKFHzUz+cNOcvXUa7jYU8IYhmHPEJKrLZm7WHOt7hES4E9RyH//2Q==);background-size:cover;background-position:50% 58%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/tt-salle-mobile-640.webp 640w, /assets/images/tt-salle-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 44vw">
-    <img src="/assets/images/tt-salle-1280.webp" srcset="/assets/images/tt-salle-640.webp 640w, /assets/images/tt-salle-960.webp 960w, /assets/images/tt-salle-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 44vw" alt="A calm early childhood classroom with soft colours, low tables and small chairs" width="1280" height="1599" loading="lazy" decoding="async">
+          <figure class="media projet-media" style="--cadrage:50% 58%;--cadrage-mobile:50% 58%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAeABgDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUCAwQG/8QAIRAAAgICAQUBAQAAAAAAAAAAAQIAAwQRIQUSEzFRMkH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAgT/xAAaEQADAQEBAQAAAAAAAAAAAAAAARECITGB/9oADAMBAAIRAxEAPwDo6mux1Uk7Ttm3HyFu/BBMWjJDVFW/g0JV0/qApuKWV6J4BEDOlKK07B41y1nTsAYRbmZKeQOQda+bhL+kUR43UmakbKByPepetlmRpm0WA44lNYrrZm8Y7VHqTTPfQKKFHzUz+cNOcvXUa7jYU8IYhmHPEJKrLZm7WHOt7hES4E9RyH//2Q==);background-size:cover;background-position:50% 58%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/tt-salle-mobile-640.webp 640w, /assets/images/tt-salle-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 56vw">
+    <img src="/assets/images/tt-salle-1280.webp" srcset="/assets/images/tt-salle-640.webp 640w, /assets/images/tt-salle-960.webp 960w, /assets/images/tt-salle-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 56vw" alt="A calm early childhood classroom with soft colours, low tables and small chairs" width="1280" height="1599" loading="lazy" decoding="async">
   </picture>
 </figure>
           <span class="projet-client">Tiny Treasures</span>
@@ -185,11 +160,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           <span class="projet-publics"><span>Children &amp; Education</span></span>
           <span class="lien-fleche" aria-hidden="true">Read the case <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
-      </li><li class="projet" data-publics="education communautes" style="--i:2">
+      </li><li class="projet projet--etroit" data-publics="education communautes" style="--i:2">
         <a class="projet-lien" href="/work/tiny" data-libelle="TINY">
-          <figure class="media projet-media" style="--cadrage:50% 47%;aspect-ratio:4 / 3;--cadrage-mobile:50% 47%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUDBP/EACMQAAEEAgIABwAAAAAAAAAAAAEAAgQRAzEFIRITFCIyUWH/xAAXAQEBAQEAAAAAAAAAAAAAAAADAQAE/8QAHxEAAgICAQUAAAAAAAAAAAAAAQIAAwQRITM0QUJx/9oADAMBAAIRAxEAPwDiczP8MjfD7rqtqpC5YQXjG1hDdfhXbIDLqtmgspkKO2McgI6Wq022PEl1YoYKvJM288SpYy5RbK0EUXFOeHktFN+wURMj7nQt2ORw2pQnkg4qNdpyBPoh2iJa+lByu4PyRtZMAGiiIofELH9p/9k=);background-size:cover;background-position:50% 47%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/tiny-ecrans-mobile-640.webp 640w, /assets/images/tiny-ecrans-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 44vw">
-    <img src="/assets/images/tiny-ecrans-1280.webp" srcset="/assets/images/tiny-ecrans-640.webp 640w, /assets/images/tiny-ecrans-960.webp 960w, /assets/images/tiny-ecrans-1280.webp 1280w, /assets/images/tiny-ecrans-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 44vw" alt="Screens of the TINY app for parents and caregivers, with a rainbow and garden activities, on a coral background" width="1280" height="960" loading="lazy" decoding="async">
+          <figure class="media projet-media media--pose" style="--cadrage:50% 47%;--cadrage-mobile:50% 47%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUDBP/EACMQAAEEAgIABwAAAAAAAAAAAAEAAgQRAzEFIRITFCIyUWH/xAAXAQEBAQEAAAAAAAAAAAAAAAADAQAE/8QAHxEAAgICAQUAAAAAAAAAAAAAAQIAAwQRITM0QUJx/9oADAMBAAIRAxEAPwDiczP8MjfD7rqtqpC5YQXjG1hDdfhXbIDLqtmgspkKO2McgI6Wq022PEl1YoYKvJM288SpYy5RbK0EUXFOeHktFN+wURMj7nQt2ORw2pQnkg4qNdpyBPoh2iJa+lByu4PyRtZMAGiiIofELH9p/9k=);background-size:cover;background-position:50% 47%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/tiny-ecrans-mobile-640.webp 640w, /assets/images/tiny-ecrans-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 56vw">
+    <img src="/assets/images/tiny-ecrans-1280.webp" srcset="/assets/images/tiny-ecrans-640.webp 640w, /assets/images/tiny-ecrans-960.webp 960w, /assets/images/tiny-ecrans-1280.webp 1280w, /assets/images/tiny-ecrans-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 56vw" alt="Screens of the TINY app for parents and caregivers, with a rainbow and garden activities, on a coral background" width="1280" height="960" loading="lazy" decoding="async">
   </picture>
 </figure>
           <span class="projet-client">TINY</span>
@@ -199,11 +174,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           <span class="projet-publics"><span>Children &amp; Education</span><span>Brand &amp; Community Experiences</span></span>
           <span class="lien-fleche" aria-hidden="true">Read the case <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
-      </li><li class="projet" data-publics="organisations" style="--i:3">
+      </li><li class="projet projet--large" data-publics="organisations" style="--i:3">
         <a class="projet-lien" href="/work/generative-intelligence" data-libelle="Generative Intelligence">
-          <figure class="media projet-media" style="--cadrage:50% 52%;aspect-ratio:4 / 3;--cadrage-mobile:50% 52%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAMEBQYC/8QAIxAAAQMDBAIDAAAAAAAAAAAAAQACAwQREgUhMUEUM0JRcf/EABYBAQEBAAAAAAAAAAAAAAAAAAEDAv/EABkRAAMBAQEAAAAAAAAAAAAAAAABAjERQf/aAAwDAQACEQMRAD8Ag1GOQac2IMyaDtbpR0kBqaF0YeC5o+XAWiQPGMeZkDBy0blVmSCWnEcIMYvYkhSb6bS4ZFIxkFQ60l3cEfaLzPBFTyuxkzd3ZFtTPoOq8Oj0z0SfqsvaBQS2A4KIoXpSMOV04B078hfftERNaEn/2Q==);background-size:cover;background-position:50% 52%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/gi-atelier-mobile-640.webp 640w, /assets/images/gi-atelier-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 44vw">
-    <img src="/assets/images/gi-atelier-1280.webp" srcset="/assets/images/gi-atelier-640.webp 640w, /assets/images/gi-atelier-960.webp 960w, /assets/images/gi-atelier-1280.webp 1280w, /assets/images/gi-atelier-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 44vw" alt="Two participants drawing on black paper during a creative intelligence workshop" width="1280" height="960" loading="lazy" decoding="async">
+          <figure class="media projet-media" style="--cadrage:50% 52%;--cadrage-mobile:50% 52%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAMEBQYC/8QAIxAAAQMDBAIDAAAAAAAAAAAAAQACAwQREgUhMUEUM0JRcf/EABYBAQEBAAAAAAAAAAAAAAAAAAEDAv/EABkRAAMBAQEAAAAAAAAAAAAAAAABAjERQf/aAAwDAQACEQMRAD8Ag1GOQac2IMyaDtbpR0kBqaF0YeC5o+XAWiQPGMeZkDBy0blVmSCWnEcIMYvYkhSb6bS4ZFIxkFQ60l3cEfaLzPBFTyuxkzd3ZFtTPoOq8Oj0z0SfqsvaBQS2A4KIoXpSMOV04B078hfftERNaEn/2Q==);background-size:cover;background-position:50% 52%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/gi-atelier-mobile-640.webp 640w, /assets/images/gi-atelier-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 56vw">
+    <img src="/assets/images/gi-atelier-1280.webp" srcset="/assets/images/gi-atelier-640.webp 640w, /assets/images/gi-atelier-960.webp 960w, /assets/images/gi-atelier-1280.webp 1280w, /assets/images/gi-atelier-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 56vw" alt="Two participants drawing on black paper during a creative intelligence workshop" width="1280" height="960" loading="lazy" decoding="async">
   </picture>
 </figure>
           <span class="projet-client">Generative Intelligence</span>
@@ -213,12 +188,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           <span class="projet-publics"><span>Professionals &amp; Organizations</span></span>
           <span class="lien-fleche" aria-hidden="true">Read the case <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
-      </li><li class="projet" data-publics="organisations" style="--i:4">
+      </li><li class="projet projet--large" data-publics="organisations" style="--i:4">
         <a class="projet-lien" href="/work/scrpt" data-libelle="SCRPT">
-          <figure class="media projet-media" data-grok style="--cadrage:50% 55%;aspect-ratio:4 / 3;--cadrage-mobile:50% 55%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAQFBgP/xAAjEAACAgIBBAIDAAAAAAAAAAABAgADBBEhBRIUMUFRUnGR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgAB/8QAFhEBAQEAAAAAAAAAAAAAAAAAAQAC/9oADAMBAAIRAxEAPwDq+quHxlA/ITCxKj5TntOt+5Y112SigVsADskzwycjxCQhPc33CsgqrqKzSWJ0dRMvI6oqU7Ze740IiNBSXRvxVxxIMhVYcqD+xEQatzQZNaD0i/yIiGV//9k=);background-size:cover;background-position:50% 55%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cas-scrpt-mobile-640.webp 640w, /assets/images/grok/cas-scrpt-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 44vw">
-    <img src="/assets/images/grok/cas-scrpt-1280.webp" srcset="/assets/images/grok/cas-scrpt-640.webp 640w, /assets/images/grok/cas-scrpt-960.webp 960w, /assets/images/grok/cas-scrpt-1280.webp 1280w, /assets/images/grok/cas-scrpt-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 44vw" alt="A quiet armchair by a tall window with headphones resting on it" width="1280" height="960" loading="lazy" decoding="async">
-  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+          <figure class="media projet-media" data-grok style="--cadrage:50% 55%;--cadrage-mobile:50% 55%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAAAAQFBgP/xAAjEAACAgIBBAIDAAAAAAAAAAABAgADBBEhBRIUMUFRUnGR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAgAB/8QAFhEBAQEAAAAAAAAAAAAAAAAAAQAC/9oADAMBAAIRAxEAPwDq+quHxlA/ITCxKj5TntOt+5Y112SigVsADskzwycjxCQhPc33CsgqrqKzSWJ0dRMvI6oqU7Ze740IiNBSXRvxVxxIMhVYcqD+xEQatzQZNaD0i/yIiGV//9k=);background-size:cover;background-position:50% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cas-scrpt-mobile-640.webp 640w, /assets/images/grok/cas-scrpt-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 56vw">
+    <img src="/assets/images/grok/cas-scrpt-1280.webp" srcset="/assets/images/grok/cas-scrpt-640.webp 640w, /assets/images/grok/cas-scrpt-960.webp 960w, /assets/images/grok/cas-scrpt-1280.webp 1280w, /assets/images/grok/cas-scrpt-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 56vw" alt="A quiet armchair by a tall window with headphones resting on it" width="1280" height="960" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia" data-mention>AI illustration</figcaption>
 </figure>
           <span class="projet-client">SCRPT</span>
           <span class="projet-titre">A new model for corporate learning</span>
@@ -227,12 +202,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
           <span class="projet-publics"><span>Professionals &amp; Organizations</span></span>
           <span class="lien-fleche" aria-hidden="true">Read the case <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         </a>
-      </li><li class="projet" data-publics="organisations communautes" style="--i:5">
+      </li><li class="projet projet--etroit" data-publics="organisations communautes" style="--i:5">
         <a class="projet-lien" href="/work/facc" data-libelle="FACC New York">
-          <figure class="media projet-media" data-grok style="--cadrage:47% 45%;aspect-ratio:4 / 3;--cadrage-mobile:50% 45%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAGAABAQADAAAAAAAAAAAAAAAAAAUBAgP/xAAjEAACAgIABQUAAAAAAAAAAAAAAQIDBAYFERIhMRUiMjOB/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABkRAQEAAwEAAAAAAAAAAAAAAAABESFBUf/aAAwDAQACEQMRAD8AobJd6bixyKYJz6yMtwzOn6a2d9j4rh8TxFTTfFSUufcgwxKFH3ZlSY5PVXai9mvusSlTBc2CRKmqq1NZEJrz2BpMJqfH5fhqwB8QxHwwAKB//9k=);background-size:cover;background-position:47% 45%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cas-facc-mobile-640.webp 640w, /assets/images/grok/cas-facc-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 44vw">
-    <img src="/assets/images/grok/cas-facc-1280.webp" srcset="/assets/images/grok/cas-facc-640.webp 640w, /assets/images/grok/cas-facc-960.webp 960w, /assets/images/grok/cas-facc-1280.webp 1280w, /assets/images/grok/cas-facc-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 44vw" alt="An empty small stage with a single microphone stand in a pool of warm light" width="1280" height="960" loading="lazy" decoding="async">
-  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+          <figure class="media projet-media" data-grok style="--cadrage:47% 45%;--cadrage-mobile:50% 45%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAGAABAQADAAAAAAAAAAAAAAAAAAUBAgP/xAAjEAACAgIABQUAAAAAAAAAAAAAAQIDBAYFERIhMRUiMjOB/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABkRAQEAAwEAAAAAAAAAAAAAAAABESFBUf/aAAwDAQACEQMRAD8AobJd6bixyKYJz6yMtwzOn6a2d9j4rh8TxFTTfFSUufcgwxKFH3ZlSY5PVXai9mvusSlTBc2CRKmqq1NZEJrz2BpMJqfH5fhqwB8QxHwwAKB//9k=);background-size:cover;background-position:47% 45%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cas-facc-mobile-640.webp 640w, /assets/images/grok/cas-facc-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 56vw">
+    <img src="/assets/images/grok/cas-facc-1280.webp" srcset="/assets/images/grok/cas-facc-640.webp 640w, /assets/images/grok/cas-facc-960.webp 960w, /assets/images/grok/cas-facc-1280.webp 1280w, /assets/images/grok/cas-facc-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 56vw" alt="An empty small stage with a single microphone stand in a pool of warm light" width="1280" height="960" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia" data-mention>AI illustration</figcaption>
 </figure>
           <span class="projet-client">FACC New York</span>
           <span class="projet-titre">A new perspective on leadership</span>
@@ -245,45 +220,16 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </ul>
   </div>
 </section>
-<section class="trois-publics sombre" id="audiences">
-  <div class="conteneur">
-    <div class="tete-section">
-      <p class="surtitre">Three audiences</p>
-      <h2 data-anime="lignes">One approach, three audiences.</h2>
-      <p class="chapo" data-anime>Our work spans EdTech, corporate leadership, early childhood curricula and immersive brand experiences. The approach stays the same: strategic design grounded in how people learn, change and grow.</p>
-    </div>
-    <ol class="trois-publics-liste" data-anime="cascade">
-      <li>
-        <svg class="orbite" viewBox="0 0 80 80" aria-hidden="true" data-visuel><circle cx="40" cy="40" r="30"/><circle class="orbite-sphere" cx="62" cy="20" r="6"/></svg>
-        <h3>Children &amp; Education</h3>
-        <p class="public-accroche">Preparing children for a world we cannot fully predict.</p>
-        <p>Educational programs that build knowledge along with curiosity, creativity, critical thinking, adaptability, collaboration and confidence.</p>
-        <a class="lien-fleche" href="?public=education#projects" data-sans-transition data-filtre-lien="education">See the projects <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      </li><li>
-        <svg class="orbite" viewBox="0 0 80 80" aria-hidden="true" data-visuel><circle cx="40" cy="40" r="30"/><circle class="orbite-sphere" cx="18" cy="40" r="6"/></svg>
-        <h3>Professionals &amp; Organizations</h3>
-        <p class="public-accroche">Helping people perform, adapt, connect and grow.</p>
-        <p>Learning, leadership and engagement experiences that support organizational performance and individual well-being.</p>
-        <a class="lien-fleche" href="?public=organisations#projects" data-sans-transition data-filtre-lien="organisations">See the projects <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      </li><li>
-        <svg class="orbite" viewBox="0 0 80 80" aria-hidden="true" data-visuel><circle cx="40" cy="40" r="30"/><circle class="orbite-sphere" cx="40" cy="70" r="6"/></svg>
-        <h3>Brand &amp; Community Experiences</h3>
-        <p class="public-accroche">Genuine relationships with the people organizations serve.</p>
-        <p>Brand-aligned programs, community experiences and events that bring people together around what matters.</p>
-        <a class="lien-fleche" href="?public=communautes#projects" data-sans-transition data-filtre-lien="communautes">See the projects <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      </li>
-    </ol>
-  </div>
-</section>
 <section class="appel" id="appel" data-effet="rassemblement">
   <canvas class="appel-canvas" data-poussiere="rassemblement" aria-hidden="true"></canvas>
   <div class="conteneur appel-contenu">
-    <h2 class="appel-titre" data-anime="lignes">Ready to build what grows your business?</h2>
-    <p class="appel-texte" data-anime>You have a program, an experience or a brand idea you haven’t launched yet, or a sense that your organization needs to change direction. Let’s talk about it.</p>
+    <h2 class="appel-titre" data-anime="lignes">Your project could be the next one here.</h2>
+    <p class="appel-texte" data-anime>Six projects, three audiences, one method. Tell us what you have in mind, and we will show you where we would start.</p>
     <p class="appel-actions" data-anime>
       <a class="bouton bouton--grand" href="/contact" data-libelle="Contact" data-survol="magnetique" data-cible-poussiere>Let’s talk</a>
       <span class="appel-email">Or write to <a href="mailto:anna@stardustimmersive.io">anna@stardustimmersive.io</a></span>
     </p>
+    <p class="appel-preuve" data-anime><span class="etoile" aria-hidden="true"></span>Shortlisted · WXO World Experience Awards 2026</p>
   </div>
 </section>
 </main>
@@ -301,7 +247,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <div>
       <p class="pied-titre">Contact</p>
       <ul>
-        <li><a href="mailto:anna@stardustimmersive.io">anna@stardustimmersive.io</a></li>
+        <li><a href="mailto:anna@stardustimmersive.io">anna@<wbr>stardustimmersive.io</a></li>
         <li><a href="https://www.linkedin.com/company/stardust-immersive" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
         <li><a href="https://www.annacley.com" target="_blank" rel="noopener">Founded by Anna Cley<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
       </ul>
@@ -315,7 +261,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </ul>
     </div>
   </div>
-  <div class="conteneur pied-bas"><p>Mock-up: forms are simulated and nothing is sent.</p><p>© 2026 Stardust Immersive LLC</p></div>
+  <div class="conteneur pied-bas"><p>Mock-up: forms are simulated and nothing is sent. Images marked “AI illustration” were generated with AI.</p><p>© 2026 Stardust Immersive LLC</p></div>
 </footer>
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="mailto:anna@stardustimmersive.io">Email</a>

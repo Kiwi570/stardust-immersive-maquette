@@ -1,12 +1,33 @@
 {
-  "siteActuel": "www.stardustimmersive.io",
-  "pagesTypes": ["/", "/work", "/work/leap", "/about", "/contact"],
-  "effets": ["poussiere", "methode", "trajectoire", "rassemblement", "couvertures", "anneau", "capacites", "horloges", "suite", "trainee"],
-  "grille": { "dispenses": {
-    "manipuler": "v11 : objet à manipuler non obligatoire ; la poussière s'ordonne au défilement",
-    "fil": "v11 : l'idée vit à trois endroits seulement (intro, méthode, appel final), sans fil décoratif",
-    "typo": "v11 : conseil seulement",
-    "scene": "v11 : conseil seulement",
-    "retour": "v11 : conseil seulement"
-  } }
+ "siteActuel": "www.stardustimmersive.io",
+ "pagesTypes": [
+  "/",
+  "/work",
+  "/work/leap",
+  "/about",
+  "/contact"
+ ],
+ "effets": [
+  "poussiere",
+  "methode",
+  "fit",
+  "repere",
+  "trajectoire",
+  "rassemblement",
+  "anneau",
+  "capacites",
+  "horloges",
+  "suite",
+  "trainee",
+  "logos"
+ ],
+ "grille": {
+  "dispenses": {
+   "manipuler": "v11 : objet à manipuler non obligatoire ; la poussière s'ordonne au défilement",
+   "fil": "v11 : l'idée vit à trois endroits seulement (intro, méthode, appel final), sans fil décoratif",
+   "typo": "v11 : conseil seulement",
+   "scene": "v11 : conseil seulement",
+   "retour": "v11 : conseil seulement"
+  }
+ }
 }

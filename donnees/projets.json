@@ -50,7 +50,11 @@
    "leap-animaux",
    "leap-foret",
    "leap-terre"
-  ]
+  ],
+  "repere": {
+   "valeur": "×2",
+   "texte": "enrollment in under a year"
+  }
  },
  {
   "slug": "tiny-treasures",
@@ -85,12 +89,17 @@
   "temoignage": 0,
   "couverture": "tt-salle",
   "galerie": [
-   "grok/cas-tiny-treasures-illustration"
+   "tt-salle"
   ],
   "documents": [
    "tt-affiche",
    "tt-programme"
-  ]
+  ],
+  "repere": {
+   "valeur": "Core",
+   "texte": "part of the school’s program identity"
+  },
+  "bande": "grok/cas-tiny-treasures-illustration"
  },
  {
   "slug": "tiny",
@@ -128,7 +137,14 @@
    "tiny-ecrans-3",
    "tiny-ecrans-4"
   ],
-  "documents": []
+  "documents": [],
+  "repere": {
+   "valeur": "4/4",
+   "nombre": 4,
+   "suffixe": "/4",
+   "texte": "concept, framework, brand and UX architecture complete"
+  },
+  "pose": true
  },
  {
   "slug": "generative-intelligence",
@@ -172,7 +188,11 @@
    "gi-equipe",
    "gi-crayons"
   ],
-  "documents": []
+  "documents": [],
+  "repere": {
+   "valeur": "Market-ready",
+   "texte": "a corporate offer that speaks clearly to executives"
+  }
  },
  {
   "slug": "scrpt",
@@ -205,7 +225,11 @@
   "temoignage": 2,
   "couverture": "grok/cas-scrpt",
   "galerie": [],
-  "documents": []
+  "documents": [],
+  "repere": {
+   "valeur": "Digital scale",
+   "texte": "with the depth of a live experience"
+  }
  },
  {
   "slug": "facc",
@@ -239,6 +263,10 @@
   "audience": "French entrepreneurs and executives based in New York City.",
   "couverture": "grok/cas-facc",
   "galerie": [],
-  "documents": []
+  "documents": [],
+  "repere": {
+   "valeur": "Next day",
+   "texte": "tools participants could use right away"
+  }
  }
 ]

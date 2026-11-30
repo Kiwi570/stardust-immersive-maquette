@@ -1,0 +1,15 @@
+{
+ "id": "20261130-140546-standard-cible-partiel",
+ "date": "2026-11-30T14:06:58.737Z",
+ "niveau": "standard",
+ "pages": "/work/facc,/contact,/",
+ "etapes": [
+  "mesures"
+ ],
+ "version": "2",
+ "echecs": 1,
+ "aRegarder": 3,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

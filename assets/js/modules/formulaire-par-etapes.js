@@ -3,7 +3,7 @@
 // en français, liés aux champs par aria-describedby), le récapitulatif modifiable et un envoi simulé :
 // aucun envoi réel, un événement « formulaire:envoye » porte les données, et un lien mailto: de repli est possible.
 // Sans JavaScript : toutes les étapes sont visibles et le formulaire reste un formulaire HTML ordinaire.
-import { rafraichir } from '../socle/index.js?v=1';
+import { rafraichir } from '../socle/index.js?v=2';
 const pret = async () => ({ calme: false, gsap: window.gsap, rafraichir });
 
 const MESSAGES = {

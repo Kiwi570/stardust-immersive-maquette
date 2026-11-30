@@ -3,9 +3,13 @@
    nuage, ligne, figure, structure, pulsation, grille, anneau, logo, traînée.
    - Le dessin est piloté par le temps écoulé (même vitesse sur un appareil lent) et ne tourne qu'à l'écran (boucle du socle).
    - Le flottement s'éteint de lui-même quelques secondes après le dernier réveil (défilement, changement de forme) :
-     rien ne bouge seul plus de 5 s, et plus rien n'est dessiné au repos.
+     rien ne bouge seul plus de 5 s, et plus rien n'est dessiné au repos. Exception voulue (option « vivant ») :
+     la poussière du premier écran garde un flottement lent tant qu'elle est à l'écran (la boucle s'arrête hors écran).
+   - Option « souris » : les grains s'écartent doucement autour du pointeur (souris seulement). L'écart se calcule sur la
+     position de base du grain, pas sur sa position courante : aucune boucle de rétroaction, il se stabilise dès que la
+     souris s'arrête.
    - Aucune lecture de mise en page pendant le défilement : la boîte de la forme est mesurée au redimensionnement. */
-import { boucle } from './socle/index.js?v=1';
+import { boucle } from './socle/index.js?v=2';
 
 const PALETTES = {
   clair: ['#2F3FE0', '#4D7FE6', '#8CC4F8', '#1E3FB0', '#D9B26A', '#6FA6F2'],
@@ -105,6 +109,16 @@ export class Poussiere {
     this.mesurer();
     new ResizeObserver(() => { this.mesurer(); this.reveiller(); }).observe(canvas);
     this.b = boucle(canvas, (dt, t) => this.dessiner(dt, t));
+    if (this.o.souris && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      const zone = canvas.closest('section') || canvas.parentElement;
+      this.souris = null;
+      zone.addEventListener('pointermove', (e) => {
+        if (e.pointerType !== 'mouse') return;
+        const r = canvas.getBoundingClientRect();
+        this.souris = { x: e.clientX - r.left, y: e.clientY - r.top };
+      }, { passive: true });
+      zone.addEventListener('pointerleave', () => { this.souris = null; }, { passive: true });
+    }
   }
 
   /* Taille réelle du canvas et repos des grains (autour d'un élément s'il y en a un). */
@@ -152,6 +166,7 @@ export class Poussiere {
     if (Math.abs(this.kCible - this.k) < 0.0005) this.k = this.kCible;
     const bouge = this.activite > 0.02 || Math.abs(this.k - avant) > 0.0002 || this.premier;
     this.activite *= Math.exp(-dt / 1.6);
+    if (this.o.vivant) this.activite = Math.max(this.activite, this.o.vivant);
     if (!bouge) return;
     this.t += dt * (0.4 + this.activite);
     const ctx = this.ctx, B = this.boite, T = this.t;
@@ -167,7 +182,11 @@ export class Poussiere {
       if (g.an && this.nom === 'pulsation') { const p = 1 + Math.sin(T * 2.2 - g.an * 0.9) * 0.05 * (0.3 + this.activite); tx = B.x + B.w * (0.5 + (g.tx - 0.5) * p); ty = B.y + B.h * (0.5 + (g.ty - 0.5) * p); }
       if (this.nom === 'anneau' || this.o.tourne) { const a = T * 0.15, cx = B.x + B.w / 2, cy = B.y + B.h / 2, dx = tx - cx, dy = ty - cy; tx = cx + dx * Math.cos(a) - dy * Math.sin(a); ty = cy + dx * Math.sin(a) + dy * Math.cos(a); }
       const ox = Math.sin(T * g.v * 1.3 + g.ph) * 2.5 * this.activite * kg;
-      const gx = rx + (tx - rx) * kg + ox, gy = ry + (ty - ry) * kg;
+      let gx = rx + (tx - rx) * kg + ox, gy = ry + (ty - ry) * kg;
+      if (this.souris) {
+        const dx = gx - this.souris.x, dy = gy - this.souris.y, d = Math.hypot(dx, dy), R = 150;
+        if (d < R && d > 0.01) { const f = (1 - d / R) * (1 - d / R) * 54; gx += (dx / d) * f; gy += (dy / d) * f; }
+      }
       if (g.x === null) { g.x = gx; g.y = gy; }
       g.x += (gx - g.x) * lissage; g.y += (gy - g.y) * lissage;
       const r = (1.4 + g.s * 1.6) * (this.o.grains || 1);
