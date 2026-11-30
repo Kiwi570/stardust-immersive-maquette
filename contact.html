@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en" data-v="1" data-page="contact" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Let’s talk: Stardust Immersive</title>
+<meta name="description" content="Tell us what you have in mind: rethink a learning experience, engage your audience, or bring a bold vision to life.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://stardust-immersive-maquette.vercel.app/contact">
+<style>:root{--fond:#F6F3EE;--texte:#1B1733;--voile-fond:#14122B;--ouverture-fond:#14122B;--menu-fond:#14122B}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/modules.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F6F3EE">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stardust Immersive">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Let’s talk: Stardust Immersive">
+<meta property="og:description" content="Tell us what you have in mind: rethink a learning experience, engage your audience, or bring a bold vision to life.">
+<meta property="og:url" content="https://stardust-immersive-maquette.vercel.app/contact">
+<meta property="og:image" content="https://stardust-immersive-maquette.vercel.app/assets/partage/contact-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Let’s talk with Stardust Immersive">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Stardust Immersive","legalName":"Stardust Immersive LLC","url":"https://stardust-immersive-maquette.vercel.app/","email":"anna@stardustimmersive.io","description":"A New York-based creative strategy and learning experience consultancy, with offices in New York and Paris.","areaServed":["New York","Paris"],"founder":{"@type":"Person","name":"Anna Cley","url":"https://www.annacley.com"},"sameAs":["https://www.linkedin.com/company/stardust-immersive"],"knowsAbout":["Creative strategy","Program strategy","Learning experience design","Corporate learning","Multisensory design","Impact evaluation"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/marque.png" alt="" width="64" height="55"><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <canvas class="ouverture-canvas" data-poussiere-intro></canvas>
+  <img class="ouverture-logo" src="/assets/images/marque.png" alt="" width="128" height="110" data-ouverture-objet>
+  <p class="ouverture-nom">Stardust Immersive</p>
+  <p class="ouverture-ligne">From strategy to experience</p>
+</div>
+<a class="evitement" href="#contenu">Skip to content</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Home" aria-label="Stardust Immersive, home">
+      <img src="/assets/images/logo-fonce.png" alt="" width="160" height="48">
+    </a>
+    <nav data-nav aria-label="Main navigation">
+      <ul>
+        <li><a href="/#what-we-do" data-libelle="Home">What we do</a></li>
+        <li><a href="/work" data-libelle="Our work">Our work</a></li>
+        <li><a href="/about" data-libelle="About">About</a></li>
+      </ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact" aria-current="page" data-survol="magnetique">Let’s talk</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Close"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Close</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Home">Home</a></li><li style="--i:1"><a href="/work" class="menu-lien" data-libelle="Our work">Our work</a></li><li style="--i:2"><a href="/about" class="menu-lien" data-libelle="About">About</a></li><li style="--i:3"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p class="menu-pied"><span class="menu-villes">New York | Paris</span><span class="email-texte">anna@stardustimmersive.io</span></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="contact-tete" id="debut">
+  <div class="conteneur contact-grille">
+    <div class="contact-gauche">
+      <p class="surtitre" data-anime="gsap" data-info-cle>Contact · New York | Paris</p>
+      <div class="contact-titre-bloc" data-iris-centre><h1 class="titre-ouverture contact-titre" data-anime="gsap"><span class="ligne-masque"><span class="ligne">Let’s</span></span><span class="ligne-masque"><span class="ligne"><em>talk.</em></span></span></h1></div>
+      <p class="contact-intro" data-anime="gsap">Whether you’re looking to rethink a learning experience, engage your audience, or bring a bold vision to life, we’d love to hear from you. Tell us what you have in mind, and we will get in touch.</p>
+      <p class="contact-actions" data-anime="gsap"><a class="bouton" href="#form" data-sans-transition data-action-principale data-commencer>Start your request</a></p>
+      <div class="contact-coord" data-anime="gsap">
+        <p class="contact-ecrire">Write to Anna directly</p>
+        <p class="contact-email"><span class="email-texte" data-email>anna@stardustimmersive.io</span><button type="button" class="copier" data-copier="anna@stardustimmersive.io" data-libelle-copie="Copied">Copy</button></p>
+        <p class="contact-villes">New York | Paris</p>
+        <p><a class="lien-souligne" href="https://www.linkedin.com/company/stardust-immersive" target="_blank" rel="noopener">Stardust Immersive on LinkedIn<span class="visuellement-cache"> (opens in a new tab)</span></a></p>
+      </div>
+      <figure class="media contact-media arche" data-grok data-fx="parallaxe" data-fx-force="6" style="--cadrage:41% 63%;aspect-ratio:4 / 5;--cadrage-mobile:41% 63%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAeABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgP/xAAkEAACAgIBBAEFAAAAAAAAAAABAgADBBESBRMhMRQyQUJxkf/EABcBAAMBAAAAAAAAAAAAAAAAAAACAwT/xAAaEQADAQADAAAAAAAAAAAAAAAAAQIRAyEx/9oADAMBAAIRAxEAPwCpmDfUV/Uc7HOrkJOyshPnoGdQxHrcrYzA1iKOJGhGR+fgj1CZ6ubF01anX5ahNPHKc+kqeMjZWDfkul5XgV+5lTGutWkDmAVHnxG7Mg1niFBE5tlBho1r/Jmpt9FVgpkZDEcDcAG+qE04pZt9oQhLwGf/2Q==);background-size:cover;background-position:41% 63%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/contact-studio-mobile-640.webp 640w, /assets/images/grok/contact-studio-mobile-1080.webp 1080w" sizes="(max-width: 760px) 80vw, 30vw">
+    <img src="/assets/images/grok/contact-studio-1280.webp" srcset="/assets/images/grok/contact-studio-640.webp 640w, /assets/images/grok/contact-studio-960.webp 960w, /assets/images/grok/contact-studio-1280.webp 1280w" sizes="(max-width: 760px) 80vw, 30vw" alt="Two chairs facing each other in a sunlit studio, ready for a first conversation" width="1280" height="1600" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+</figure>
+    </div>
+    <div class="fpe" data-module="formulaire-par-etapes" id="form" data-masque-barre>
+      <div class="fpe__carton">
+        <form class="fpe__form" action="mailto:anna@stardustimmersive.io" method="post" enctype="text/plain" novalidate>
+          <fieldset class="fpe__etape" data-etape="Your project">
+            <legend class="fpe__legende"><h2 class="fpe__titre" tabindex="-1">What do you have in mind?</h2></legend>
+            <div class="fpe__groupe fpe__cartes" role="radiogroup" data-libelle="Intention">
+              <label class="fpe__carte"><input type="radio" name="intention" value="Rethink a learning experience" required><svg class="fpe__icone" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 24 C6 14 12 8 16 8 S26 14 26 24"/><circle cx="16" cy="18" r="3"/></svg><span class="fpe__carte-titre">Rethink a learning experience</span><span class="fpe__carte-texte">A program, a curriculum or a training that should do more.</span></label><label class="fpe__carte"><input type="radio" name="intention" value="Engage your audience" required><svg class="fpe__icone" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="4"/><circle cx="16" cy="16" r="10"/></svg><span class="fpe__carte-titre">Engage your audience</span><span class="fpe__carte-texte">Employees, families, members or a community.</span></label><label class="fpe__carte"><input type="radio" name="intention" value="Bring a bold vision to life" required><svg class="fpe__icone" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L19 13 L28 16 L19 19 L16 28 L13 19 L4 16 L13 13 Z"/></svg><span class="fpe__carte-titre">Bring a bold vision to life</span><span class="fpe__carte-texte">A new initiative, product or experience.</span></label><label class="fpe__carte"><input type="radio" name="intention" value="Something else" required><svg class="fpe__icone" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 10 H26 M6 16 H20 M6 22 H14"/></svg><span class="fpe__carte-titre">Something else</span><span class="fpe__carte-texte">Tell us in your own words.</span></label>
+            </div>
+            <fieldset class="fpe__groupe" data-libelle="Who is it for?">
+              <legend class="fpe__groupe-titre">Who is it for?</legend>
+              <div class="fpe__puces">
+                <label class="fpe__puce"><input type="radio" name="public" value="Children &amp; Education" data-cle="education">Children &amp; Education</label><label class="fpe__puce"><input type="radio" name="public" value="Professionals &amp; Organizations" data-cle="organisations">Professionals &amp; Organizations</label><label class="fpe__puce"><input type="radio" name="public" value="Brand &amp; Community Experiences" data-cle="communautes">Brand &amp; Community Experiences</label>
+              </div>
+            </fieldset>
+            <div class="fpe__champ fpe__champ--projet" data-projet-champ hidden>
+              <label for="f-projet">Related project</label>
+              <select id="f-projet" name="projet" data-libelle="Related project">
+                <option value="">—</option>
+                <option value="leap">LEAP: Neuroscience-based, immersive learning for children</option><option value="tiny-treasures">Tiny Treasures: Early childhood learning ecosystem for educators</option><option value="tiny">TINY: Educational ecosystem for parents &amp; caregivers</option><option value="generative-intelligence">Generative Intelligence: Generative Intelligence</option><option value="scrpt">SCRPT: A new model for corporate learning</option><option value="facc">FACC New York: A new perspective on leadership</option>
+              </select>
+            </div>
+          </fieldset>
+          <fieldset class="fpe__etape" data-etape="About you">
+            <legend class="fpe__legende"><h2 class="fpe__titre" tabindex="-1">Who are we talking to?</h2></legend>
+            <div class="fpe__grille">
+              <div class="fpe__champ"><label for="f-prenom">First name <i aria-hidden="true">*</i></label><input id="f-prenom" name="prenom" type="text" autocomplete="given-name" required></div>
+              <div class="fpe__champ"><label for="f-nom">Last name <i aria-hidden="true">*</i></label><input id="f-nom" name="nom" type="text" autocomplete="family-name" required></div>
+              <div class="fpe__champ"><label for="f-email">Email <i aria-hidden="true">*</i></label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+              <div class="fpe__champ"><label for="f-tel">Phone <i aria-hidden="true">*</i></label><input id="f-tel" name="tel" type="tel" autocomplete="tel" required></div>
+              <div class="fpe__champ"><label for="f-societe">Company name <i aria-hidden="true">*</i></label><input id="f-societe" name="societe" type="text" autocomplete="organization" required></div>
+              <div class="fpe__champ"><label for="f-fonction">Role at your company <i aria-hidden="true">*</i></label><input id="f-fonction" name="fonction" type="text" autocomplete="organization-title" required></div>
+            </div>
+          </fieldset>
+          <fieldset class="fpe__etape" data-etape="Your message">
+            <legend class="fpe__legende"><h2 class="fpe__titre" tabindex="-1">Tell us what you have in mind.</h2></legend>
+            <div class="fpe__champ"><label for="f-message">Message <i aria-hidden="true">*</i></label><textarea id="f-message" name="message" rows="6" required aria-describedby="f-message-aide"></textarea><p class="fpe__aide" id="f-message-aide">A few lines are enough: context, audience, timing.</p></div>
+            <p class="mention-donnees">Your details are only used to reply to your request. <a href="#confidentialite">Privacy policy: to be completed</a>.</p>
+          </fieldset>
+          <fieldset class="fpe__etape" data-etape="Summary" data-recap>
+            <legend class="fpe__legende"><h2 class="fpe__titre" tabindex="-1">Check your request</h2></legend>
+            <div class="fpe__recap"></div>
+          </fieldset>
+          <div class="fpe__nav">
+            <button type="button" class="fpe__bouton fpe__bouton--ligne" data-precedent>Back</button>
+            <button type="button" class="fpe__bouton" data-suivant>Continue</button>
+            <button type="submit" class="fpe__bouton">Send (simulated)</button>
+          </div>
+        </form>
+        <div class="fpe__fin" hidden>
+          <svg class="fpe__coche" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28"/><path d="M20 33 L29 42 L45 24"/></svg>
+          <h2 tabindex="-1">Thank you, your request is ready.</h2>
+          <p>Simulated request: nothing has been sent. On the final site, it will reach Stardust Immersive.</p>
+          <p data-resume></p>
+          <div class="fpe__fin-actions"><button type="button" class="fpe__bouton fpe__bouton--ligne" data-recommencer>New request</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="suite" id="next-steps">
+  <div class="conteneur suite-grille">
+    <div>
+      <p class="surtitre">What happens next</p>
+      <h2 data-anime="lignes">A first conversation, then Discovery.</h2>
+    </div>
+    <ol class="suite-liste" data-effet="suite">
+      <li style="--i:0"><span class="suite-num">01</span><p>You tell us what you have in mind.</p></li><li style="--i:1"><span class="suite-num">02</span><p>We get in touch to set up a first conversation.</p></li><li style="--i:2"><span class="suite-num">03</span><p>We start where every project starts: understanding the objective, the audience, the context and the opportunity.</p></li>
+      <svg class="suite-trait" viewBox="0 0 10 300" preserveAspectRatio="none" aria-hidden="true" data-visuel><path d="M5 0 V300"/></svg>
+    </ol>
+  </div>
+</section>
+<section class="villes sombre" id="offices">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Two offices, one team.</h2>
+    <div class="villes-grille" data-effet="horloges">
+      <article class="ville">
+        <svg class="cadran" viewBox="0 0 100 100" aria-hidden="true" data-visuel><circle cx="50" cy="50" r="46"/><line class="aiguille-h" x1="50" y1="50" x2="50" y2="26"/><line class="aiguille-m" x1="50" y1="50" x2="50" y2="14"/><circle class="cadran-sphere" cx="50" cy="50" r="5"/></svg>
+        <h3>New York</h3>
+        <p class="ville-heure"><span class="visuellement-cache">Local time: </span><time data-fuseau="America/New_York">Eastern Time</time></p>
+      </article><article class="ville">
+        <svg class="cadran" viewBox="0 0 100 100" aria-hidden="true" data-visuel><circle cx="50" cy="50" r="46"/><line class="aiguille-h" x1="50" y1="50" x2="50" y2="26"/><line class="aiguille-m" x1="50" y1="50" x2="50" y2="14"/><circle class="cadran-sphere" cx="50" cy="50" r="5"/></svg>
+        <h3>Paris</h3>
+        <p class="ville-heure"><span class="visuellement-cache">Local time: </span><time data-fuseau="Europe/Paris">Central European Time</time></p>
+      </article>
+    </div>
+    <p class="villes-note">To meet in New York or in Paris, write to anna@stardustimmersive.io.</p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.png" alt="Stardust Immersive" width="200" height="60" loading="lazy">
+      <p>A creative strategy and learning experience consultancy.</p>
+      <p class="pied-villes">New York | Paris</p>
+    </div>
+    <nav aria-label="Site map">
+      <p class="pied-titre">Site map</p>
+      <ul><li><a href="/" data-libelle="Home">Home</a></li><li><a href="/work" data-libelle="Our work">Our work</a></li><li><a href="/about" data-libelle="About">About</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <ul>
+        <li><a href="mailto:anna@stardustimmersive.io">anna@stardustimmersive.io</a></li>
+        <li><a href="https://www.linkedin.com/company/stardust-immersive" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
+        <li><a href="https://www.annacley.com" target="_blank" rel="noopener">Founded by Anna Cley<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="pied-titre">Legal</p>
+      <ul class="pied-legal">
+        <li>Legal notice: to be completed</li>
+        <li id="confidentialite">Privacy policy: to be completed</li>
+        <li><a href="#haut" data-sans-transition>Back to top</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mock-up: forms are simulated and nothing is sent.</p><p>© 2026 Stardust Immersive LLC</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:anna@stardustimmersive.io">Email</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Let’s talk</a>
+</div>
+<dialog class="visionneuse" data-visionneuse data-recouvrement aria-label="Enlarge">
+  <button type="button" class="visionneuse-fermer" data-visionneuse-fermer>Close</button>
+  <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" data-visionneuse-image>
+</dialog>
+</body>
+</html>

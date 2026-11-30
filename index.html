@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en" data-v="1" data-page="accueil" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stardust Immersive: creative strategy and learning experience design</title>
+<meta name="description" content="We help organizations build strategic programs and create impactful learning experiences, from strategy and design to implementation and measurement. New York | Paris.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://stardust-immersive-maquette.vercel.app/">
+<style>:root{--fond:#F6F3EE;--texte:#1B1733;--voile-fond:#14122B;--ouverture-fond:#14122B;--menu-fond:#14122B}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/modules.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F6F3EE">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stardust Immersive">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Stardust Immersive: creative strategy and learning experience design">
+<meta property="og:description" content="We help organizations build strategic programs and create impactful learning experiences, from strategy and design to implementation and measurement. New York | Paris.">
+<meta property="og:url" content="https://stardust-immersive-maquette.vercel.app/">
+<meta property="og:image" content="https://stardust-immersive-maquette.vercel.app/assets/partage/accueil-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Stardust Immersive: great ideas need the right structure to come to life">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Stardust Immersive","legalName":"Stardust Immersive LLC","url":"https://stardust-immersive-maquette.vercel.app/","email":"anna@stardustimmersive.io","description":"A New York-based creative strategy and learning experience consultancy, with offices in New York and Paris.","areaServed":["New York","Paris"],"founder":{"@type":"Person","name":"Anna Cley","url":"https://www.annacley.com"},"sameAs":["https://www.linkedin.com/company/stardust-immersive"],"knowsAbout":["Creative strategy","Program strategy","Learning experience design","Corporate learning","Multisensory design","Impact evaluation"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/marque.png" alt="" width="64" height="55"><span data-voile-libelle>Home</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <canvas class="ouverture-canvas" data-poussiere-intro></canvas>
+  <img class="ouverture-logo" src="/assets/images/marque.png" alt="" width="128" height="110" data-ouverture-objet>
+  <p class="ouverture-nom">Stardust Immersive</p>
+  <p class="ouverture-ligne">From strategy to experience</p>
+</div>
+<a class="evitement" href="#contenu">Skip to content</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Home" aria-label="Stardust Immersive, home" aria-current="page">
+      <img src="/assets/images/logo-fonce.png" alt="" width="160" height="48">
+    </a>
+    <nav data-nav aria-label="Main navigation">
+      <ul>
+        <li><a href="/#what-we-do" data-libelle="Home">What we do</a></li>
+        <li><a href="/work" data-libelle="Our work">Our work</a></li>
+        <li><a href="/about" data-libelle="About">About</a></li>
+      </ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact" data-survol="magnetique">Let’s talk</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Close"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Close</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Home" aria-current="page">Home</a></li><li style="--i:1"><a href="/work" class="menu-lien" data-libelle="Our work">Our work</a></li><li style="--i:2"><a href="/about" class="menu-lien" data-libelle="About">About</a></li><li style="--i:3"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-pied"><span class="menu-villes">New York | Paris</span><span class="email-texte">anna@stardustimmersive.io</span></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="hero ecran" id="debut" data-effet="poussiere">
+  <canvas class="hero-canvas" data-poussiere="hero" aria-hidden="true"></canvas>
+  <div class="hero-grille conteneur">
+    <div class="hero-texte">
+      <p class="surtitre hero-surtitre masque-ecran-tres-bas" data-anime="gsap">Creative strategy &amp; learning experience design</p>
+      <h1 class="titre-ouverture hero-titre" data-anime="gsap"><span class="ligne-masque"><span class="ligne">Great ideas need</span></span><span class="ligne-masque"><span class="ligne">the right <em>structure</em></span></span><span class="ligne-masque"><span class="ligne">to come to life.</span></span></h1>
+      <p class="hero-intro masque-ecran-bas" data-anime="gsap">We help organizations build strategic programs and create impactful learning experiences, from the first idea to measurable impact.</p>
+      <div class="hero-actions" data-anime="gsap">
+        <a href="/contact" class="bouton bouton--grand" data-libelle="Contact" data-action-principale data-survol="magnetique">Let’s talk</a>
+        <a href="/work" class="lien-fleche" data-libelle="Our work">Explore our work <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+      <p class="hero-info" data-info-cle data-anime="gsap"><span class="etoile" aria-hidden="true"></span>Shortlisted · WXO World Experience Awards 2026</p>
+    </div>
+    <figure class="media hero-media arche" data-grok data-iris-centre style="--cadrage:50% 53%;--cadrage-mobile:50% 53%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAeABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAgb/xAAfEAACAgIDAQEBAAAAAAAAAAABAgARAwQFITESE1H/xAAXAQADAQAAAAAAAAAAAAAAAAACAwQB/8QAGREBAQEBAQEAAAAAAAAAAAAAAQARAgMh/9oADAMBAAIRAxEAPwCyqj4sCjFNvLmVaBlDFkxMPkOpIifIMtTfMBmddbK6PGHeYtkfq4Srw9LhuwO4R3fo78khc/r7RxOWZbNxw5cWx63h7kYBn9Ma1wE97NyHUqUKx+FkLiYgkWP5CY1M5BBqEMdgb//Z);background-size:cover;background-position:50% 53%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/accueil-ouverture-mobile-640.webp 640w, /assets/images/grok/accueil-ouverture-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 40vw">
+    <img src="/assets/images/grok/accueil-ouverture-1280.webp" srcset="/assets/images/grok/accueil-ouverture-640.webp 640w, /assets/images/grok/accueil-ouverture-960.webp 960w, /assets/images/grok/accueil-ouverture-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 40vw" alt="An empty learning room turned into an immersive environment, walls washed with soft coloured light" width="1280" height="1600" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+</figure>
+  </div>
+</section>
+<section class="prix sombre" id="recognition">
+  <div class="conteneur prix-grille">
+    <button type="button" class="prix-vignette" data-visionneuse-ouvrir="/assets/images/wxo-shortlist-1280.webp" data-visionneuse-alt="Enlarge the official shortlist visual" aria-label="Enlarge the official shortlist visual">
+      <figure class="media prix-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/wxo-shortlist-1280.webp" srcset="/assets/images/wxo-shortlist-640.webp 640w, /assets/images/wxo-shortlist-1280.webp 1280w" sizes="(max-width: 760px) 80vw, 320px" alt="Official shortlist visual of the WXO World Experience Awards, Experience of the Year (Small), Stardust Immersive" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    </button>
+    <div class="prix-texte">
+      <p class="surtitre">Recognition · WXO 2026</p>
+      <h2 class="prix-titre" data-anime="lignes">One of just 12 experiences worldwide shortlisted for Experience of the Year (Small).</h2>
+      <p data-anime>The WXO World Experience Awards 2026 recognize organizations pushing the boundaries of what experiences can do. <a class="lien-souligne" href="https://londonexperienceweek.com/shortlist-announced-world-experience-awards-2026/" target="_blank" rel="noopener">See the shortlist<span class="visuellement-cache"> (opens in a new tab)</span></a></p>
+    </div>
+  </div>
+  <div class="logos">
+    <p class="logos-titre conteneur">Trusted by organizations across education, corporate innovation, and the arts.</p>
+    <div class="logos-ruban" id="logos-ruban" data-boucle-css data-effet="logos">
+      <ul class="logos-piste"><li><img src="/assets/images/clients/facc.png" alt="French-American Chamber of Commerce New York" loading="lazy" height="64"></li><li><img src="/assets/images/clients/scrpt.png" alt="Scrpt" loading="lazy" height="64"></li><li><img src="/assets/images/clients/leap.png" alt="LEAP" loading="lazy" height="64"></li><li><img src="/assets/images/clients/tiny-treasures.png" alt="Tiny Treasures" loading="lazy" height="64"></li><li><img src="/assets/images/clients/gaia.png" alt="Thrive with Gaia" loading="lazy" height="64"></li><li><img src="/assets/images/clients/nysta.png" alt="NYSTA" loading="lazy" height="64"></li><li><img src="/assets/images/clients/nyfw.png" alt="New York Fashion Week" loading="lazy" height="64"></li><li><img src="/assets/images/clients/ioe.png" alt="IoE" loading="lazy" height="64"></li><li aria-hidden="true"><img src="/assets/images/clients/facc.png" alt="" loading="lazy" height="64"></li><li aria-hidden="true"><img src="/assets/images/clients/scrpt.png" alt="" loading="lazy" height="64"></li><li aria-hidden="true"><img src="/assets/images/clients/leap.png" alt="" loading="lazy" height="64"></li><li aria-hidden="true"><img src="/assets/images/clients/tiny-treasures.png" alt="" loading="lazy" height="64"></li><li aria-hidden="true"><img src="/assets/images/clients/gaia.png" alt="" loading="lazy" height="64"></li><li aria-hidden="true"><img src="/assets/images/clients/nysta.png" alt="" loading="lazy" height="64"></li><li aria-hidden="true"><img src="/assets/images/clients/nyfw.png" alt="" loading="lazy" height="64"></li><li aria-hidden="true"><img src="/assets/images/clients/ioe.png" alt="" loading="lazy" height="64"></li></ul>
+    </div>
+    <div class="conteneur logos-commandes"><button type="button" class="pause" data-pause-pour="logos-ruban" data-libelle-pause="Pause" data-libelle-lecture="Play"><span data-libelle-bouton>Pause</span></button></div>
+  </div>
+</section>
+<section class="offre" id="what-we-do">
+  <div class="conteneur">
+    <div class="tete-section">
+      <p class="surtitre">What we do</p>
+      <h2 data-anime="lignes">From the first idea to lasting impact.</h2>
+      <p class="chapo" data-anime>Organizations come to us with an idea, a challenge or a goal. We help them assess the opportunity, shape the strategy and turn it into a program or experience people engage with, then measure what it changes.</p>
+    </div>
+    <ol class="piliers" data-anime="cascade" tabindex="0" aria-label="What we do">
+      <li class="pilier pilier--advise">
+        <span class="pilier-tete"><span class="pilier-num" aria-hidden="true">01</span><svg class="pilier-glyphe" viewBox="0 0 64 64" aria-hidden="true"  data-visuel><circle cx="32" cy="32" r="22"/><circle cx="32" cy="32" r="6"/><path d="M32 4 V14 M32 50 V60 M4 32 H14 M50 32 H60"/></svg></span>
+        <h3>Advise</h3>
+        <p>We help organizations clarify opportunities, understand their audiences, shape ideas and make informed decisions about what to build.</p>
+        <ul class="puces"><li>Creative Strategy</li><li>Program Strategy</li><li>Audience &amp; Market Insights</li><li>Business Development</li><li>Innovation Consulting</li></ul>
+      </li><li class="pilier pilier--design">
+        <span class="pilier-tete"><span class="pilier-num" aria-hidden="true">02</span><svg class="pilier-glyphe" viewBox="0 0 64 64" aria-hidden="true"  data-visuel><path d="M32 8 L53 20 V44 L32 56 L11 44 V20 Z"/><path d="M32 8 V32 L53 44 M32 32 L11 44"/></svg></span>
+        <h3>Design</h3>
+        <p>We turn strategy into programs and experiences built around the people who will engage with them.</p>
+        <ul class="puces"><li>Educational Programs</li><li>Learning Experiences</li><li>Corporate Programs</li><li>Community Experiences &amp; Events</li><li>Multisensory Design &amp; Storytelling</li><li>Branding</li></ul>
+      </li><li class="pilier pilier--implement">
+        <span class="pilier-tete"><span class="pilier-num" aria-hidden="true">03</span><svg class="pilier-glyphe" viewBox="0 0 64 64" aria-hidden="true"  data-visuel><path d="M10 54 H54"/><path d="M16 54 V40 M28 54 V30 M40 54 V22 M52 54 V12"/><circle cx="52" cy="10" r="4"/></svg></span>
+        <h3>Implement &amp; Measure</h3>
+        <p>We take ideas past the concept stage: we support execution, coordinate delivery and use data to assess performance and guide next steps.</p>
+        <ul class="puces"><li>Implementation Oversight</li><li>Program Management</li><li>Data &amp; Analytics</li><li>Impact Evaluation</li><li>Continuous Improvement</li></ul>
+      </li>
+    </ol>
+    <p class="centre"><a href="/contact" class="bouton bouton--contour" data-libelle="Contact" data-survol="magnetique">Not sure which fits? Let’s talk</a></p>
+  </div>
+</section>
+<section class="mots" aria-labelledby="mots-titre">
+  <h2 id="mots-titre" class="visuellement-cache">From strategy to experience</h2>
+  <div class="mots-bandeau" data-fx="mots-geants" aria-hidden="true" data-ruban data-visuel>
+    <p data-fx-rangee><span>From strategy</span><i class="mots-sphere"></i><span>From strategy</span><i class="mots-sphere"></i><span>From strategy</span><i class="mots-sphere"></i></p>
+    <p data-fx-rangee data-sens="-1"><span class="mots-italique">to experience</span><i class="mots-sphere"></i><span class="mots-italique">to experience</span><i class="mots-sphere"></i><span class="mots-italique">to experience</span><i class="mots-sphere"></i></p>
+  </div>
+</section>
+<section class="publics" id="who">
+  <div class="conteneur">
+    <div class="tete-section tete-section--ligne">
+      <div><p class="surtitre">Who we design for</p>
+      <h2 data-anime="lignes">Three audiences, one way of thinking.</h2></div>
+    </div>
+    <div class="publics-grille">
+      <article class="public" style="--i:0">
+        <figure class="media public-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:44% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/grok/public-education-1280.webp" srcset="/assets/images/grok/public-education-640.webp 640w, /assets/images/grok/public-education-960.webp 960w, /assets/images/grok/public-education-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 30vw" alt="A classroom corner turned into an underwater world with soft blue-green light" width="1280" height="1280" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+</figure>
+        <div class="public-texte">
+          <h3>Children &amp; Education</h3>
+          <p class="public-accroche">Preparing children for a world we cannot fully predict.</p>
+          <p>Educational programs that build knowledge along with curiosity, creativity, critical thinking, adaptability, collaboration and confidence.</p>
+          <a href="/work?public=education" class="lien-fleche" data-libelle="Our work">See the projects <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article><article class="public" style="--i:1">
+        <figure class="media public-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:40% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/grok/public-organisations-1280.webp" srcset="/assets/images/grok/public-organisations-640.webp 640w, /assets/images/grok/public-organisations-960.webp 960w, /assets/images/grok/public-organisations-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 30vw" alt="A leadership workshop in a small theatre room, participants seen from behind around a pool of light" width="1280" height="1280" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+</figure>
+        <div class="public-texte">
+          <h3>Professionals &amp; Organizations</h3>
+          <p class="public-accroche">Helping people perform, adapt, connect and grow.</p>
+          <p>Learning, leadership and engagement experiences that support organizational performance and individual well-being.</p>
+          <a href="/work?public=organisations" class="lien-fleche" data-libelle="Our work">See the projects <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article><article class="public" style="--i:2">
+        <figure class="media public-media" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:50% 50%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/grok/public-communautes-1280.webp" srcset="/assets/images/grok/public-communautes-640.webp 640w, /assets/images/grok/public-communautes-960.webp 960w, /assets/images/grok/public-communautes-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 30vw" alt="A community evening around a long shared table lit by paper lanterns" width="1280" height="1280" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+</figure>
+        <div class="public-texte">
+          <h3>Brand &amp; Community Experiences</h3>
+          <p class="public-accroche">Genuine relationships with the people organizations serve.</p>
+          <p>Brand-aligned programs, community experiences and events that bring people together around what matters.</p>
+          <a href="/work?public=communautes" class="lien-fleche" data-libelle="Our work">See the projects <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="vedettes" id="selected-work">
+  <div class="conteneur">
+    <div class="tete-section tete-section--ligne">
+      <div><p class="surtitre">Selected work</p>
+      <h2 data-anime="lignes">Work that moves people and businesses forward.</h2></div>
+      <a href="/work" class="lien-fleche" data-libelle="Our work">See all six projects <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+    <div class="vedettes-grille">
+      <a class="vedette vedette--0" href="/work/leap" data-libelle="LEAP" data-fx="vitesse" data-fx-force="2">
+          <figure class="media vedette-media" data-grok style="--cadrage:47% 48%;aspect-ratio:4 / 3;--cadrage-mobile:50% 48%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUEBv/EACMQAAICAQMDBQAAAAAAAAAAAAECAAMEESExBRJxBiNRYYH/xAAXAQADAQAAAAAAAAAAAAAAAAAAAQID/8QAGREAAwEBAQAAAAAAAAAAAAAAAAECIRES/9oADAMBAAIRAxEAPwCj6oopbER6W01bkSBl4JWtShOhG51muw5nV8ftUBAra8RbjCmkCzIbbnaXFyloeX0gDGsstNa6tqefiJWx6D7jVMWJG31ETvcLUrmnXY6qK9lA8CZ8ytDyin8iJixonZACY79oC+NoiIDP/9k=);background-size:cover;background-position:47% 48%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cas-leap-illustration-mobile-640.webp 640w, /assets/images/grok/cas-leap-illustration-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 58vw">
+    <img src="/assets/images/grok/cas-leap-illustration-1280.webp" srcset="/assets/images/grok/cas-leap-illustration-640.webp 640w, /assets/images/grok/cas-leap-illustration-960.webp 960w, /assets/images/grok/cas-leap-illustration-1280.webp 1280w, /assets/images/grok/cas-leap-illustration-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 58vw" alt="An early-years classroom transformed into outer space with paper planets" width="1280" height="960" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+</figure>
+          <span class="vedette-client">LEAP</span>
+          <span class="vedette-titre">Neuroscience-based, immersive learning for children</span>
+          <span class="vedette-resultat">Enrollment doubled in under a year.</span>
+          <span class="lien-fleche" aria-hidden="true">Read the case <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a><a class="vedette vedette--1" href="/work/generative-intelligence" data-libelle="Generative Intelligence" data-fx="vitesse" data-fx-force="2">
+          <figure class="media vedette-media" style="--cadrage:50% 52%;aspect-ratio:4 / 3;--cadrage-mobile:50% 52%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAMEBQYC/8QAIxAAAQMDBAIDAAAAAAAAAAAAAQACAwQREgUhMUEUM0JRcf/EABYBAQEBAAAAAAAAAAAAAAAAAAEDAv/EABkRAAMBAQEAAAAAAAAAAAAAAAABAjERQf/aAAwDAQACEQMRAD8Ag1GOQac2IMyaDtbpR0kBqaF0YeC5o+XAWiQPGMeZkDBy0blVmSCWnEcIMYvYkhSb6bS4ZFIxkFQ60l3cEfaLzPBFTyuxkzd3ZFtTPoOq8Oj0z0SfqsvaBQS2A4KIoXpSMOV04B078hfftERNaEn/2Q==);background-size:cover;background-position:50% 52%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/gi-atelier-mobile-640.webp 640w, /assets/images/gi-atelier-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 36vw">
+    <img src="/assets/images/gi-atelier-1280.webp" srcset="/assets/images/gi-atelier-640.webp 640w, /assets/images/gi-atelier-960.webp 960w, /assets/images/gi-atelier-1280.webp 1280w, /assets/images/gi-atelier-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 36vw" alt="Two participants drawing on black paper during a creative intelligence workshop" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="vedette-client">Generative Intelligence</span>
+          <span class="vedette-titre">Generative Intelligence</span>
+          <span class="vedette-resultat">A clear, structured, market-ready corporate offer.</span>
+          <span class="lien-fleche" aria-hidden="true">Read the case <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a><a class="vedette vedette--2" href="/work/facc" data-libelle="FACC New York" data-fx="vitesse" data-fx-force="2">
+          <figure class="media vedette-media" data-grok style="--cadrage:47% 45%;aspect-ratio:4 / 3;--cadrage-mobile:50% 45%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAGAABAQADAAAAAAAAAAAAAAAAAAUBAgP/xAAjEAACAgIABQUAAAAAAAAAAAAAAQIDBAYFERIhMRUiMjOB/8QAFwEAAwEAAAAAAAAAAAAAAAAAAAECA//EABkRAQEAAwEAAAAAAAAAAAAAAAABESFBUf/aAAwDAQACEQMRAD8AobJd6bixyKYJz6yMtwzOn6a2d9j4rh8TxFTTfFSUufcgwxKFH3ZlSY5PVXai9mvusSlTBc2CRKmqq1NZEJrz2BpMJqfH5fhqwB8QxHwwAKB//9k=);background-size:cover;background-position:47% 45%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cas-facc-mobile-640.webp 640w, /assets/images/grok/cas-facc-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 36vw">
+    <img src="/assets/images/grok/cas-facc-1280.webp" srcset="/assets/images/grok/cas-facc-640.webp 640w, /assets/images/grok/cas-facc-960.webp 960w, /assets/images/grok/cas-facc-1280.webp 1280w, /assets/images/grok/cas-facc-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 36vw" alt="An empty small stage with a single microphone stand in a pool of warm light" width="1280" height="960" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+</figure>
+          <span class="vedette-client">FACC New York</span>
+          <span class="vedette-titre">A new perspective on leadership</span>
+          <span class="vedette-resultat">Participants left with tools they could use the next day.</span>
+          <span class="lien-fleche" aria-hidden="true">Read the case <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        </a>
+    </div>
+  </div>
+</section>
+<section class="methode sombre" id="how-it-works" data-effet="methode">
+  <div class="conteneur methode-grille">
+    <div class="methode-scene" data-collant>
+      <div class="methode-tete">
+        <p class="surtitre">How it works</p>
+        <h2>The Stardust Immersive™ Framework</h2>
+        <p class="methode-chapo masque-ecran-bas">Five steps, from a scattered idea to an experience that holds together, and keeps improving.</p>
+      </div>
+      <div class="methode-visuel" data-visuel>
+        <canvas class="methode-canvas" data-poussiere="methode" aria-hidden="true"></canvas>
+        <p class="methode-compteur" aria-hidden="true"><span data-methode-num>01</span> / 05</p>
+      </div>
+    </div>
+    <ol class="etapes" aria-label="The five steps of the framework">
+      <li class="etape" data-etape="0" data-forme="nuage">
+        <span class="etape-num">01</span>
+        <h3>Discovery</h3>
+        <p>Understand the objective, the audience, the context and the opportunity.</p>
+      </li><li class="etape" data-etape="1" data-forme="ligne">
+        <span class="etape-num">02</span>
+        <h3>Storytelling</h3>
+        <p>Identify the core idea and build a narrative that gives the experience meaning and coherence.</p>
+      </li><li class="etape" data-etape="2" data-forme="figure">
+        <span class="etape-num">03</span>
+        <h3>Design</h3>
+        <p>Translate strategy into a structured program or experience, combining learning principles, creativity, multisensory design and business thinking.</p>
+      </li><li class="etape" data-etape="3" data-forme="structure">
+        <span class="etape-num">04</span>
+        <h3>Implementation</h3>
+        <p>Support the move from concept to reality, keeping the vision intact while adapting to practical constraints.</p>
+      </li><li class="etape" data-etape="4" data-forme="pulsation">
+        <span class="etape-num">05</span>
+        <h3>Measure &amp; Evolve</h3>
+        <p>Use data, observation and feedback to assess engagement and impact, find improvements and inform next steps.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+<section class="science" id="science">
+  <div class="conteneur science-grille">
+    <figure class="media science-media" data-grok data-fx="zoom" style="--cadrage:35% 57%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/science-lumiere-1280.webp" srcset="/assets/images/grok/science-lumiere-640.webp 640w, /assets/images/grok/science-lumiere-960.webp 960w, /assets/images/grok/science-lumiere-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 40vw" alt="Light passing through a glass sphere and scattering iridescent colours on paper" width="1280" height="1600" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+</figure>
+    <div>
+      <p class="surtitre">The science behind the experience</p>
+      <h2 data-anime="lignes">Grounded in how people learn, remember and change.</h2>
+      <p class="chapo" data-anime>Our methods draw on neuroscience, embodied cognition and the science of awe and curiosity, and on applied experience in education, corporate innovation and the arts.</p>
+      <ul class="domaines">
+        <li class="domaine">
+          <svg class="glyphe" viewBox="0 0 80 80" aria-hidden="true" data-fx="trace"><path d="M12 40 C12 20 28 10 40 18 C52 10 68 20 68 40 C68 58 52 68 40 62 C28 68 12 58 12 40 Z"/><path d="M40 18 V62 M26 30 C32 34 32 44 26 50 M54 30 C48 34 48 44 54 50"/></svg>
+          <div><h3>Executive Function &amp; Working Memory</h3><p>Building programs that stick.</p></div>
+        </li><li class="domaine">
+          <svg class="glyphe" viewBox="0 0 80 80" aria-hidden="true" data-fx="trace"><path d="M10 56 C24 20 40 64 52 34 S70 22 72 18"/><circle cx="72" cy="18" r="4"/><circle cx="10" cy="56" r="4"/></svg>
+          <div><h3>Narrative Transportation</h3><p>Using story to get past resistance and drive lasting change.</p></div>
+        </li><li class="domaine">
+          <svg class="glyphe" viewBox="0 0 80 80" aria-hidden="true" data-fx="trace"><circle cx="40" cy="40" r="10"/><circle cx="40" cy="40" r="21"/><circle cx="40" cy="40" r="32"/></svg>
+          <div><h3>Sensory Integration &amp; Gamification</h3><p>Creating engagement that goes beyond slides and decks.</p></div>
+        </li><li class="domaine">
+          <svg class="glyphe" viewBox="0 0 80 80" aria-hidden="true" data-fx="trace"><path d="M40 70 V36 M40 50 C30 44 24 36 26 24 C36 26 42 34 40 46 M40 42 C48 34 56 32 62 34 C60 44 52 50 40 50"/><path d="M14 70 H66"/></svg>
+          <div><h3>Enriched Environments &amp; Ecological Design</h3><p>Creating the conditions in which transformation can happen.</p></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="tep" id="testimonials" data-module="temoignages-en-pile" aria-labelledby="tep-titre">
+  <div class="conteneur tep-cadre">
+    <div class="tep__tete">
+      <p class="surtitre">In their words</p>
+      <h2 class="tep__h2" id="tep-titre" data-anime="lignes">What our clients say.</h2>
+      <p class="tep__intro">Testimonial published on stardustimmersive.io</p>
+    </div>
+    <div class="tep__scene">
+      <ol class="tep__pile">
+        <li class="tep__carte">
+          <blockquote class="tep__citation"><p>Anna Cley possesses a rare combination of artistic talent and organizational discipline.</p></blockquote>
+          <div class="tep__auteur">
+            <figure class="media tep__photo" style="--cadrage:48% 33%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/temoin-alina-320.webp" srcset="/assets/images/temoin-alina-160.webp 160w, /assets/images/temoin-alina-320.webp 320w" sizes="64px" alt="Alina Nevradakis" width="320" height="320" loading="lazy" decoding="async">
+  </picture>
+</figure>
+            <p><span class="tep__nom">Alina Nevradakis</span> <span class="tep__contexte">CEO, Tiny Treasures</span></p>
+          </div>
+        </li><li class="tep__carte">
+          <blockquote class="tep__citation"><p>Working with Anna Cley has been invaluable, most notable is her attention to details…</p></blockquote>
+          <div class="tep__auteur">
+            <figure class="media tep__photo" style="--cadrage:58% 64%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/temoin-gaia-320.webp" srcset="/assets/images/temoin-gaia-160.webp 160w, /assets/images/temoin-gaia-320.webp 320w" sizes="64px" alt="Gaia Orion" width="320" height="320" loading="lazy" decoding="async">
+  </picture>
+</figure>
+            <p><span class="tep__nom">Gaia Orion</span> <span class="tep__contexte">CEO, Generative Intelligence</span></p>
+          </div>
+        </li><li class="tep__carte">
+          <blockquote class="tep__citation"><p>Anna Cley is a remarkably talented and creative individual. […] Highly recommended!</p></blockquote>
+          <div class="tep__auteur">
+            <figure class="media tep__photo" style="--cadrage:37% 67%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/temoin-darshan-320.webp" srcset="/assets/images/temoin-darshan-160.webp 160w, /assets/images/temoin-darshan-320.webp 320w" sizes="64px" alt="Darshan Chitrabhanu" width="320" height="320" loading="lazy" decoding="async">
+  </picture>
+</figure>
+            <p><span class="tep__nom">Darshan Chitrabhanu</span> <span class="tep__contexte">CEO, SCRPT</span></p>
+          </div>
+        </li>
+      </ol>
+      <div class="tep__commandes">
+        <button type="button" class="tep__prec" aria-label="Previous testimonial"></button>
+        <p class="tep__compte" aria-live="polite">1 / 3</p>
+        <button type="button" class="tep__suiv" aria-label="Next testimonial"></button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="fondatrice" id="founder">
+  <div class="conteneur fondatrice-grille">
+    <figure class="media fondatrice-media arche" data-anime="rideau" style="--cadrage:50% 36%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/anna-cley-760.webp" srcset="/assets/images/anna-cley-480.webp 480w, /assets/images/anna-cley-760.webp 760w" sizes="(max-width: 760px) 80vw, 30vw" alt="Portrait of Anna Cley, founder of Stardust Immersive" width="760" height="950" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div>
+      <p class="surtitre">Founded by Anna Cley</p>
+      <h2 data-anime="lignes">Engineer. Opera singer. Learning designer.</h2>
+      <p class="chapo" data-anime>Anna Cley trained as an aerospace engineer and worked on European space programs, then built an international career as an opera singer. She later expanded into cognitive psychology, education, entrepreneurship, creative strategy and leadership development. Stardust Immersive brings it all together: structure and imagination.</p>
+      <div class="trajectoire" data-effet="trajectoire">
+        <svg class="trajectoire-trace" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true"><path d="M20 100 C 140 100, 170 40, 300 40 S 470 20, 580 16" pathLength="1"/></svg>
+        <ol class="trajectoire-points">
+          <li><strong>Aerospace engineer</strong><span>European space programs</span></li>
+          <li><strong>Opera singer</strong><span>An international career on stage</span></li>
+          <li><strong>Learning designer</strong><span>Psychology, education, strategy</span></li>
+        </ol>
+      </div>
+      <a href="/about#founder" class="lien-fleche" data-libelle="About">More about us <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</section>
+<section class="appel" id="appel" data-effet="rassemblement">
+  <canvas class="appel-canvas" data-poussiere="rassemblement" aria-hidden="true"></canvas>
+  <div class="conteneur appel-contenu">
+    <h2 class="appel-titre" data-anime="lignes">Ready to build what grows your business?</h2>
+    <p class="appel-texte" data-anime>You have a program, an experience or a brand idea you haven’t launched yet, or a sense that your organization needs to change direction. Let’s talk about it.</p>
+    <p class="appel-actions" data-anime>
+      <a class="bouton bouton--grand" href="/contact" data-libelle="Contact" data-survol="magnetique" data-cible-poussiere>Let’s talk</a>
+      <span class="appel-email">Or write to <a href="mailto:anna@stardustimmersive.io">anna@stardustimmersive.io</a></span>
+    </p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.png" alt="Stardust Immersive" width="200" height="60" loading="lazy">
+      <p>A creative strategy and learning experience consultancy.</p>
+      <p class="pied-villes">New York | Paris</p>
+    </div>
+    <nav aria-label="Site map">
+      <p class="pied-titre">Site map</p>
+      <ul><li><a href="/" data-libelle="Home" aria-current="page">Home</a></li><li><a href="/work" data-libelle="Our work">Our work</a></li><li><a href="/about" data-libelle="About">About</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <ul>
+        <li><a href="mailto:anna@stardustimmersive.io">anna@stardustimmersive.io</a></li>
+        <li><a href="https://www.linkedin.com/company/stardust-immersive" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
+        <li><a href="https://www.annacley.com" target="_blank" rel="noopener">Founded by Anna Cley<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="pied-titre">Legal</p>
+      <ul class="pied-legal">
+        <li>Legal notice: to be completed</li>
+        <li id="confidentialite">Privacy policy: to be completed</li>
+        <li><a href="#haut" data-sans-transition>Back to top</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mock-up: forms are simulated and nothing is sent.</p><p>© 2026 Stardust Immersive LLC</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:anna@stardustimmersive.io">Email</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Let’s talk</a>
+</div>
+<dialog class="visionneuse" data-visionneuse data-recouvrement aria-label="Enlarge">
+  <button type="button" class="visionneuse-fermer" data-visionneuse-fermer>Close</button>
+  <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" data-visionneuse-image>
+</dialog>
+</body>
+</html>

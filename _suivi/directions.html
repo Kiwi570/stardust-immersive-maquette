@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stardust Immersive · directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  : planche de travail sobre, chaque direction dans ses propres couleurs
+   IDEA   : trois échantillons de site posés côte à côte, comme des épreuves
+   PICTURE: dans chaque épreuve, l'idée de la direction qui bouge (poussière, trajectoire, rideau)
+   COLOUR : page neutre ; chaque carte porte sa palette
+   TYPE   : chaque carte dans ses polices ; page en Instrument Sans */
+:root{color-scheme:light dark;--bg:light-dark(#f2f1ee,#121212);--ink:light-dark(#1a1a1a,#ececec);--mut:light-dark(#5b5b5b,#a8a8a8);--line:light-dark(#dcdad4,#2c2c2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+header{padding:clamp(24px,4vw,48px) max(5vw,16px) 8px;max-width:1320px;margin:auto}
+header h1{font:600 clamp(26px,3.4vw,40px)/1.1 "Instrument Sans",sans-serif;margin:0 0 8px;text-wrap:balance}
+header p{margin:0;color:var(--mut);max-width:70ch}
+main{display:grid;gap:28px;padding:24px max(5vw,16px) 56px;max-width:1320px;margin:auto}
+.dir{border-radius:18px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);box-shadow:0 1px 0 var(--line)}
+@media(max-width:900px){.dir{grid-template-columns:minmax(0,1fr)}}
+.epreuve{padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;gap:18px;position:relative}
+.fiche{padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:14px;font-size:15px}
+.tag{font-size:13px;font-weight:600;opacity:.8}
+.h{margin:0;line-height:1.02;text-wrap:balance}
+.btns{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;font-size:15px;border:0}
+.btn.ghost{background:transparent;border:1.5px solid currentColor}
+.fig{position:relative;height:190px;border-radius:14px;overflow:hidden}
+.fig canvas,.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:8px}
+.sw div{border-radius:10px;padding:46px 10px 8px;font-size:12px;line-height:1.3}
+.sw b{display:block;font-size:12.5px}
+ul{margin:0;padding-left:1.1em}li{margin:.25em 0}
+.ct{font-size:13px;padding:8px 10px;border-radius:8px}
+/* A */
+.a .epreuve{background:#F6F3EE;color:#1B1733}
+.a .h{font:800 clamp(34px,4.2vw,54px)/1 "Syne",sans-serif;letter-spacing:-.02em}
+.a .h em{font:italic 400 1.08em/1 "Instrument Serif",serif;color:#2F3FE0;letter-spacing:0}
+.a .sous{font:400 17px/1.5 "Instrument Sans",sans-serif;max-width:46ch}
+.a .btn{background:#2F3FE0;color:#fff}.a .btn.ghost{background:transparent;color:#1B1733}
+.a .fig{background:#14122B}
+.a .fiche{background:#14122B;color:#F6F3EE}.a .ct{background:#221f44}
+/* B */
+.b .epreuve{background:#ECEEEA;color:#0F1B3D;background-image:linear-gradient(#0F1B3D10 1px,transparent 1px),linear-gradient(90deg,#0F1B3D10 1px,transparent 1px);background-size:28px 28px}
+.b .tag{font:500 12.5px "IBM Plex Mono",monospace}
+.b .h{font:700 clamp(32px,4vw,52px)/1.02 "Space Grotesk",sans-serif;letter-spacing:-.025em}
+.b .h em{font-style:normal;color:#B8431A}
+.b .sous{font:400 16.5px/1.55 "IBM Plex Sans",sans-serif;max-width:48ch}
+.b .btn{background:#B8431A;color:#fff;border-radius:6px}.b .btn.ghost{background:transparent;color:#0F1B3D;border-radius:6px}
+.b .fig{background:#0F1B3D}
+.b .fiche{background:#0F1B3D;color:#ECEEEA}.b .ct{background:#1b2a55}
+/* C */
+.c .epreuve{background:#1C0F1F;color:#F2E6DA}
+.c .h{font:600 clamp(34px,4.2vw,54px)/1.02 "Fraunces",serif;letter-spacing:-.015em}
+.c .h em{font-style:italic;font-weight:500;color:#E39A78}
+.c .sous{font:400 16.5px/1.55 "Figtree",sans-serif;max-width:46ch;opacity:.92}
+.c .btn{background:#E39A78;color:#1C0F1F}.c .btn.ghost{background:transparent;color:#F2E6DA}
+.c .fig{background:#2a1530}
+.c .fiche{background:#F2E6DA;color:#1C0F1F}.c .ct{background:#e6d6c6}
+.rideau{position:absolute;top:0;bottom:0;width:51%;background:linear-gradient(90deg,#7d1d2e,#A3263A 40%,#7d1d2e);background-size:24px 100%}
+.rideau.g{left:0;transform-origin:left}.rideau.d{right:0;transform-origin:right}
+.scene{position:absolute;inset:0;display:grid;place-items:center;font:italic 500 26px "Fraunces",serif;color:#F2E6DA;text-align:center;padding:16px}
+@media (prefers-reduced-motion:no-preference){.rideau{animation:ouvre 5s ease-in-out infinite}}
+@keyframes ouvre{0%,12%{transform:scaleX(1)}45%,80%{transform:scaleX(.14)}100%{transform:scaleX(1)}}
+.reco{display:inline-block;font-size:12.5px;font-weight:700;background:#2F3FE0;color:#fff;border-radius:999px;padding:3px 10px;margin-left:6px;vertical-align:middle}
+footer{max-width:1320px;margin:auto;padding:0 max(5vw,16px) 48px;color:var(--mut);font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<h1>Stardust Immersive : trois directions</h1>
+<p>Chaque carte montre un premier écran type (vrais textes du site actuel), la palette avec ses codes, les polices et le contraste mesuré des boutons. À droite : l'idée, les animations et la maquette favorite dont elle se rapproche par le niveau.</p>
+</header>
+<main>
+
+<section class="dir a" aria-label="Direction A">
+ <div class="epreuve">
+  <span class="tag">A · From stardust to structure <span class="reco">Recommandée</span></span>
+  <h2 class="h">Great ideas need the right <em>structure</em> to come to life.</h2>
+  <p class="sous">We help organizations build strategic programs and create impactful learning experiences.</p>
+  <div class="btns"><span class="btn">Let’s talk</span><span class="btn ghost">Explore our work</span></div>
+  <div class="fig"><canvas id="poussiere" aria-label="Poussière d'étoiles qui s'assemble en structure"></canvas></div>
+  <div class="sw">
+   <div style="background:#F6F3EE;color:#1B1733;box-shadow:inset 0 0 0 1px #ddd"><b>Porcelaine</b>#F6F3EE · fond</div>
+   <div style="background:#14122B;color:#F6F3EE"><b>Nuit d’encre</b>#14122B · 2e fond</div>
+   <div style="background:#2F3FE0;color:#fff"><b>Cobalt</b>#2F3FE0 · accent</div>
+   <div style="background:linear-gradient(120deg,#FFC9A3,#C7BDFF,#A8EAD6);color:#1B1733"><b>Poussière</b>pêche · lilas · menthe</div>
+  </div>
+ </div>
+ <div class="fiche">
+  <p><b>Ambiance.</b> Claire, lumineuse, précise : une porcelaine chaude, une nuit d’encre pour rythmer (bande du prix, méthode, appel final), un bleu cobalt franc pour les boutons et un mot par titre. Une poussière irisée (pêche, lilas, menthe) qui ne sert qu’à l’idée.</p>
+  <p><b>Polices.</b> Syne (titres, très grande, née pour un festival parisien d’art multisensoriel) · Instrument Serif italique (le mot clé) · Instrument Sans (texte).</p>
+  <p><b>Idée.</b> Leur phrase même : des idées éparses (poussière) qui prennent une structure. Elle vit à trois endroits seulement : l’intro, la méthode en 5 temps (la poussière s’ordonne étape par étape), l’appel final.</p>
+  <p><b>Animations.</b> Intro où la poussière s’assemble en logo puis ouvre la page · titres en lignes · bande du prix WXO et logos qui défilent · « From strategy to experience » en mots géants · grandes cartes de projets qui s’inclinent à la vitesse · méthode épinglée · témoignages en pile · voile en vague.</p>
+  <p class="ct">Contraste : blanc sur cobalt 7,2:1 · cobalt sur porcelaine 6,5:1 · lilas sur nuit 9,3:1.</p>
+  <p><b>Proche par le niveau :</b> Artic (conseil, revue claire et cycle WebGL) et Nolanis.</p>
+ </div>
+</section>
+
+<section class="dir b" aria-label="Direction B">
+ <div class="epreuve">
+  <span class="tag">B · MISSION PROFILE — rigueur d’ingénieure</span>
+  <h2 class="h">Great ideas need the right <em>structure</em> to come to life.</h2>
+  <p class="sous">We help organizations build strategic programs and create impactful learning experiences.</p>
+  <div class="btns"><span class="btn">Let’s talk</span><span class="btn ghost">Explore our work</span></div>
+  <div class="fig"><svg id="traj" viewBox="0 0 600 190" preserveAspectRatio="none" aria-label="Trajectoire en cinq étapes"></svg></div>
+  <div class="sw">
+   <div style="background:#ECEEEA;color:#0F1B3D;box-shadow:inset 0 0 0 1px #ccc"><b>Papier technique</b>#ECEEEA · fond</div>
+   <div style="background:#0F1B3D;color:#ECEEEA"><b>Bleu mission</b>#0F1B3D · 2e fond</div>
+   <div style="background:#B8431A;color:#fff"><b>Orange signal</b>#B8431A · accent</div>
+  </div>
+ </div>
+ <div class="fiche">
+  <p><b>Ambiance.</b> Claire et nette, quadrillage léger de plan, chiffres et repères bien rangés : le côté « structured and objective-driven » qui rassure les directions RH et L&amp;D.</p>
+  <p><b>Polices.</b> Space Grotesk (titres) · IBM Plex Mono (repères, étiquettes) · IBM Plex Sans (texte).</p>
+  <p><b>Idée.</b> L’ingénieure aérospatiale : la méthode en 5 étapes devient une trajectoire de mission qui se trace au défilement ; chaque projet est un « mission brief » (objectif, ce qui a été construit, résultat).</p>
+  <p><b>Animations.</b> Intro en compte à rebours court · trajectoire tracée · cartes qui se retournent · logos sur un tableau de bord · voile qui glisse.</p>
+  <p class="ct">Contraste : blanc sur orange 5,5:1 · orange sur papier 4,7:1 (titres) · bleu sur papier 14,5:1.</p>
+  <p><b>Proche par le niveau :</b> BV Comm (un seul fil qui relie) et Fit-Tri.</p>
+ </div>
+</section>
+
+<section class="dir c" aria-label="Direction C">
+ <div class="epreuve">
+  <span class="tag">C · Velvet stage — l’expérience comme une scène</span>
+  <h2 class="h">Great ideas need the right <em>structure</em> to come to life.</h2>
+  <p class="sous">We help organizations build strategic programs and create impactful learning experiences.</p>
+  <div class="btns"><span class="btn">Let’s talk</span><span class="btn ghost">Explore our work</span></div>
+  <div class="fig"><div class="scene">From strategy<br>to experience</div><div class="rideau g"></div><div class="rideau d"></div></div>
+  <div class="sw">
+   <div style="background:#1C0F1F;color:#F2E6DA;box-shadow:inset 0 0 0 1px #444"><b>Prune velours</b>#1C0F1F · fond</div>
+   <div style="background:#F2E6DA;color:#1C0F1F"><b>Crème</b>#F2E6DA · 2e fond</div>
+   <div style="background:#E39A78;color:#1C0F1F"><b>Cuivre rosé</b>#E39A78 · accent</div>
+   <div style="background:#A3263A;color:#fff"><b>Rideau</b>#A3263A · voile</div>
+  </div>
+ </div>
+ <div class="fiche">
+  <p><b>Ambiance.</b> Sombre et chaleureuse, théâtrale : la chanteuse d’opéra et le récit multisensoriel. Crème pour les sections utiles (offre, formulaire).</p>
+  <p><b>Polices.</b> Fraunces (titres, italique pour le mot) · Figtree (texte).</p>
+  <p><b>Idée.</b> Chaque projet est une scène qui s’éclaire ; la méthode en cinq actes ; le voile de transition est un rideau rouge.</p>
+  <p><b>Animations.</b> Intro en rideau · images qui s’éclairent au défilement · actes épinglés · citations en grand.</p>
+  <p class="ct">Contraste : prune sur cuivre 8,1:1 · crème sur prune 15:1 · rouge rideau sur crème 5,9:1.</p>
+  <p><b>Proche par le niveau :</b> Les Plus Hautes Eaux et Laure Polin. Risque : sombre partout pèse pour un cabinet de conseil.</p>
+ </div>
+</section>
+
+</main>
+<footer>Couleurs ajustées au logo du client dès réception du zip des images. Textes : ceux du site actuel, en anglais.</footer>
+<script>
+{
+const cv=document.getElementById('poussiere'),ctx=cv.getContext('2d');
+const cols=['#FFC9A3','#C7BDFF','#A8EAD6','#AAB4FF','#ffffff'];
+let W=0,H=0,pts=[];const N=140;
+function size(){const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0);
+ const cols2=14,rows=10,gw=Math.min(W*.62,420),gh=H*.62,x0=(W-gw)/2,y0=(H-gh)/2;
+ pts=Array.from({length:N},(_,i)=>{const p=pts[i]||{x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.4,vy:(Math.random()-.5)*.4,c:cols[i%cols.length],r:Math.random()*1.6+.8};
+  const gx=i%cols2,gy=Math.floor(i/cols2)%rows;p.tx=x0+gx*gw/(cols2-1);p.ty=y0+gy*gh/(rows-1);return p;});}
+new ResizeObserver(size).observe(cv);
+const reduit=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function frame(t){
+ const ph=reduit?1:(Math.sin(t/2200)+1)/2,k=Math.min(1,Math.max(0,(ph-.35)/.4));
+ ctx.clearRect(0,0,W,H);
+ for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+  const e=k*k*(3-2*k),x=p.x+(p.tx-p.x)*e,y=p.y+(p.ty-p.y)*e;
+  ctx.globalAlpha=.55+.45*e;ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(x,y,p.r,0,6.283);ctx.fill();}
+ if(!reduit)requestAnimationFrame(frame);}
+requestAnimationFrame(frame);
+
+const s=document.getElementById('traj');
+const wp=[[40,160,'01 Discovery'],[160,120,'02 Storytelling'],[290,90,'03 Design'],[420,62,'04 Implementation'],[550,40,'05 Measure']];
+const d='M'+wp.map(p=>p[0]+' '+p[1]).join(' L');
+s.innerHTML='<path d="M40 160 C 160 160, 200 100, 290 90 S 470 50, 550 40" fill="none" stroke="#B8431A" stroke-width="2.5" stroke-linecap="round" id="tp"/>'+
+ wp.map(p=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="5" fill="#ECEEEA"/><text x="'+p[0]+'" y="'+(p[1]+22)+'" fill="#ECEEEA" font-family="IBM Plex Mono" font-size="11" text-anchor="middle">'+p[2]+'</text>').join('');
+const tp=s.querySelector('#tp'),L=tp.getTotalLength();tp.style.strokeDasharray=L;
+if(!reduit){tp.animate([{strokeDashoffset:L},{strokeDashoffset:0},{strokeDashoffset:0}],{duration:4200,iterations:Infinity,easing:'ease-in-out'})}
+}
+</script>
+</body>
+</html>

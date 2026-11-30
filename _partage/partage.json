@@ -1,0 +1,361 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "about",
+      "langue": "en",
+      "fichier": "assets/partage/about-en.jpg",
+      "gabarit": "droite",
+      "image": "anna-cley-760.webp",
+      "poids": 89150,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 614
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 175,
+          "l": 480,
+          "h": 312
+        },
+        {
+          "x": 64,
+          "y": 542,
+          "l": 480,
+          "h": 36
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "accueil",
+      "langue": "en",
+      "fichier": "assets/partage/accueil-en.jpg",
+      "gabarit": "droite",
+      "image": "grok/accueil-ouverture-1280.webp",
+      "poids": 66593,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 573,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 202,
+          "l": 480,
+          "h": 258
+        },
+        {
+          "x": 64,
+          "y": 542,
+          "l": 480,
+          "h": 36
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "cas-facc",
+      "langue": "en",
+      "fichier": "assets/partage/cas-facc-en.jpg",
+      "gabarit": "droite",
+      "image": "grok/cas-facc-1280.webp",
+      "poids": 64733,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 602
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 170,
+          "l": 480,
+          "h": 322
+        },
+        {
+          "x": 64,
+          "y": 542,
+          "l": 480,
+          "h": 36
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "cas-generative-intelligence",
+      "langue": "en",
+      "fichier": "assets/partage/cas-generative-intelligence-en.jpg",
+      "gabarit": "droite",
+      "image": "gi-atelier-1280.webp",
+      "poids": 98808,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 602
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 170,
+          "l": 480,
+          "h": 322
+        },
+        {
+          "x": 64,
+          "y": 542,
+          "l": 480,
+          "h": 36
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "cas-leap",
+      "langue": "en",
+      "fichier": "assets/partage/cas-leap-en.jpg",
+      "gabarit": "droite",
+      "image": "grok/cas-leap-illustration-1280.webp",
+      "poids": 69752,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 602
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 234,
+          "l": 480,
+          "h": 193
+        },
+        {
+          "x": 64,
+          "y": 542,
+          "l": 480,
+          "h": 36
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "cas-scrpt",
+      "langue": "en",
+      "fichier": "assets/partage/cas-scrpt-en.jpg",
+      "gabarit": "droite",
+      "image": "grok/cas-scrpt-1280.webp",
+      "poids": 67528,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 573
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 202,
+          "l": 480,
+          "h": 258
+        },
+        {
+          "x": 64,
+          "y": 542,
+          "l": 480,
+          "h": 36
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "cas-tiny-treasures",
+      "langue": "en",
+      "fichier": "assets/partage/cas-tiny-treasures-en.jpg",
+      "gabarit": "droite",
+      "image": "tt-salle-1280.webp",
+      "poids": 72871,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 201,
+          "l": 480,
+          "h": 260
+        },
+        {
+          "x": 64,
+          "y": 542,
+          "l": 480,
+          "h": 36
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "cas-tiny",
+      "langue": "en",
+      "fichier": "assets/partage/cas-tiny-en.jpg",
+      "gabarit": "droite",
+      "image": "tiny-ecrans-1280.webp",
+      "poids": 104524,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 170,
+          "l": 480,
+          "h": 322
+        },
+        {
+          "x": 64,
+          "y": 542,
+          "l": 480,
+          "h": 36
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "en",
+      "fichier": "assets/partage/contact-en.jpg",
+      "gabarit": "droite",
+      "image": "grok/contact-studio-1280.webp",
+      "poids": 48998,
+      "sujet": {
+        "x": 655,
+        "y": 45,
+        "l": 491,
+        "h": 507
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 542,
+          "l": 480,
+          "h": 36
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 47,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "work",
+      "langue": "en",
+      "fichier": "assets/partage/work-en.jpg",
+      "gabarit": "droite",
+      "image": "grok/public-education-1280.webp",
+      "poids": 87748,
+      "sujet": {
+        "x": 600,
+        "y": 0,
+        "l": 600,
+        "h": 595
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 170,
+          "l": 480,
+          "h": 322
+        },
+        {
+          "x": 64,
+          "y": 542,
+          "l": 480,
+          "h": 36
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

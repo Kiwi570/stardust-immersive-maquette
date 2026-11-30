@@ -1,0 +1,2798 @@
+{
+  "grok/accueil-ouverture": {
+    "nom": "grok/accueil-ouverture",
+    "source": "recu/grok/accueil-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "An empty learning room turned into an immersive environment, walls washed with soft coloured light",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "9dcb701b10edbb49",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 53%"
+    },
+    "cadrage": "50% 53%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.57,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "aucune",
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/accueil-ouverture-640.webp",
+      "grok/accueil-ouverture-960.webp",
+      "grok/accueil-ouverture-1280.webp",
+      "grok/accueil-ouverture-mobile-640.webp",
+      "grok/accueil-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-ouverture-640.webp": 26354,
+      "grok/accueil-ouverture-960.webp": 48696,
+      "grok/accueil-ouverture-1280.webp": 74840,
+      "grok/accueil-ouverture-mobile-640.webp": 26354,
+      "grok/accueil-ouverture-mobile-1080.webp": 58314
+    },
+    "media": "c.media({ nom: 'grok/accueil-ouverture', alt: \"An empty learning room turned into an immersive environment, walls washed with soft coloured light\", cadrage: '50% 53%', cadrageMobile: '50% 53%', sizes: '100vw', priorite: true })"
+  },
+  "grok/public-education": {
+    "nom": "grok/public-education",
+    "source": "recu/grok/public-education.jpg",
+    "role": "galerie",
+    "alt": "A classroom corner turned into an underwater world with soft blue-green light",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "e3f8dff9a8b11309",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "44% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 94.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 548,
+      "width": 1320,
+      "height": 1320,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/public-education-640.webp",
+      "grok/public-education-960.webp",
+      "grok/public-education-1280.webp"
+    ],
+    "poids": {
+      "grok/public-education-640.webp": 51294,
+      "grok/public-education-960.webp": 94458,
+      "grok/public-education-1280.webp": 136868
+    },
+    "media": "c.media({ nom: 'grok/public-education', alt: \"A classroom corner turned into an underwater world with soft blue-green light\", cadrage: '44% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "grok/public-organisations": {
+    "nom": "grok/public-organisations",
+    "source": "recu/grok/public-organisations.jpg",
+    "role": "galerie",
+    "alt": "A leadership workshop in a small theatre room, participants seen from behind around a pool of light",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "172e3008868e02c0",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "40% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 92.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 449,
+      "width": 1320,
+      "height": 1320,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/public-organisations-640.webp",
+      "grok/public-organisations-960.webp",
+      "grok/public-organisations-1280.webp"
+    ],
+    "poids": {
+      "grok/public-organisations-640.webp": 23564,
+      "grok/public-organisations-960.webp": 40580,
+      "grok/public-organisations-1280.webp": 59686
+    },
+    "media": "c.media({ nom: 'grok/public-organisations', alt: \"A leadership workshop in a small theatre room, participants seen from behind around a pool of light\", cadrage: '40% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "grok/public-communautes": {
+    "nom": "grok/public-communautes",
+    "source": "recu/grok/public-communautes.jpg",
+    "role": "galerie",
+    "alt": "A community evening around a long shared table lit by paper lanterns",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "a880cfec99a13b50",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.54,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 429,
+      "width": 1320,
+      "height": 1320,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/public-communautes-640.webp",
+      "grok/public-communautes-960.webp",
+      "grok/public-communautes-1280.webp"
+    ],
+    "poids": {
+      "grok/public-communautes-640.webp": 37128,
+      "grok/public-communautes-960.webp": 68086,
+      "grok/public-communautes-1280.webp": 98118
+    },
+    "media": "c.media({ nom: 'grok/public-communautes', alt: \"A community evening around a long shared table lit by paper lanterns\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "grok/science-lumiere": {
+    "nom": "grok/science-lumiere",
+    "source": "recu/grok/science-lumiere.jpg",
+    "role": "galerie",
+    "alt": "Light passing through a glass sphere and scattering iridescent colours on paper",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "180d1a09a54407d6",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "35% 57%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/science-lumiere-640.webp",
+      "grok/science-lumiere-960.webp",
+      "grok/science-lumiere-1280.webp"
+    ],
+    "poids": {
+      "grok/science-lumiere-640.webp": 37896,
+      "grok/science-lumiere-960.webp": 66364,
+      "grok/science-lumiere-1280.webp": 93704
+    },
+    "media": "c.media({ nom: 'grok/science-lumiere', alt: \"Light passing through a glass sphere and scattering iridescent colours on paper\", cadrage: '35% 57%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/cas-scrpt": {
+    "nom": "grok/cas-scrpt",
+    "source": "recu/grok/cas-scrpt.jpg",
+    "role": "galerie",
+    "alt": "A quiet armchair by a tall window with headphones resting on it",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "e4477f1a92000471",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 55%"
+    },
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/cas-scrpt-640.webp",
+      "grok/cas-scrpt-960.webp",
+      "grok/cas-scrpt-1280.webp",
+      "grok/cas-scrpt-1600.webp",
+      "grok/cas-scrpt-mobile-640.webp",
+      "grok/cas-scrpt-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/cas-scrpt-640.webp": 20142,
+      "grok/cas-scrpt-960.webp": 44824,
+      "grok/cas-scrpt-1280.webp": 75074,
+      "grok/cas-scrpt-1600.webp": 101124,
+      "grok/cas-scrpt-mobile-640.webp": 36638,
+      "grok/cas-scrpt-mobile-1080.webp": 79970
+    },
+    "media": "c.media({ nom: 'grok/cas-scrpt', alt: \"A quiet armchair by a tall window with headphones resting on it\", cadrage: '50% 55%', cadrageMobile: '50% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "grok/cas-facc": {
+    "nom": "grok/cas-facc",
+    "source": "recu/grok/cas-facc.jpg",
+    "role": "galerie",
+    "alt": "An empty small stage with a single microphone stand in a pool of warm light",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "92a8bc1a5d10adfa",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 45%"
+    },
+    "cadrage": "47% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/cas-facc-640.webp",
+      "grok/cas-facc-960.webp",
+      "grok/cas-facc-1280.webp",
+      "grok/cas-facc-1600.webp",
+      "grok/cas-facc-mobile-640.webp",
+      "grok/cas-facc-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/cas-facc-640.webp": 11460,
+      "grok/cas-facc-960.webp": 20840,
+      "grok/cas-facc-1280.webp": 32656,
+      "grok/cas-facc-1600.webp": 46438,
+      "grok/cas-facc-mobile-640.webp": 14488,
+      "grok/cas-facc-mobile-1080.webp": 32026
+    },
+    "media": "c.media({ nom: 'grok/cas-facc', alt: \"An empty small stage with a single microphone stand in a pool of warm light\", cadrage: '47% 45%', cadrageMobile: '50% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "grok/cas-leap-illustration": {
+    "nom": "grok/cas-leap-illustration",
+    "source": "recu/grok/cas-leap.jpg",
+    "role": "galerie",
+    "alt": "An early-years classroom transformed into outer space with paper planets",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "3ee18dab2ebfc7bb",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 48%"
+    },
+    "cadrage": "47% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/cas-leap-illustration-640.webp",
+      "grok/cas-leap-illustration-960.webp",
+      "grok/cas-leap-illustration-1280.webp",
+      "grok/cas-leap-illustration-1600.webp",
+      "grok/cas-leap-illustration-mobile-640.webp",
+      "grok/cas-leap-illustration-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/cas-leap-illustration-640.webp": 24708,
+      "grok/cas-leap-illustration-960.webp": 47974,
+      "grok/cas-leap-illustration-1280.webp": 82852,
+      "grok/cas-leap-illustration-1600.webp": 113660,
+      "grok/cas-leap-illustration-mobile-640.webp": 35256,
+      "grok/cas-leap-illustration-mobile-1080.webp": 85630
+    },
+    "media": "c.media({ nom: 'grok/cas-leap-illustration', alt: \"An early-years classroom transformed into outer space with paper planets\", cadrage: '47% 48%', cadrageMobile: '50% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "grok/cas-tiny-treasures-illustration": {
+    "nom": "grok/cas-tiny-treasures-illustration",
+    "source": "recu/grok/cas-tiny-treasures.jpg",
+    "role": "galerie",
+    "alt": "A soft music corner for toddlers with small wooden instruments",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "9203977d65a28d4d",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 49%"
+    },
+    "cadrage": "54% 49%",
+    "sujet": {
+      "x": 19.1,
+      "y": 27.3,
+      "l": 80.9,
+      "h": 54.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.63,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.47,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 192,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/cas-tiny-treasures-illustration-640.webp",
+      "grok/cas-tiny-treasures-illustration-960.webp",
+      "grok/cas-tiny-treasures-illustration-1280.webp",
+      "grok/cas-tiny-treasures-illustration-1600.webp",
+      "grok/cas-tiny-treasures-illustration-mobile-640.webp",
+      "grok/cas-tiny-treasures-illustration-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/cas-tiny-treasures-illustration-640.webp": 27652,
+      "grok/cas-tiny-treasures-illustration-960.webp": 55812,
+      "grok/cas-tiny-treasures-illustration-1280.webp": 87602,
+      "grok/cas-tiny-treasures-illustration-1600.webp": 113724,
+      "grok/cas-tiny-treasures-illustration-mobile-640.webp": 41380,
+      "grok/cas-tiny-treasures-illustration-mobile-1080.webp": 82656
+    },
+    "media": "c.media({ nom: 'grok/cas-tiny-treasures-illustration', alt: \"A soft music corner for toddlers with small wooden instruments\", cadrage: '54% 49%', cadrageMobile: '50% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "grok/cas-generative-illustration": {
+    "nom": "grok/cas-generative-illustration",
+    "source": "recu/grok/cas-generative.jpg",
+    "role": "galerie",
+    "alt": "A long workshop table covered with large sheets of paper and colourful pastel marks",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "f98bec77495dadd5",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 50%"
+    },
+    "cadrage": "48% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 4.5,
+      "l": 100,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1536,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/cas-generative-illustration-640.webp",
+      "grok/cas-generative-illustration-960.webp",
+      "grok/cas-generative-illustration-1280.webp",
+      "grok/cas-generative-illustration-1600.webp",
+      "grok/cas-generative-illustration-mobile-640.webp",
+      "grok/cas-generative-illustration-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/cas-generative-illustration-640.webp": 32446,
+      "grok/cas-generative-illustration-960.webp": 60788,
+      "grok/cas-generative-illustration-1280.webp": 90204,
+      "grok/cas-generative-illustration-1600.webp": 114310,
+      "grok/cas-generative-illustration-mobile-640.webp": 45124,
+      "grok/cas-generative-illustration-mobile-1080.webp": 85898
+    },
+    "media": "c.media({ nom: 'grok/cas-generative-illustration', alt: \"A long workshop table covered with large sheets of paper and colourful pastel marks\", cadrage: '48% 50%', cadrageMobile: '50% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "grok/about-ouverture": {
+    "nom": "grok/about-ouverture",
+    "source": "recu/grok/about-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "A large bright studio prepared for an immersive learning session, light specks projected on the far wall",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "f03c461c77c94d5a",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "54% 61%"
+    },
+    "cadrage": "39% 56%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "aucune",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/about-ouverture-640.webp",
+      "grok/about-ouverture-1280.webp",
+      "grok/about-ouverture-1920.webp",
+      "grok/about-ouverture-mobile-640.webp",
+      "grok/about-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/about-ouverture-640.webp": 10092,
+      "grok/about-ouverture-1280.webp": 29436,
+      "grok/about-ouverture-1920.webp": 54050,
+      "grok/about-ouverture-mobile-640.webp": 42282,
+      "grok/about-ouverture-mobile-1080.webp": 103036
+    },
+    "media": "c.media({ nom: 'grok/about-ouverture', alt: \"A large bright studio prepared for an immersive learning session, light specks projected on the far wall\", cadrage: '39% 56%', cadrageMobile: '54% 61%', sizes: '100vw', priorite: true })"
+  },
+  "grok/contact-studio": {
+    "nom": "grok/contact-studio",
+    "source": "recu/grok/contact-studio.jpg",
+    "role": "galerie",
+    "alt": "Two chairs facing each other in a sunlit studio, ready for a first conversation",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1309a58d0da4975c",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "41% 63%"
+    },
+    "cadrage": "41% 63%",
+    "sujet": {
+      "x": 9.1,
+      "y": 13.7,
+      "l": 81.8,
+      "h": 67.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.66,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.32,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/contact-studio-640.webp",
+      "grok/contact-studio-960.webp",
+      "grok/contact-studio-1280.webp",
+      "grok/contact-studio-mobile-640.webp",
+      "grok/contact-studio-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/contact-studio-640.webp": 27774,
+      "grok/contact-studio-960.webp": 65444,
+      "grok/contact-studio-1280.webp": 111442,
+      "grok/contact-studio-mobile-640.webp": 27774,
+      "grok/contact-studio-mobile-1080.webp": 82644
+    },
+    "media": "c.media({ nom: 'grok/contact-studio', alt: \"Two chairs facing each other in a sunlit studio, ready for a first conversation\", cadrage: '41% 63%', cadrageMobile: '41% 63%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "404",
+    "alt": "A single glass sphere on an empty floor with a trail of glittering dust drifting away",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "1aeeb32ef22b6345",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "59% 52%"
+    },
+    "cadrage": "78% 52%",
+    "sujet": {
+      "x": 40.6,
+      "y": 40.9,
+      "l": 56.3,
+      "h": 36.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.81,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.78,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.73,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.59,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "aucune",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1152,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1728 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1920.webp",
+      "grok/page-404-mobile-640.webp",
+      "grok/page-404-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 12042,
+      "grok/page-404-1280.webp": 42008,
+      "grok/page-404-1920.webp": 73440,
+      "grok/page-404-mobile-640.webp": 25038,
+      "grok/page-404-mobile-1080.webp": 49424
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"A single glass sphere on an empty floor with a trail of glittering dust drifting away\", cadrage: '78% 52%', cadrageMobile: '59% 52%', sizes: '100vw', ratio: '3 / 2' })"
+  },
+  "logo-stardust": {
+    "nom": "logo-stardust",
+    "source": "recu/logo.png",
+    "role": "logo",
+    "alt": "Stardust Immersive",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "5ee846cf076560ae",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-stardust-240.webp",
+      "logo-stardust-480.webp"
+    ],
+    "poids": {
+      "logo-stardust-240.webp": 10098,
+      "logo-stardust-480.webp": 21980
+    },
+    "media": "c.media({ nom: 'logo-stardust', alt: \"Stardust Immersive\", sizes: '240px' })"
+  },
+  "anna-cley": {
+    "nom": "anna-cley",
+    "source": "recu/our-approach.jpg",
+    "role": "portrait",
+    "alt": "Portrait of Anna Cley, founder of Stardust Immersive",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "098c1bd020145e35",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      760
+    ],
+    "mobile": null,
+    "cadrage": "50% 36%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 89.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 760,
+      "height": 950,
+      "source": [
+        760,
+        1139
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "760 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "anna-cley-480.webp",
+      "anna-cley-760.webp"
+    ],
+    "poids": {
+      "anna-cley-480.webp": 28662,
+      "anna-cley-760.webp": 61852
+    },
+    "media": "c.media({ nom: 'anna-cley', alt: \"Portrait of Anna Cley, founder of Stardust Immersive\", cadrage: '50% 36%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "temoin-alina": {
+    "nom": "temoin-alina",
+    "source": "recu/we-build-transformative-experiences.jpg",
+    "role": "portrait",
+    "alt": "Alina Nevradakis",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0172c5710f2444f5",
+    "ratio": "1:1",
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": "48% 33%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "temoin-alina-160.webp",
+      "temoin-alina-320.webp"
+    ],
+    "poids": {
+      "temoin-alina-160.webp": 3262,
+      "temoin-alina-320.webp": 9174
+    },
+    "media": "c.media({ nom: 'temoin-alina', alt: \"Alina Nevradakis\", cadrage: '48% 33%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '1 / 1' })"
+  },
+  "temoin-gaia": {
+    "nom": "temoin-gaia",
+    "source": "recu/alina-nevradakis-ceo-tiny.png",
+    "role": "portrait",
+    "alt": "Gaia Orion",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2c42ef3029fdb3a0",
+    "ratio": "1:1",
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": "58% 64%",
+    "sujet": {
+      "x": 6.3,
+      "y": 15.6,
+      "l": 90.6,
+      "h": 84.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "temoin-gaia-160.webp",
+      "temoin-gaia-320.webp"
+    ],
+    "poids": {
+      "temoin-gaia-160.webp": 6130,
+      "temoin-gaia-320.webp": 16946
+    },
+    "media": "c.media({ nom: 'temoin-gaia', alt: \"Gaia Orion\", cadrage: '58% 64%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '1 / 1' })"
+  },
+  "temoin-darshan": {
+    "nom": "temoin-darshan",
+    "source": "recu/gaia-orion-ceo-generative.jpg",
+    "role": "portrait",
+    "alt": "Darshan Chitrabhanu",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "000a5997cd25218d",
+    "ratio": "1:1",
+    "largeurs": [
+      160,
+      320
+    ],
+    "mobile": null,
+    "cadrage": "37% 67%",
+    "sujet": {
+      "x": 0,
+      "y": 3.1,
+      "l": 71.9,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 800,
+      "height": 800,
+      "source": [
+        800,
+        800
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "800 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "temoin-darshan-160.webp",
+      "temoin-darshan-320.webp"
+    ],
+    "poids": {
+      "temoin-darshan-160.webp": 2608,
+      "temoin-darshan-320.webp": 7232
+    },
+    "media": "c.media({ nom: 'temoin-darshan', alt: \"Darshan Chitrabhanu\", cadrage: '37% 67%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '1 / 1' })"
+  },
+  "wxo-shortlist": {
+    "nom": "wxo-shortlist",
+    "source": "recu/we-help-organizations-build.jpg",
+    "role": "vignette",
+    "alt": "Official shortlist visual of the WXO World Experience Awards, Experience of the Year (Small), Stardust Immersive",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "aecd79b6cc9321da",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 6.1,
+      "y": 11.1,
+      "l": 75.4,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 5,
+      "top": 0,
+      "width": 1769,
+      "height": 995,
+      "source": [
+        1779,
+        995
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "wxo-shortlist-640.webp",
+      "wxo-shortlist-1280.webp"
+    ],
+    "poids": {
+      "wxo-shortlist-640.webp": 34008,
+      "wxo-shortlist-1280.webp": 64076
+    },
+    "media": "c.media({ nom: 'wxo-shortlist', alt: \"Official shortlist visual of the WXO World Experience Awards, Experience of the Year (Small), Stardust Immersive\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "leap-espace": {
+    "nom": "leap-espace",
+    "source": "recu/neuroscience-based-immersive-learning-6.png",
+    "role": "galerie",
+    "alt": "Mood board for the Space Adventures unit: nebulae, planets and astronauts",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "275e4391d1264d77",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 460,
+      "top": 0,
+      "width": 1280,
+      "height": 1600,
+      "source": [
+        2000,
+        1600
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "leap-espace-640.webp",
+      "leap-espace-960.webp"
+    ],
+    "poids": {
+      "leap-espace-640.webp": 62904,
+      "leap-espace-960.webp": 122534
+    },
+    "media": "c.media({ nom: 'leap-espace', alt: \"Mood board for the Space Adventures unit: nebulae, planets and astronauts\", cadrage: '50% 58%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "leap-ocean": {
+    "nom": "leap-ocean",
+    "source": "recu/neuroscience-based-immersive-learning-11.png",
+    "role": "galerie",
+    "alt": "Illustration for the Ocean Exploration unit: tropical fish and a dolphin above an open book",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "635ed3c4c7a7a2b5",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 61%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 220,
+      "top": 0,
+      "width": 742,
+      "height": 928,
+      "source": [
+        1232,
+        928
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1232 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,29 fois (source de 742 px après recadrage)"
+    ],
+    "fichiers": [
+      "leap-ocean-640.webp",
+      "leap-ocean-960.webp"
+    ],
+    "poids": {
+      "leap-ocean-640.webp": 94130,
+      "leap-ocean-960.webp": 151576
+    },
+    "media": "c.media({ nom: 'leap-ocean', alt: \"Illustration for the Ocean Exploration unit: tropical fish and a dolphin above an open book\", cadrage: '50% 61%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "leap-animaux": {
+    "nom": "leap-animaux",
+    "source": "recu/neuroscience-based-immersive-learning-10.png",
+    "role": "galerie",
+    "alt": "Illustration for the Animal Habitats unit: birds and an elephant above an open book",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "a7e8e19a17f65fc3",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 42%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.09,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 405,
+      "top": 0,
+      "width": 742,
+      "height": 928,
+      "source": [
+        1232,
+        928
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1232 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,29 fois (source de 742 px après recadrage)"
+    ],
+    "fichiers": [
+      "leap-animaux-640.webp",
+      "leap-animaux-960.webp"
+    ],
+    "poids": {
+      "leap-animaux-640.webp": 55252,
+      "leap-animaux-960.webp": 89628
+    },
+    "media": "c.media({ nom: 'leap-animaux', alt: \"Illustration for the Animal Habitats unit: birds and an elephant above an open book\", cadrage: '50% 42%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "leap-foret": {
+    "nom": "leap-foret",
+    "source": "recu/neuroscience-based-immersive-learning-3.png",
+    "role": "galerie",
+    "alt": "Mood board for the Whispers of the Woodland unit: a tunnel of trees, autumn colours and an owl",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5618bc154fc84997",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 360,
+      "top": 0,
+      "width": 1280,
+      "height": 1600,
+      "source": [
+        2000,
+        1600
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "leap-foret-640.webp",
+      "leap-foret-960.webp"
+    ],
+    "poids": {
+      "leap-foret-640.webp": 89880,
+      "leap-foret-960.webp": 166946
+    },
+    "media": "c.media({ nom: 'leap-foret', alt: \"Mood board for the Whispers of the Woodland unit: a tunnel of trees, autumn colours and an owl\", sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "leap-terre": {
+    "nom": "leap-terre",
+    "source": "recu/neuroscience-based-immersive-learning-4.png",
+    "role": "galerie",
+    "alt": "Mood board for the Earth Treasures unit: geodes, crystals and canyon rock",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "51b4d27877ae6d8a",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 96.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 360,
+      "top": 0,
+      "width": 1280,
+      "height": 1600,
+      "source": [
+        2000,
+        1600
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "leap-terre-640.webp",
+      "leap-terre-960.webp"
+    ],
+    "poids": {
+      "leap-terre-640.webp": 81180,
+      "leap-terre-960.webp": 157854
+    },
+    "media": "c.media({ nom: 'leap-terre', alt: \"Mood board for the Earth Treasures unit: geodes, crystals and canyon rock\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "leap-classe": {
+    "nom": "leap-classe",
+    "source": "recu/neuroscience-based-immersive-learning-9.png",
+    "role": "galerie",
+    "alt": "Collage of LEAP classrooms transformed into immersive space and ocean environments",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3d34eaf26195d9d8",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "49% 54%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1080,
+      "source": [
+        1080,
+        1080
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1080 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "leap-classe-640.webp",
+      "leap-classe-960.webp"
+    ],
+    "poids": {
+      "leap-classe-640.webp": 82570,
+      "leap-classe-960.webp": 153650
+    },
+    "media": "c.media({ nom: 'leap-classe', alt: \"Collage of LEAP classrooms transformed into immersive space and ocean environments\", cadrage: '49% 54%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "tt-salle": {
+    "nom": "tt-salle",
+    "source": "recu/early-childhood-learning-ecosystem-4.jpg",
+    "role": "galerie",
+    "alt": "A calm early childhood classroom with soft colours, low tables and small chairs",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9b7ae26150077389",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 58%"
+    },
+    "cadrage": "50% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 6.3,
+      "l": 100,
+      "h": 93.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 95,
+      "top": 0,
+      "width": 1242,
+      "height": 1552,
+      "source": [
+        1461,
+        1552
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "tt-salle-640.webp",
+      "tt-salle-960.webp",
+      "tt-salle-1280.webp",
+      "tt-salle-mobile-640.webp",
+      "tt-salle-mobile-1080.webp"
+    ],
+    "poids": {
+      "tt-salle-640.webp": 29556,
+      "tt-salle-960.webp": 46194,
+      "tt-salle-1280.webp": 65026,
+      "tt-salle-mobile-640.webp": 29556,
+      "tt-salle-mobile-1080.webp": 53776
+    },
+    "media": "c.media({ nom: 'tt-salle', alt: \"A calm early childhood classroom with soft colours, low tables and small chairs\", cadrage: '50% 58%', cadrageMobile: '50% 58%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "tt-affiche": {
+    "nom": "tt-affiche",
+    "source": "recu/early-childhood-learning-ecosystem-2.png",
+    "role": "vignette",
+    "alt": "Poster of The Tiny Sailors Show, presented by Tiny Treasures",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "eeda9b356bc24671",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 6.7,
+      "y": 6.3,
+      "l": 78.3,
+      "h": 93.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 23,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1545,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "tt-affiche-480.webp",
+      "tt-affiche-960.webp"
+    ],
+    "poids": {
+      "tt-affiche-480.webp": 37674,
+      "tt-affiche-960.webp": 87930
+    },
+    "media": "c.media({ nom: 'tt-affiche', alt: \"Poster of The Tiny Sailors Show, presented by Tiny Treasures\", cadrage: '50% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+  },
+  "tt-programme": {
+    "nom": "tt-programme",
+    "source": "recu/early-childhood-learning-ecosystem-3.png",
+    "role": "vignette",
+    "alt": "Programme of The Tiny Sailors Show",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9676a030bc0b356d",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "52% 40%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 98.9,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1545,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "tt-programme-480.webp",
+      "tt-programme-960.webp"
+    ],
+    "poids": {
+      "tt-programme-480.webp": 48724,
+      "tt-programme-960.webp": 126748
+    },
+    "media": "c.media({ nom: 'tt-programme', alt: \"Programme of The Tiny Sailors Show\", cadrage: '52% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '3 / 4' })"
+  },
+  "tiny-ecrans": {
+    "nom": "tiny-ecrans",
+    "source": "recu/educational-ecosystem-parents-caregivers-3.png",
+    "role": "galerie",
+    "alt": "Screens of the TINY app for parents and caregivers, with a rainbow and garden activities, on a coral background",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0547660141767f94",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 47%"
+    },
+    "cadrage": "50% 47%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 413,
+      "top": 0,
+      "width": 1440,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,11 fois (source de 1440 px après recadrage)"
+    ],
+    "fichiers": [
+      "tiny-ecrans-640.webp",
+      "tiny-ecrans-960.webp",
+      "tiny-ecrans-1280.webp",
+      "tiny-ecrans-1600.webp",
+      "tiny-ecrans-mobile-640.webp",
+      "tiny-ecrans-mobile-1080.webp"
+    ],
+    "poids": {
+      "tiny-ecrans-640.webp": 50534,
+      "tiny-ecrans-960.webp": 87234,
+      "tiny-ecrans-1280.webp": 126464,
+      "tiny-ecrans-1600.webp": 158138,
+      "tiny-ecrans-mobile-640.webp": 63846,
+      "tiny-ecrans-mobile-1080.webp": 114292
+    },
+    "media": "c.media({ nom: 'tiny-ecrans', alt: \"Screens of the TINY app for parents and caregivers, with a rainbow and garden activities, on a coral background\", cadrage: '50% 47%', cadrageMobile: '50% 47%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "tiny-ecrans-2": {
+    "nom": "tiny-ecrans-2",
+    "source": "recu/educational-ecosystem-parents-caregivers-2.png",
+    "role": "galerie",
+    "alt": "TINY app screens: a train scene, a “You got this!” encouragement screen and a star reward",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "aa2dd637bc2aaa6e",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "57% 39%",
+    "sujet": {
+      "x": 12.5,
+      "y": 0,
+      "l": 87.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "tiny-ecrans-2-640.webp",
+      "tiny-ecrans-2-960.webp",
+      "tiny-ecrans-2-1280.webp"
+    ],
+    "poids": {
+      "tiny-ecrans-2-640.webp": 28752,
+      "tiny-ecrans-2-960.webp": 48232,
+      "tiny-ecrans-2-1280.webp": 69078
+    },
+    "media": "c.media({ nom: 'tiny-ecrans-2', alt: \"TINY app screens: a train scene, a “You got this!” encouragement screen and a star reward\", cadrage: '57% 39%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "tiny-ecrans-3": {
+    "nom": "tiny-ecrans-3",
+    "source": "recu/educational-ecosystem-parents-caregivers-4.png",
+    "role": "galerie",
+    "alt": "TINY app screens with illustrated nature and ocean activities",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "91dbb842c07045af",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "62% 53%",
+    "sujet": {
+      "x": 12.5,
+      "y": 0,
+      "l": 87.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "tiny-ecrans-3-640.webp",
+      "tiny-ecrans-3-960.webp",
+      "tiny-ecrans-3-1280.webp"
+    ],
+    "poids": {
+      "tiny-ecrans-3-640.webp": 31398,
+      "tiny-ecrans-3-960.webp": 57898,
+      "tiny-ecrans-3-1280.webp": 89512
+    },
+    "media": "c.media({ nom: 'tiny-ecrans-3', alt: \"TINY app screens with illustrated nature and ocean activities\", cadrage: '62% 53%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "tiny-ecrans-4": {
+    "nom": "tiny-ecrans-4",
+    "source": "recu/educational-ecosystem-parents-caregivers-5.png",
+    "role": "galerie",
+    "alt": "TINY app screens with a beach parasol and small characters",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e5a2094333c08e96",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "71% 49%",
+    "sujet": {
+      "x": 12.5,
+      "y": 0,
+      "l": 87.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "tiny-ecrans-4-640.webp",
+      "tiny-ecrans-4-960.webp",
+      "tiny-ecrans-4-1280.webp"
+    ],
+    "poids": {
+      "tiny-ecrans-4-640.webp": 31228,
+      "tiny-ecrans-4-960.webp": 56770,
+      "tiny-ecrans-4-1280.webp": 87484
+    },
+    "media": "c.media({ nom: 'tiny-ecrans-4', alt: \"TINY app screens with a beach parasol and small characters\", cadrage: '71% 49%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '16 / 9' })"
+  },
+  "gi-atelier": {
+    "nom": "gi-atelier",
+    "source": "recu/generative-intelligence-2.jpg",
+    "role": "galerie",
+    "alt": "Two participants drawing on black paper during a creative intelligence workshop",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9700e6208f6aaa7b",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 52%"
+    },
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 152,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gi-atelier-640.webp",
+      "gi-atelier-960.webp",
+      "gi-atelier-1280.webp",
+      "gi-atelier-1600.webp",
+      "gi-atelier-mobile-640.webp",
+      "gi-atelier-mobile-1080.webp"
+    ],
+    "poids": {
+      "gi-atelier-640.webp": 47286,
+      "gi-atelier-960.webp": 77184,
+      "gi-atelier-1280.webp": 109030,
+      "gi-atelier-1600.webp": 141010,
+      "gi-atelier-mobile-640.webp": 53482,
+      "gi-atelier-mobile-1080.webp": 96968
+    },
+    "media": "c.media({ nom: 'gi-atelier', alt: \"Two participants drawing on black paper during a creative intelligence workshop\", cadrage: '50% 52%', cadrageMobile: '50% 52%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 3' })"
+  },
+  "gi-equipe": {
+    "nom": "gi-equipe",
+    "source": "recu/creative-intelligence-team-building.jpg",
+    "role": "galerie",
+    "alt": "Participants talking around a table during a team workshop",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "737b398311f9b3a1",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "43% 58%",
+    "sujet": {
+      "x": 0,
+      "y": 9.1,
+      "l": 100,
+      "h": 86.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gi-equipe-640.webp",
+      "gi-equipe-960.webp",
+      "gi-equipe-1280.webp"
+    ],
+    "poids": {
+      "gi-equipe-640.webp": 39600,
+      "gi-equipe-960.webp": 72320,
+      "gi-equipe-1280.webp": 106734
+    },
+    "media": "c.media({ nom: 'gi-equipe', alt: \"Participants talking around a table during a team workshop\", cadrage: '43% 58%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "gi-salle": {
+    "nom": "gi-salle",
+    "source": "recu/creative-intelligence-missing-piece.jpg",
+    "role": "galerie",
+    "alt": "A large room of participants drawing at long tables",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1c450fad0bb449a6",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "50% 60%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 95.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gi-salle-640.webp",
+      "gi-salle-960.webp",
+      "gi-salle-1280.webp"
+    ],
+    "poids": {
+      "gi-salle-640.webp": 39334,
+      "gi-salle-960.webp": 69152,
+      "gi-salle-1280.webp": 100442
+    },
+    "media": "c.media({ nom: 'gi-salle', alt: \"A large room of participants drawing at long tables\", cadrage: '50% 60%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "gi-crayons": {
+    "nom": "gi-crayons",
+    "source": "recu/generative-intelligence-3.jpg",
+    "role": "galerie",
+    "alt": "Coloured pencils in the foreground, two participants listening behind",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ccb0075d43cfcae0",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "54% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 9.1,
+      "l": 100,
+      "h": 86.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1286,
+      "height": 857,
+      "source": [
+        1286,
+        857
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "gi-crayons-640.webp",
+      "gi-crayons-960.webp",
+      "gi-crayons-1280.webp"
+    ],
+    "poids": {
+      "gi-crayons-640.webp": 33354,
+      "gi-crayons-960.webp": 59030,
+      "gi-crayons-1280.webp": 85978
+    },
+    "media": "c.media({ nom: 'gi-crayons', alt: \"Coloured pencils in the foreground, two participants listening behind\", cadrage: '54% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "gi-table": {
+    "nom": "gi-table",
+    "source": "recu/generative-intelligence-4.jpg",
+    "role": "galerie",
+    "alt": "A group gathered around drawings laid out on a table",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d717267a7391ef7e",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "49% 46%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1200,
+      "height": 800,
+      "source": [
+        1200,
+        815
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1200 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "gi-table-640.webp",
+      "gi-table-960.webp"
+    ],
+    "poids": {
+      "gi-table-640.webp": 53130,
+      "gi-table-960.webp": 101392
+    },
+    "media": "c.media({ nom: 'gi-table', alt: \"A group gathered around drawings laid out on a table\", cadrage: '49% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 2' })"
+  },
+  "leap-foret-classe": {
+    "nom": "leap-foret-classe",
+    "source": "recu/neuroscience-based-immersive-learning-8.png",
+    "role": "galerie",
+    "alt": "Collage of a LEAP classroom turned into a woodland: a tree tunnel, plants and paper butterflies",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e8c91ba95076c960",
+    "ratio": "1:1",
+    "largeurs": [
+      640,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "45% 48%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1080,
+      "height": 1080,
+      "source": [
+        1080,
+        1080
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1080 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "leap-foret-classe-640.webp",
+      "leap-foret-classe-960.webp"
+    ],
+    "poids": {
+      "leap-foret-classe-640.webp": 110078,
+      "leap-foret-classe-960.webp": 207468
+    },
+    "media": "c.media({ nom: 'leap-foret-classe', alt: \"Collage of a LEAP classroom turned into a woodland: a tree tunnel, plants and paper butterflies\", cadrage: '45% 48%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  }
+}

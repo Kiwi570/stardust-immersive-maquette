@@ -1,0 +1,20 @@
+{
+  "nom": "Stardust Immersive",
+  "adresse": "https://stardust-immersive-maquette.vercel.app",
+  "siteActuel": "www.stardustimmersive.io",
+  "version": 1,
+  "langues": ["en"],
+  "navigation": ["accueil", "work", "about", "contact"],
+  "actionEntete": { "page": "contact" },
+  "couleurs": { "fond": "#F6F3EE", "texte": "#1B1733", "voile": "#14122B", "ouverture": "#14122B", "menu": "#14122B", "theme": "#F6F3EE" },
+  "formeVoile": "vague",
+  "contact": {
+    "email": "anna@stardustimmersive.io",
+    "villes": "New York | Paris",
+    "linkedin": "https://www.linkedin.com/company/stardust-immersive",
+    "fondatrice": "https://www.annacley.com"
+  },
+  "polices": ["/assets/fonts/syne-latin-800-normal.woff2", "/assets/fonts/instrument-sans-latin-400-normal.woff2"],
+  "imagePartage": "accueil-ouverture-1280.webp",
+  "curseur": true
+}

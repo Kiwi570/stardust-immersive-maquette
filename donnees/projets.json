@@ -1,0 +1,244 @@
+[
+ {
+  "slug": "leap",
+  "cle": "cas-leap",
+  "client": "LEAP",
+  "publics": [
+   "education",
+   "communautes"
+  ],
+  "titre": "Neuroscience-based, immersive learning for children",
+  "sousTitre": "Multisensory, immersive learning in the classroom — and a blueprint that scaled a business.",
+  "clientTexte": "A learning center in New York offering homeschool partnership programs and enrichment experiences for local families.",
+  "resultat": "Enrollment doubled in under a year.",
+  "resultatCourt": "Enrollment ×2 in under a year",
+  "contexte": "LEAP had a strong community foundation and a commitment to innovative early education. It needed a curriculum framework that could become its defining product and drive growth.",
+  "defi": "Early childhood programs often rely on conventional lessons, standard materials and predictable formats. LEAP wanted experiences that would excite children about learning, deepen family engagement and set it apart in a crowded New York market.",
+  "construit": "A full suite of immersive learning programs for children ages 3–6, organized into thematic units that turned classrooms into complete sensory environments. Each unit combined early science, multisensory storytelling, hands-on STEAM activities, original music and role play, so that children became the protagonists of their own learning.",
+  "unites": [
+   "Space Adventures",
+   "Ocean Exploration",
+   "Animal Habitats",
+   "Whispers of the Woodland",
+   "Earth Treasures"
+  ],
+  "role": "We conceived and directed the programs, and led curriculum and experiential design, staff training and the operational rollout of on-site classes and off-site field trips.",
+  "issue": [
+   "Enrollment doubled in under a year.",
+   "The programs drove significant growth in enrollment and community engagement.",
+   "The framework became LEAP’s permanent blueprint for all ongoing early-education programming."
+  ],
+  "capacites": [
+   "Program Direction & Curriculum Design",
+   "Experiential & Sensory Learning Design",
+   "Gamified Learning & STEAM Integration",
+   "Music & Story Integration",
+   "Staff Training & Facilitation",
+   "Community Engagement Strategy",
+   "Operational Rollout"
+  ],
+  "audience": "Children ages 3–6 and their families; early childhood educators.",
+  "couverture": "grok/cas-leap-illustration",
+  "galerie": [],
+  "documents": [
+   "leap-classe",
+   "leap-foret-classe"
+  ],
+  "unitesImages": [
+   "leap-espace",
+   "leap-ocean",
+   "leap-animaux",
+   "leap-foret",
+   "leap-terre"
+  ]
+ },
+ {
+  "slug": "tiny-treasures",
+  "cle": "cas-tiny-treasures",
+  "client": "Tiny Treasures",
+  "publics": [
+   "education"
+  ],
+  "titre": "Early childhood learning ecosystem for educators",
+  "sousTitre": "Building a music and dramatic arts curriculum from the ground up.",
+  "clientTexte": "A wellness daycare in New York for babies, toddlers and preschoolers, whose philosophy centers on warmth, safety and imagination.",
+  "resultat": "A curriculum that became core to the school’s identity.",
+  "resultatCourt": "Core of the school’s identity",
+  "contexte": "Tiny Treasures wanted a specialized arts curriculum that would support cognitive development and make learning joyful.",
+  "defi": "Most early childhood arts programs are either too passive, with children watching rather than doing, or too structured to allow genuine creative expression. The curriculum had to meet very young children where they are: sensory, playful, embodied and drawn to story.",
+  "construit": "A music and dramatic arts curriculum for children ages 0–5, designed, directed and taught by Anna Cley. The classroom became a stage of discovery: original role-play, multisensory storytelling, classical music and sensory activities, all aimed at foundational cognitive, social and creative skills. Classical music was an active learning tool, not background, used to train attention and emotional response from the earliest months.",
+  "unites": [],
+  "role": "Anna Cley designed, directed and taught the curriculum.",
+  "issue": [
+   "The curriculum became a core part of Tiny Treasures’ program identity.",
+   "It laid the groundwork for TINY, an EdTech platform developed with the school’s leadership team."
+  ],
+  "capacites": [
+   "Artistic Direction & Curriculum Development",
+   "Experiential Learning Design for Early Childhood",
+   "Dramatic Play & Original Role-Play Design",
+   "Music Integration & Education",
+   "Multisensory Experience Design",
+   "Soundscape Design"
+  ],
+  "audience": "Children ages 0–5; early childhood teachers and caregivers.",
+  "temoignage": 0,
+  "couverture": "tt-salle",
+  "galerie": [
+   "grok/cas-tiny-treasures-illustration"
+  ],
+  "documents": [
+   "tt-affiche",
+   "tt-programme"
+  ]
+ },
+ {
+  "slug": "tiny",
+  "cle": "cas-tiny",
+  "client": "TINY",
+  "publics": [
+   "education",
+   "marques"
+  ],
+  "titre": "Educational ecosystem for parents & caregivers",
+  "sousTitre": "Designing a digital platform for early learning, from concept to architecture.",
+  "clientTexte": "An EdTech concept for families, developed with the CEO and educational team of Tiny Treasures.",
+  "resultat": "Concept, framework, brand and UX architecture: complete.",
+  "resultatCourt": "From concept to architecture",
+  "contexte": "TINY grew out of the curriculum work at Tiny Treasures. The question was how to bring that approach into the home, where parents and caregivers want to support their children’s development but don’t always know how.",
+  "defi": "Building an EdTech product from scratch required a clear instructional architecture, a user experience suited to time-pressed parents, a brand that earns trust, and a learning framework that guides development across months and years. None of these existed at the start.",
+  "construit": "A digital platform for parents and caregivers of children ages 0–5. With the CEO and educational team, we developed the full instructional framework: learning pathways, content sequenced for developmental stages, classroom principles translated for home use. We designed the interface, app and information architecture, and a brand identity that combines meaningful narrative with educational rigor, so that TINY would feel like a trusted companion for parents, “not another screen.”",
+  "unites": [],
+  "role": "Creative direction, instructional design, UX and brand identity.",
+  "issue": [
+   "The concept, instructional framework, brand identity and UX architecture are complete.",
+   "Development is paused pending funding."
+  ],
+  "capacites": [
+   "Creative Direction",
+   "Instructional Design & Learning Architecture",
+   "UX Design & Information Architecture",
+   "Visual Design & Brand Identity",
+   "Brand Experience & Storytelling"
+  ],
+  "audience": "Parents and caregivers of children ages 0–5.",
+  "couverture": "tiny-ecrans",
+  "galerie": [
+   "tiny-ecrans-2",
+   "tiny-ecrans-3",
+   "tiny-ecrans-4"
+  ],
+  "documents": []
+ },
+ {
+  "slug": "generative-intelligence",
+  "cle": "cas-generative-intelligence",
+  "client": "Generative Intelligence",
+  "publics": [
+   "organisations"
+  ],
+  "titre": "Generative Intelligence",
+  "sousTitre": "Creative intelligence training & development for an AI-powered world.",
+  "clientTexte": "Gaia Orion, a Canadian-based artist and creativity facilitator, supported by a team of experts.",
+  "resultat": "A clear, structured, market-ready corporate offer.",
+  "resultatCourt": "A market-ready corporate offer",
+  "contexte": "Gaia ran workshops that blend artistic practice, mindfulness and human development. She had a strong foundation and a commitment to unlocking individual and team creativity, but needed a structured corporate offering that could become her defining product.",
+  "defi": "Corporate training often defaults to standardized workshops, rigid formats and surface-level engagement. Gaia wanted experiences that activate creativity, deepen team connection and position her work as a strategic capability in the age of AI, translated for HR, Learning & Development and innovation teams.",
+  "construit": "A full corporate learning offer centered on creative intelligence for teams in fast-changing, AI-influenced environments: workshops, training series and strategic sessions, each tied to specific organizational goals and learning outcomes. Creative practice, reflective exercises and applied thinking let participants actively create rather than passively consume. We refined target audiences, structured the offer and training architecture, and aligned the marketing for corporate decision-makers, while preserving Gaia’s methodology.",
+  "unites": [],
+  "role": "Audience strategy, offer and training architecture, messaging aligned for corporate decision-makers.",
+  "issue": [
+   "“A clear, structured, and market-ready corporate offer that speaks clearly to corporate executives.”",
+   "A strong positioning in corporate learning, aligned with HR, L&D and innovation teams.",
+   "A framework built for consistent delivery, clearer communication and more partnership opportunities."
+  ],
+  "capacites": [
+   "Target Audience Strategy",
+   "Corporate Learning Offer Design",
+   "Learning Experience Structuring",
+   "Creative Intelligence Positioning",
+   "Messaging & Marketing Alignment",
+   "Experience-to-Product Translation"
+  ],
+  "audience": "Corporate teams; HR and L&D leaders; design, innovation and marketing teams.",
+  "lien": {
+   "texte": "Gaia Orion’s corporate programs",
+   "url": "https://gaiaorion.com/pages/corporate-creative-programs"
+  },
+  "temoignage": 1,
+  "couverture": "gi-atelier",
+  "galerie": [
+   "gi-salle",
+   "gi-equipe",
+   "gi-crayons"
+  ],
+  "documents": []
+ },
+ {
+  "slug": "scrpt",
+  "cle": "cas-scrpt",
+  "client": "SCRPT",
+  "publics": [
+   "organisations"
+  ],
+  "titre": "A new model for corporate learning",
+  "sousTitre": "Immersive, scalable, human training: a digital solution.",
+  "clientTexte": "A digital learning platform for L&D professionals, partnering with specialist creators to build learning capsules for corporate training programs.",
+  "resultat": "Narrative-driven learning that works at digital scale.",
+  "resultatCourt": "Live depth, digital scale",
+  "contexte": "SCRPT aims to help organizations move people from passive learning to active leadership.",
+  "defi": "Most corporate training is dense, text-heavy and disconnected from real leadership. SCRPT needed content that would capture attention, prompt reflection and create an internal shift, in a digital format able to reach thousands of professionals.",
+  "construit": "The Power of Your Presence, an immersive learning capsule on presence, grounding and authentic leadership, built as an experiential journey with narrative flow, sensory imagery and guided reflection. It applies the principle behind our live workshops: behavior change comes from experience, not information alone. Its written and spoken format is intimate and precise, helping leaders recenter and reconnect with their motivations.",
+  "unites": [],
+  "role": "Authoring and experiential design of the capsule.",
+  "issue": [
+   "The capsule showed that immersive, narrative-driven learning can work at digital scale while keeping the depth of a live experience."
+  ],
+  "capacites": [
+   "Immersive Content Creation",
+   "Narrative & Experiential Writing",
+   "Digital Learning Design",
+   "Leadership Presence & Grounding",
+   "L&D Platform Collaboration"
+  ],
+  "audience": "Corporate professionals and L&D teams.",
+  "temoignage": 2,
+  "couverture": "grok/cas-scrpt",
+  "galerie": [],
+  "documents": []
+ },
+ {
+  "slug": "facc",
+  "cle": "cas-facc",
+  "client": "FACC New York",
+  "publics": [
+   "organisations",
+   "communautes"
+  ],
+  "titre": "A new perspective on leadership",
+  "sousTitre": "Reinventing leadership training for entrepreneurs and executives.",
+  "clientTexte": "The French-American Chamber of Commerce – New York, a long-established bilingual business network connecting French and American executives across industries.",
+  "resultat": "Participants left with tools they could use the next day.",
+  "resultatCourt": "Tools for the next day",
+  "contexte": "Its members are founders, senior leaders and entrepreneurs who expect training to deliver measurable value.",
+  "defi": "Leadership presence is highly valued but rarely taught well; most training relies on frameworks and theory. FACC wanted an experience that changed how participants physically and vocally carry themselves, not just an explanation of it.",
+  "construit": "The Art of Charismatic Leadership, a workshop that teaches leadership presence as a physical and vocal practice rather than a lecture: posture and perception, voice placement and authority, language and timing to influence others. Stage performance techniques were adapted to business settings: investor pitches, difficult conversations and large-group presentations.",
+  "unites": [],
+  "role": "Workshop design and facilitation.",
+  "issue": [
+   "Strong participant feedback.",
+   "The workshop led directly to referrals and new client relationships."
+  ],
+  "capacites": [
+   "Workshop Design & Facilitation",
+   "Leadership Presence & Voice Coaching",
+   "Experiential Learning",
+   "Public Speaking & Performance Technique",
+   "Creative Writing"
+  ],
+  "audience": "French entrepreneurs and executives based in New York City.",
+  "couverture": "grok/cas-facc",
+  "galerie": [],
+  "documents": []
+ }
+]

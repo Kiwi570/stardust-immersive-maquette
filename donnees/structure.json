@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Stardust Immersive",
+  "legalName": "Stardust Immersive LLC",
+  "url": "https://stardust-immersive-maquette.vercel.app/",
+  "email": "anna@stardustimmersive.io",
+  "description": "A New York-based creative strategy and learning experience consultancy, with offices in New York and Paris.",
+  "areaServed": ["New York", "Paris"],
+  "founder": { "@type": "Person", "name": "Anna Cley", "url": "https://www.annacley.com" },
+  "sameAs": ["https://www.linkedin.com/company/stardust-immersive"],
+  "knowsAbout": ["Creative strategy", "Program strategy", "Learning experience design", "Corporate learning", "Multisensory design", "Impact evaluation"]
+}

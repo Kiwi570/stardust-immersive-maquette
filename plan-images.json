@@ -1,0 +1,565 @@
+[
+ {
+  "source": "recu/grok/accueil-ouverture.jpg",
+  "nom": "grok/accueil-ouverture",
+  "role": "ouverture",
+  "page": "Accueil",
+  "emplacement": "ouverture (grand cadre arrondi à droite du titre)",
+  "priorite": "Indispensable",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "mobile": "4:5",
+  "zone_texte": "aucune",
+  "alt": "An empty learning room turned into an immersive environment, walls washed with soft coloured light",
+  "consigne_scene": "An empty early-years learning room transformed into an immersive environment: walls and ceiling washed with soft projected light in peach, lilac and cobalt blue, tiny floating specks of light drifting like fine dust in the air, low pale oak tables with tactile felt shapes and small glass spheres, one tall window on the side, dreamy yet orderly, nobody in the room",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/public-education.jpg",
+  "nom": "grok/public-education",
+  "role": "galerie",
+  "page": "Accueil",
+  "emplacement": "les trois publics : Children & Education",
+  "priorite": "Indispensable",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "alt": "A classroom corner turned into an underwater world with soft blue-green light",
+  "consigne_scene": "A corner of an early-years classroom turned into an underwater world: soft blue-green projected light rippling across the walls, paper jellyfish and fish shapes hanging from the ceiling on thin threads, a low round rug with sensory bottles and felt shells, calm and magical, nobody in the room",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/public-organisations.jpg",
+  "nom": "grok/public-organisations",
+  "role": "galerie",
+  "page": "Accueil",
+  "emplacement": "les trois publics : Professionals & Organizations",
+  "priorite": "Indispensable",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "alt": "A leadership workshop in a small theatre room, participants seen from behind around a pool of light",
+  "consigne_scene": "A leadership workshop in a small black-box theatre turned training room: four adults standing in a loose circle, seen strictly from behind and slightly out of focus, a warm pool of stage light on the floor in the centre, a single empty chair, the rest of the room in soft violet shadow",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/public-communautes.jpg",
+  "nom": "grok/public-communautes",
+  "role": "galerie",
+  "page": "Accueil",
+  "emplacement": "les trois publics : Brand & Community Experiences",
+  "priorite": "Indispensable",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "alt": "A community evening around a long shared table lit by paper lanterns",
+  "consigne_scene": "A community evening in a bright gallery-like space: a long shared wooden table with paper lanterns and small glass jars of light, guests seen only as soft blurred silhouettes far in the background, warm golden and lilac light, welcoming and festive",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/science-lumiere.jpg",
+  "nom": "grok/science-lumiere",
+  "role": "galerie",
+  "page": "Accueil",
+  "emplacement": "The Science Behind the Experience (image à côté des 4 domaines)",
+  "priorite": "Conseillée",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "alt": "Light passing through a glass sphere and scattering iridescent colours on paper",
+  "consigne_scene": "Macro photograph of light passing through a clear glass sphere onto a sheet of textured white paper, iridescent caustics in peach, lilac, mint and cobalt blue, very shallow depth of field, minimal and luminous",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/cas-scrpt.jpg",
+  "nom": "grok/cas-scrpt",
+  "role": "galerie",
+  "page": "Work et étude de cas SCRPT",
+  "emplacement": "couverture du projet SCRPT (The Power of Your Presence)",
+  "priorite": "Indispensable",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   960,
+   1280,
+   1600
+  ],
+  "mobile": "4:5",
+  "alt": "A quiet armchair by a tall window with headphones resting on it",
+  "consigne_scene": "A quiet reading nook by a tall window: a single armchair in pale wool, a pair of plain over-ear headphones resting on the seat, a small side table with a glass of water, soft morning light, a sense of calm presence, nobody",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/cas-facc.jpg",
+  "nom": "grok/cas-facc",
+  "role": "galerie",
+  "page": "Work et étude de cas FACC",
+  "emplacement": "couverture du projet FACC (The Art of Charismatic Leadership)",
+  "priorite": "Indispensable",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   960,
+   1280,
+   1600
+  ],
+  "mobile": "4:5",
+  "alt": "An empty small stage with a single microphone stand in a pool of warm light",
+  "consigne_scene": "An empty small theatre stage seen from the front row: a single plain microphone stand in a soft pool of warm light, a dark curtain behind, the first rows of seats dimly visible in the foreground, anticipation and poise, nobody",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/cas-leap.jpg",
+  "nom": "grok/cas-leap-illustration",
+  "role": "galerie",
+  "page": "Work et étude de cas LEAP",
+  "emplacement": "couverture LEAP, seulement si les photos du site sont trop faibles",
+  "priorite": "Facultative",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   960,
+   1280,
+   1600
+  ],
+  "mobile": "4:5",
+  "alt": "An early-years classroom transformed into outer space with paper planets",
+  "consigne_scene": "An early-years classroom transformed into outer space: deep blue walls with soft projected stars, paper planets hanging from the ceiling, a small cardboard rocket in the corner, low tables with tactile felt shapes, nobody in the room",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/cas-tiny-treasures.jpg",
+  "nom": "grok/cas-tiny-treasures-illustration",
+  "role": "galerie",
+  "page": "Work et étude de cas Tiny Treasures",
+  "emplacement": "couverture Tiny Treasures, seulement si les photos du site sont trop faibles",
+  "priorite": "Facultative",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   960,
+   1280,
+   1600
+  ],
+  "mobile": "4:5",
+  "alt": "A soft music corner for toddlers with small wooden instruments",
+  "consigne_scene": "A soft music corner for toddlers: a low round rug, tiny wooden percussion instruments, a small xylophone, felt cushions, a little toy theatre with a velvet curtain, warm afternoon light, nobody",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/cas-generative.jpg",
+  "nom": "grok/cas-generative-illustration",
+  "role": "galerie",
+  "page": "Work et étude de cas Generative Intelligence",
+  "emplacement": "couverture Generative Intelligence, seulement si les photos du site sont trop faibles",
+  "priorite": "Facultative",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   960,
+   1280,
+   1600
+  ],
+  "mobile": "4:5",
+  "alt": "A long workshop table covered with large sheets of paper and colourful pastel marks",
+  "consigne_scene": "A long workshop table covered with large sheets of paper, pastel crayons, small ink pots and abstract colourful marks, a few coffee cups, morning light from tall windows, creative and focused, nobody",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/about-ouverture.jpg",
+  "source_mobile": "recu/grok/about-ouverture-portrait.jpg",
+  "nom": "grok/about-ouverture",
+  "role": "ouverture",
+  "page": "About",
+  "emplacement": "ouverture (image qui s'ouvre en plein écran sous le titre)",
+  "priorite": "Indispensable",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "zone_texte": "aucune",
+  "alt": "A large bright studio prepared for an immersive learning session, light specks projected on the far wall",
+  "consigne_scene": "Wide view of a large bright studio prepared for an immersive learning session: a long pale oak table with stools, tall windows on the left, and across the far wall a soft projection of drifting light specks in peach, lilac and cobalt blue, plenty of calm empty space, expectant atmosphere, nobody",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/contact-studio.jpg",
+  "nom": "grok/contact-studio",
+  "role": "galerie",
+  "page": "Contact",
+  "emplacement": "ouverture, cadre à côté du formulaire",
+  "priorite": "Indispensable",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "mobile": "4:5",
+  "alt": "Two chairs facing each other in a sunlit studio, ready for a first conversation",
+  "consigne_scene": "A sunlit corner of a contemporary studio ready for a first conversation: two comfortable chairs facing each other across a small round pale oak table, two glasses of water and a closed notebook, a small glass sphere catching the light and casting tiny rainbow sparkles, welcoming and quiet, nobody",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/page-404.jpg",
+  "nom": "grok/page-404",
+  "role": "404",
+  "page": "404",
+  "emplacement": "page introuvable",
+  "priorite": "Conseillée",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "4:5",
+  "zone_texte": "aucune",
+  "alt": "A single glass sphere on an empty floor with a trail of glittering dust drifting away",
+  "consigne_scene": "A single glass sphere resting on an empty pale floor in a vast white room, a faint trail of glittering dust leading away from it toward the edge of the frame, soft light, a gentle touch of humour, as if something drifted off course",
+  "beaute": 5
+ },
+ {
+  "source": "recu/logo.png",
+  "nom": "logo-stardust",
+  "role": "logo",
+  "alt": "Stardust Immersive"
+ },
+ {
+  "source": "recu/our-approach.jpg",
+  "nom": "anna-cley",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   760
+  ],
+  "cadrage": [
+   50,
+   30
+  ],
+  "beaute": 4,
+  "alt": "Portrait of Anna Cley, founder of Stardust Immersive"
+ },
+ {
+  "source": "recu/we-build-transformative-experiences.jpg",
+  "nom": "temoin-alina",
+  "role": "portrait",
+  "ratio": "1:1",
+  "largeurs": [
+   160,
+   320
+  ],
+  "beaute": 4,
+  "alt": "Alina Nevradakis"
+ },
+ {
+  "source": "recu/alina-nevradakis-ceo-tiny.png",
+  "nom": "temoin-gaia",
+  "role": "portrait",
+  "ratio": "1:1",
+  "largeurs": [
+   160,
+   320
+  ],
+  "beaute": 4,
+  "alt": "Gaia Orion"
+ },
+ {
+  "source": "recu/gaia-orion-ceo-generative.jpg",
+  "nom": "temoin-darshan",
+  "role": "portrait",
+  "ratio": "1:1",
+  "largeurs": [
+   160,
+   320
+  ],
+  "beaute": 4,
+  "alt": "Darshan Chitrabhanu"
+ },
+ {
+  "source": "recu/we-help-organizations-build.jpg",
+  "nom": "wxo-shortlist",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 3,
+  "alt": "Official shortlist visual of the WXO World Experience Awards, Experience of the Year (Small), Stardust Immersive"
+ },
+ {
+  "source": "recu/neuroscience-based-immersive-learning-6.png",
+  "nom": "leap-espace",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960
+  ],
+  "beaute": 3,
+  "alt": "Mood board for the Space Adventures unit: nebulae, planets and astronauts"
+ },
+ {
+  "source": "recu/neuroscience-based-immersive-learning-11.png",
+  "nom": "leap-ocean",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960
+  ],
+  "beaute": 3,
+  "alt": "Illustration for the Ocean Exploration unit: tropical fish and a dolphin above an open book"
+ },
+ {
+  "source": "recu/neuroscience-based-immersive-learning-10.png",
+  "nom": "leap-animaux",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960
+  ],
+  "beaute": 3,
+  "alt": "Illustration for the Animal Habitats unit: birds and an elephant above an open book"
+ },
+ {
+  "source": "recu/neuroscience-based-immersive-learning-3.png",
+  "nom": "leap-foret",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960
+  ],
+  "beaute": 3,
+  "alt": "Mood board for the Whispers of the Woodland unit: a tunnel of trees, autumn colours and an owl"
+ },
+ {
+  "source": "recu/neuroscience-based-immersive-learning-4.png",
+  "nom": "leap-terre",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960
+  ],
+  "beaute": 3,
+  "alt": "Mood board for the Earth Treasures unit: geodes, crystals and canyon rock"
+ },
+ {
+  "source": "recu/neuroscience-based-immersive-learning-9.png",
+  "nom": "leap-classe",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   960
+  ],
+  "beaute": 3,
+  "alt": "Collage of LEAP classrooms transformed into immersive space and ocean environments"
+ },
+ {
+  "source": "recu/early-childhood-learning-ecosystem-4.jpg",
+  "nom": "tt-salle",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "mobile": "4:5",
+  "beaute": 4,
+  "alt": "A calm early childhood classroom with soft colours, low tables and small chairs"
+ },
+ {
+  "source": "recu/early-childhood-learning-ecosystem-2.png",
+  "nom": "tt-affiche",
+  "role": "vignette",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   960
+  ],
+  "cadrage": [
+   50,
+   40
+  ],
+  "beaute": 3,
+  "alt": "Poster of The Tiny Sailors Show, presented by Tiny Treasures"
+ },
+ {
+  "source": "recu/early-childhood-learning-ecosystem-3.png",
+  "nom": "tt-programme",
+  "role": "vignette",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   960
+  ],
+  "cadrage": [
+   50,
+   40
+  ],
+  "beaute": 3,
+  "alt": "Programme of The Tiny Sailors Show"
+ },
+ {
+  "source": "recu/educational-ecosystem-parents-caregivers-3.png",
+  "nom": "tiny-ecrans",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   960,
+   1280,
+   1600
+  ],
+  "mobile": "4:5",
+  "beaute": 4,
+  "alt": "Screens of the TINY app for parents and caregivers, with a rainbow and garden activities, on a coral background"
+ },
+ {
+  "source": "recu/educational-ecosystem-parents-caregivers-2.png",
+  "nom": "tiny-ecrans-2",
+  "role": "galerie",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "beaute": 4,
+  "alt": "TINY app screens: a train scene, a “You got this!” encouragement screen and a star reward"
+ },
+ {
+  "source": "recu/educational-ecosystem-parents-caregivers-4.png",
+  "nom": "tiny-ecrans-3",
+  "role": "galerie",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "beaute": 4,
+  "alt": "TINY app screens with illustrated nature and ocean activities"
+ },
+ {
+  "source": "recu/educational-ecosystem-parents-caregivers-5.png",
+  "nom": "tiny-ecrans-4",
+  "role": "galerie",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "beaute": 4,
+  "alt": "TINY app screens with a beach parasol and small characters"
+ },
+ {
+  "source": "recu/generative-intelligence-2.jpg",
+  "nom": "gi-atelier",
+  "role": "galerie",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   960,
+   1280,
+   1600
+  ],
+  "mobile": "4:5",
+  "beaute": 4,
+  "alt": "Two participants drawing on black paper during a creative intelligence workshop"
+ },
+ {
+  "source": "recu/creative-intelligence-team-building.jpg",
+  "nom": "gi-equipe",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Participants talking around a table during a team workshop"
+ },
+ {
+  "source": "recu/creative-intelligence-missing-piece.jpg",
+  "nom": "gi-salle",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "A large room of participants drawing at long tables"
+ },
+ {
+  "source": "recu/generative-intelligence-3.jpg",
+  "nom": "gi-crayons",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Coloured pencils in the foreground, two participants listening behind"
+ },
+ {
+  "source": "recu/generative-intelligence-4.jpg",
+  "nom": "gi-table",
+  "role": "galerie",
+  "ratio": "3:2",
+  "largeurs": [
+   640,
+   960
+  ],
+  "beaute": 3,
+  "alt": "A group gathered around drawings laid out on a table"
+ },
+ {
+  "source": "recu/neuroscience-based-immersive-learning-8.png",
+  "nom": "leap-foret-classe",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   640,
+   960
+  ],
+  "beaute": 3,
+  "alt": "Collage of a LEAP classroom turned into a woodland: a tree tunnel, plants and paper butterflies"
+ }
+]

@@ -1,0 +1,369 @@
+{
+  "commun": {
+    "navigation": "Main navigation",
+    "menu": "Menu",
+    "fermer": "Close",
+    "langueAutre": "English",
+    "actionEntete": "Let’s talk",
+    "sommaire": "Site map",
+    "retourHaut": "Back to top",
+    "maquette": "Mock-up: forms are simulated and nothing is sent.",
+    "evitement": "Skip to content",
+    "mentionIa": "AI-generated illustration",
+    "pause": "Pause",
+    "lecture": "Play",
+    "introLigne": "From strategy to experience",
+    "logoAlt": "Stardust Immersive, home",
+    "email": "Email",
+    "copier": "Copy",
+    "copie": "Copied",
+    "villes": "New York | Paris",
+    "fondee": "Founded by Anna Cley",
+    "piedTexte": "A creative strategy and learning experience consultancy.",
+    "piedContact": "Contact",
+    "piedLegal": "Legal",
+    "mentions": "Legal notice: to be completed",
+    "confidentialite": "Privacy policy: to be completed",
+    "droits": "© 2026 Stardust Immersive LLC",
+    "nouvelOnglet": "opens in a new tab",
+    "fermerVisionneuse": "Close the image",
+    "agrandir": "Enlarge",
+    "finTitre": "Ready to build what grows your business?",
+    "finTexte": "You have a program, an experience or a brand idea you haven’t launched yet, or a sense that your organization needs to change direction. Let’s talk about it.",
+    "finBouton": "Let’s talk",
+    "finEcrire": "Or write to"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Stardust Immersive: creative strategy and learning experience design",
+      "description": "We help organizations build strategic programs and create impactful learning experiences, from strategy and design to implementation and measurement. New York | Paris.",
+      "nav": "Home",
+      "partageAlt": "Stardust Immersive: great ideas need the right structure to come to life",
+      "accroche": "Great ideas need the right structure to come to life."
+    },
+    "work": {
+      "titre": "Our work: Stardust Immersive",
+      "description": "Six projects for children, professionals and communities: curricula, corporate learning, EdTech and leadership experiences.",
+      "nav": "Our work",
+      "partageAlt": "Our work: six projects by Stardust Immersive",
+      "accroche": "Work that moves people and businesses forward."
+    },
+    "about": {
+      "titre": "About: Stardust Immersive",
+      "description": "We design learning ecosystems that engage audiences and scale businesses. Our beliefs, our approach and our founder, Anna Cley.",
+      "nav": "About",
+      "partageAlt": "About Stardust Immersive",
+      "accroche": "We design learning ecosystems that engage audiences and scale businesses."
+    },
+    "contact": {
+      "titre": "Let’s talk: Stardust Immersive",
+      "description": "Tell us what you have in mind: rethink a learning experience, engage your audience, or bring a bold vision to life.",
+      "nav": "Contact",
+      "partageAlt": "Let’s talk with Stardust Immersive",
+      "accroche": "Let’s talk."
+    },
+    "cas-leap": {
+      "titre": "LEAP: immersive learning for children, by Stardust Immersive",
+      "description": "Multisensory, immersive learning programs for children ages 3–6. Enrollment doubled in under a year.",
+      "nav": "LEAP",
+      "partageAlt": "LEAP case study",
+      "accroche": "Enrollment doubled in under a year."
+    },
+    "cas-tiny-treasures": {
+      "titre": "Tiny Treasures: a music and dramatic arts curriculum, by Stardust Immersive",
+      "description": "An early childhood learning ecosystem for educators, built from the ground up for children ages 0–5.",
+      "nav": "Tiny Treasures",
+      "partageAlt": "Tiny Treasures case study",
+      "accroche": "A music and dramatic arts curriculum, built from the ground up."
+    },
+    "cas-tiny": {
+      "titre": "TINY: an educational ecosystem for parents, by Stardust Immersive",
+      "description": "A digital platform for early learning, designed from concept to architecture.",
+      "nav": "TINY",
+      "partageAlt": "TINY case study",
+      "accroche": "An educational ecosystem for parents and caregivers."
+    },
+    "cas-generative-intelligence": {
+      "titre": "Generative Intelligence: creative intelligence for corporate teams, by Stardust Immersive",
+      "description": "A structured, market-ready corporate learning offer for an AI-powered world.",
+      "nav": "Generative Intelligence",
+      "partageAlt": "Generative Intelligence case study",
+      "accroche": "Creative intelligence for an AI-powered world."
+    },
+    "cas-scrpt": {
+      "titre": "SCRPT: a new model for corporate learning, by Stardust Immersive",
+      "description": "The Power of Your Presence, an immersive learning capsule on presence and authentic leadership.",
+      "nav": "SCRPT",
+      "partageAlt": "SCRPT case study",
+      "accroche": "Immersive, scalable, human training."
+    },
+    "cas-facc": {
+      "titre": "FACC New York: a new perspective on leadership, by Stardust Immersive",
+      "description": "The Art of Charismatic Leadership, a workshop for entrepreneurs and executives.",
+      "nav": "FACC New York",
+      "partageAlt": "FACC New York case study",
+      "accroche": "Leadership presence as a physical and vocal practice."
+    },
+    "404": {
+      "titre": "Page not found: Stardust Immersive",
+      "description": "This page drifted out of orbit.",
+      "nav": "Page not found",
+      "partageAlt": "Page not found",
+      "accroche": "This page drifted out of orbit."
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Creative strategy & learning experience design",
+      "titre1": "Great ideas need",
+      "titre2a": "the right",
+      "titre2b": "structure",
+      "titre3": "to come to life.",
+      "texte": "We help organizations build strategic programs and create impactful learning experiences, from the first idea to measurable impact.",
+      "action": "Let’s talk",
+      "secondaire": "Explore our work",
+      "info": "Shortlisted · WXO World Experience Awards 2026"
+    },
+    "prix": {
+      "surtitre": "Recognition",
+      "titre": "One of just 12 experiences worldwide shortlisted for Experience of the Year (Small).",
+      "texte": "The WXO World Experience Awards 2026 recognize organizations pushing the boundaries of what experiences can do.",
+      "lien": "See the shortlist",
+      "logos": "Trusted by organizations across education, corporate innovation, and the arts.",
+      "vignette": "Enlarge the official shortlist visual"
+    },
+    "offre": {
+      "surtitre": "What we do",
+      "titre": "From the first idea to lasting impact.",
+      "texte": "Organizations come to us with an idea, a challenge or a goal. We help them assess the opportunity, shape the strategy and turn it into a program or experience people engage with, then measure what it changes.",
+      "bouton": "Not sure which fits? Let’s talk"
+    },
+    "mots": {
+      "a": "From strategy",
+      "b": "to experience",
+      "titre": "From strategy to experience"
+    },
+    "publics": {
+      "surtitre": "Who we design for",
+      "titre": "Three audiences, one way of thinking.",
+      "lien": "See the projects"
+    },
+    "travaux": {
+      "surtitre": "Selected work",
+      "titre": "Work that moves people and businesses forward.",
+      "lire": "Read the case",
+      "tout": "See all six projects"
+    },
+    "methode": {
+      "surtitre": "How it works",
+      "titre": "The Stardust Immersive™ Framework",
+      "texte": "Five steps, from a scattered idea to an experience that holds together, and keeps improving.",
+      "region": "The five steps of the framework"
+    },
+    "science": {
+      "surtitre": "The science behind the experience",
+      "titre": "Grounded in how people learn, remember and change.",
+      "texte": "Our methods draw on neuroscience, embodied cognition and the science of awe and curiosity, and on applied experience in education, corporate innovation and the arts.",
+      "alt": "Light passing through a glass sphere and scattering iridescent colours"
+    },
+    "temoignages": {
+      "surtitre": "In their words",
+      "titre": "What our clients say.",
+      "precedent": "Previous testimonial",
+      "suivant": "Next testimonial",
+      "source": "Testimonial published on stardustimmersive.io"
+    },
+    "fondatrice": {
+      "surtitre": "Founded by Anna Cley",
+      "titre": "Engineer. Opera singer. Learning designer.",
+      "texte": "Anna Cley trained as an aerospace engineer and worked on European space programs, then built an international career as an opera singer. She later expanded into cognitive psychology, education, entrepreneurship, creative strategy and leadership development. Stardust Immersive brings it all together: structure and imagination.",
+      "lien": "More about us",
+      "e1": "Aerospace engineer",
+      "e1t": "European space programs",
+      "e2": "Opera singer",
+      "e2t": "An international career on stage",
+      "e3": "Learning designer",
+      "e3t": "Psychology, education, strategy"
+    }
+  },
+  "work": {
+    "surtitre": "Our work",
+    "titre1": "We build transformative experiences",
+    "titre2": "for executives, employees,",
+    "titre3a": "and young children,",
+    "titre3b": "too.",
+    "texte": "Every project here started with a question: what would it take to make this unforgettable and measurably effective?",
+    "action": "Browse the projects",
+    "info": "6 projects · education, corporate learning, EdTech, leadership",
+    "filtres": "Filter the projects by audience",
+    "tous": "All projects",
+    "vide": "No project in this category yet.",
+    "lire": "Read the case",
+    "compte": "{n} projects",
+    "publicsTitre": "Three audiences",
+    "publicsTexte": "Our work spans EdTech, corporate leadership, early childhood curricula and immersive brand experiences. The approach stays the same: strategic design grounded in how people learn, change and grow.",
+    "publicsH2": "One approach, three audiences."
+  },
+  "publics": {
+    "education": {
+      "nom": "Children & Education",
+      "accroche": "Preparing children for a world we cannot fully predict.",
+      "texte": "Educational programs that build knowledge along with curiosity, creativity, critical thinking, adaptability, collaboration and confidence."
+    },
+    "organisations": {
+      "nom": "Professionals & Organizations",
+      "accroche": "Helping people perform, adapt, connect and grow.",
+      "texte": "Learning, leadership and engagement experiences that support organizational performance and individual well-being."
+    },
+    "communautes": {
+      "nom": "Brand & Community Experiences",
+      "accroche": "Genuine relationships with the people organizations serve.",
+      "texte": "Brand-aligned programs, community experiences and events that bring people together around what matters."
+    },
+    "marques": {
+      "nom": "Brand & Community Experiences",
+      "accroche": "Genuine relationships with the people organizations serve.",
+      "texte": "Brand-aligned programs, community experiences and events."
+    }
+  },
+  "cas": {
+    "retour": "All projects",
+    "client": "Client",
+    "audience": "Audience",
+    "role": "Our role",
+    "resultat": "Outcome",
+    "contexte": "The context",
+    "defi": "The challenge",
+    "construit": "What we built",
+    "unites": "Five thematic units",
+    "galerie": "From the project",
+    "issue": "The outcome",
+    "capacites": "Capabilities",
+    "suivant": "Next project",
+    "similaire": "Start a similar project",
+    "externe": "Learn more",
+    "document": "Enlarge"
+  },
+  "about": {
+    "surtitre": "About Stardust Immersive",
+    "titre1": "We design learning",
+    "titre2a": "ecosystems",
+    "titre2b": "that engage",
+    "titre3": "audiences and scale businesses.",
+    "texte": "We advise, design and develop programs that help people learn, connect and grow, from education to the workplace.",
+    "action": "Let’s talk",
+    "info": "Strategy · Design · Implementation · Measurement",
+    "alt": "A large bright studio prepared for an immersive learning session",
+    "mot1": "Learning",
+    "mot2": "ecosystems",
+    "legende": "We combine strategic thinking, creativity, design, business acumen and an understanding of human engagement.",
+    "croire": {
+      "surtitre": "What we believe",
+      "titre": "The world is changing faster than the systems built to prepare people for it.",
+      "texte": "AI is reshaping how we work, learn, communicate and create. What matters more than ever are human capabilities:",
+      "conclusion": "Human development and business performance reinforce each other when they are designed together."
+    },
+    "pour": {
+      "surtitre": "Who we design for",
+      "titre": "From the classroom to the boardroom.",
+      "enfants": "Children",
+      "enfantsTexte": "Educational programs and learning environments where children experiment, imagine, collaborate and think critically.",
+      "pros": "Professionals & organizations",
+      "prosTexte": "Leadership, learning, community and engagement experiences: communication, culture, adaptability and the human skills of the AI era.",
+      "partenaires": "Partners & brands",
+      "partenairesTexte": "Brand-aligned educational programs and community experiences."
+    },
+    "approche": {
+      "surtitre": "Our approach",
+      "titre": "Imaginative and human. Structured and objective-driven.",
+      "texte": "Every engagement combines the same ingredients, in the proportions the project needs:"
+    },
+    "fondatrice": {
+      "surtitre": "The founder",
+      "titre": "Anna Cley",
+      "texte1": "Anna trained as an aerospace engineer and worked on European space programs. She then built an international career as an opera singer.",
+      "texte2": "She later expanded into cognitive psychology, education, entrepreneurship, creative strategy and leadership development, and founded Stardust Immersive to bring rigor and imagination into the same room.",
+      "lien": "annacley.com",
+      "alt": "Portrait of Anna Cley"
+    },
+    "pourquoi": {
+      "surtitre": "Why Stardust Immersive",
+      "titre": "Experiences shape the people, organizations and communities we become.",
+      "texte": "We care about compassion, cross-cultural understanding, curiosity and respect for different ways of thinking. At our own scale, we want to strengthen human connection and contribute to a more peaceful world.",
+      "v1": "Compassion",
+      "v2": "Cross-cultural understanding",
+      "v3": "Curiosity",
+      "v4": "Respect for different ways of thinking"
+    }
+  },
+  "contact": {
+    "surtitre": "Contact",
+    "titre1": "Let’s",
+    "titre2": "talk.",
+    "texte": "Whether you’re looking to rethink a learning experience, engage your audience, or bring a bold vision to life, we’d love to hear from you. Tell us what you have in mind, and we will get in touch.",
+    "info": "New York | Paris",
+    "ecrire": "Write to Anna directly",
+    "linkedin": "Stardust Immersive on LinkedIn",
+    "alt": "Two chairs facing each other in a sunlit studio, ready for a first conversation",
+    "form": {
+      "etape1": "Your project",
+      "etape2": "About you",
+      "etape3": "Your message",
+      "etape4": "Summary",
+      "q1": "What do you have in mind?",
+      "intention": "Intention",
+      "i1": "Rethink a learning experience",
+      "i1t": "A program, a curriculum or a training that should do more.",
+      "i2": "Engage your audience",
+      "i2t": "Employees, families, members or a community.",
+      "i3": "Bring a bold vision to life",
+      "i3t": "A new initiative, product or experience.",
+      "i4": "Something else",
+      "i4t": "Tell us in your own words.",
+      "pour": "Who is it for?",
+      "q2": "Who are we talking to?",
+      "prenom": "First name",
+      "nom": "Last name",
+      "email": "Email",
+      "societe": "Company name",
+      "fonction": "Role at your company",
+      "tel": "Phone",
+      "q3": "Tell us what you have in mind.",
+      "message": "Message",
+      "aide": "A few lines are enough: context, audience, timing.",
+      "projet": "Related project",
+      "q4": "Check your request",
+      "donnees": "Your details are only used to reply to your request. <a href=\"#confidentialite\">Privacy policy: to be completed</a>.",
+      "precedent": "Back",
+      "suivant": "Continue",
+      "envoyer": "Send (simulated)",
+      "merci": "Thank you, your request is ready.",
+      "simule": "Simulated request: nothing has been sent. On the final site, it will reach Stardust Immersive.",
+      "recommencer": "New request"
+    },
+    "suite": {
+      "surtitre": "What happens next",
+      "titre": "A first conversation, then Discovery.",
+      "s1": "You tell us what you have in mind.",
+      "s2": "We get in touch to set up a first conversation.",
+      "s3": "We start where every project starts: understanding the objective, the audience, the context and the opportunity."
+    },
+    "villes": {
+      "titre": "Two offices, one team.",
+      "ny": "New York",
+      "paris": "Paris",
+      "heure": "Local time",
+      "note": "To meet in New York or in Paris, write to anna@stardustimmersive.io.",
+      "et": "Eastern Time",
+      "cet": "Central European Time"
+    },
+    "commencer": "Start your request"
+  },
+  "introuvable": {
+    "titre": "This page drifted out of orbit.",
+    "texte": "The page you are looking for doesn’t exist, or has moved. Let’s bring you back on course.",
+    "retour": "Back to home",
+    "travaux": "See our work",
+    "alt": "A glass sphere on an empty floor with a trail of glittering dust"
+  }
+}

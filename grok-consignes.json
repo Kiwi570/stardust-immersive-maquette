@@ -1,0 +1,198 @@
+{
+  "client": "Stardust Immersive",
+  "activite": "conseil",
+  "direction": "From stardust to structure",
+  "date": "2026-11-26T12:48:26.883Z",
+  "images": [
+    {
+      "nom": "accueil-ouverture",
+      "fichier": "accueil-ouverture.jpg",
+      "page": "Accueil",
+      "emplacement": "ouverture (grand cadre arrondi à droite du titre)",
+      "role": "ouverture",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "An empty early-years learning room transformed into an immersive environment: walls and ceiling washed with soft projected light in peach, lilac and cobalt blue, tiny floating specks of light drifting like fine dust in the air, low pale oak tables with tactile felt shapes and small glass spheres, one tall window on the side, dreamy yet orderly, nobody in the room. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, luminous, calm and quietly wondrous mood, palette of warm porcelain white, deep ink blue-violet, cobalt blue and soft iridescent touches of peach, lilac and mint, soft diffused daylight mixed with gentle projected coloured light, tactile pale oak, matte plaster, frosted glass and soft wool felt, set in a bright contemporary studio in a large city on a clear late-autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "public-education",
+      "fichier": "public-education.jpg",
+      "page": "Accueil",
+      "emplacement": "les trois publics : Children & Education",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A corner of an early-years classroom turned into an underwater world: soft blue-green projected light rippling across the walls, paper jellyfish and fish shapes hanging from the ceiling on thin threads, a low round rug with sensory bottles and felt shells, calm and magical, nobody in the room. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, luminous, calm and quietly wondrous mood, palette of warm porcelain white, deep ink blue-violet, cobalt blue and soft iridescent touches of peach, lilac and mint, soft diffused daylight mixed with gentle projected coloured light, tactile pale oak, matte plaster, frosted glass and soft wool felt, set in a bright contemporary studio in a large city on a clear late-autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "public-organisations",
+      "fichier": "public-organisations.jpg",
+      "page": "Accueil",
+      "emplacement": "les trois publics : Professionals & Organizations",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A leadership workshop in a small black-box theatre turned training room: four adults standing in a loose circle, seen strictly from behind and slightly out of focus, a warm pool of stage light on the floor in the centre, a single empty chair, the rest of the room in soft violet shadow. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, luminous, calm and quietly wondrous mood, palette of warm porcelain white, deep ink blue-violet, cobalt blue and soft iridescent touches of peach, lilac and mint, soft diffused daylight mixed with gentle projected coloured light, tactile pale oak, matte plaster, frosted glass and soft wool felt, set in a bright contemporary studio in a large city on a clear late-autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "public-communautes",
+      "fichier": "public-communautes.jpg",
+      "page": "Accueil",
+      "emplacement": "les trois publics : Brand & Community Experiences",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A community evening in a bright gallery-like space: a long shared wooden table with paper lanterns and small glass jars of light, guests seen only as soft blurred silhouettes far in the background, warm golden and lilac light, welcoming and festive. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, luminous, calm and quietly wondrous mood, palette of warm porcelain white, deep ink blue-violet, cobalt blue and soft iridescent touches of peach, lilac and mint, soft diffused daylight mixed with gentle projected coloured light, tactile pale oak, matte plaster, frosted glass and soft wool felt, set in a bright contemporary studio in a large city on a clear late-autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "science-lumiere",
+      "fichier": "science-lumiere.jpg",
+      "page": "Accueil",
+      "emplacement": "The Science Behind the Experience (image à côté des 4 domaines)",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Conseillée",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Macro photograph of light passing through a clear glass sphere onto a sheet of textured white paper, iridescent caustics in peach, lilac, mint and cobalt blue, very shallow depth of field, minimal and luminous. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, luminous, calm and quietly wondrous mood, palette of warm porcelain white, deep ink blue-violet, cobalt blue and soft iridescent touches of peach, lilac and mint, soft diffused daylight mixed with gentle projected coloured light, tactile pale oak, matte plaster, frosted glass and soft wool felt, set in a bright contemporary studio in a large city on a clear late-autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "cas-scrpt",
+      "fichier": "cas-scrpt.jpg",
+      "page": "Work et étude de cas SCRPT",
+      "emplacement": "couverture du projet SCRPT (The Power of Your Presence)",
+      "role": "galerie",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans"
+      ],
+      "consigne": "A quiet reading nook by a tall window: a single armchair in pale wool, a pair of plain over-ear headphones resting on the seat, a small side table with a glass of water, soft morning light, a sense of calm presence, nobody. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, luminous, calm and quietly wondrous mood, palette of warm porcelain white, deep ink blue-violet, cobalt blue and soft iridescent touches of peach, lilac and mint, soft diffused daylight mixed with gentle projected coloured light, tactile pale oak, matte plaster, frosted glass and soft wool felt, set in a bright contemporary studio in a large city on a clear late-autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "cas-facc",
+      "fichier": "cas-facc.jpg",
+      "page": "Work et étude de cas FACC",
+      "emplacement": "couverture du projet FACC (The Art of Charismatic Leadership)",
+      "role": "galerie",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans"
+      ],
+      "consigne": "An empty small theatre stage seen from the front row: a single plain microphone stand in a soft pool of warm light, a dark curtain behind, the first rows of seats dimly visible in the foreground, anticipation and poise, nobody. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, luminous, calm and quietly wondrous mood, palette of warm porcelain white, deep ink blue-violet, cobalt blue and soft iridescent touches of peach, lilac and mint, soft diffused daylight mixed with gentle projected coloured light, tactile pale oak, matte plaster, frosted glass and soft wool felt, set in a bright contemporary studio in a large city on a clear late-autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "cas-leap-illustration",
+      "fichier": "cas-leap.jpg",
+      "page": "Work et étude de cas LEAP",
+      "emplacement": "couverture LEAP, seulement si les photos du site sont trop faibles",
+      "role": "galerie",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Facultative",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "An early-years classroom transformed into outer space: deep blue walls with soft projected stars, paper planets hanging from the ceiling, a small cardboard rocket in the corner, low tables with tactile felt shapes, nobody in the room. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, luminous, calm and quietly wondrous mood, palette of warm porcelain white, deep ink blue-violet, cobalt blue and soft iridescent touches of peach, lilac and mint, soft diffused daylight mixed with gentle projected coloured light, tactile pale oak, matte plaster, frosted glass and soft wool felt, set in a bright contemporary studio in a large city on a clear late-autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "cas-tiny-treasures-illustration",
+      "fichier": "cas-tiny-treasures.jpg",
+      "page": "Work et étude de cas Tiny Treasures",
+      "emplacement": "couverture Tiny Treasures, seulement si les photos du site sont trop faibles",
+      "role": "galerie",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Facultative",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "écrans"
+      ],
+      "consigne": "A soft music corner for toddlers: a low round rug, tiny wooden percussion instruments, a small xylophone, felt cushions, a little toy theatre with a velvet curtain, warm afternoon light, nobody. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, luminous, calm and quietly wondrous mood, palette of warm porcelain white, deep ink blue-violet, cobalt blue and soft iridescent touches of peach, lilac and mint, soft diffused daylight mixed with gentle projected coloured light, tactile pale oak, matte plaster, frosted glass and soft wool felt, set in a bright contemporary studio in a large city on a clear late-autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Screen turned away from the camera, or showing only a soft abstract glow with no interface; plain unbranded devices. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "cas-generative-illustration",
+      "fichier": "cas-generative.jpg",
+      "page": "Work et étude de cas Generative Intelligence",
+      "emplacement": "couverture Generative Intelligence, seulement si les photos du site sont trop faibles",
+      "role": "galerie",
+      "format": "4:3",
+      "grok": "1168×784",
+      "priorite": "Facultative",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "A long workshop table covered with large sheets of paper, pastel crayons, small ink pots and abstract colourful marks, a few coffee cups, morning light from tall windows, creative and focused, nobody. Horizontal composition, aspect ratio 4:3, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, luminous, calm and quietly wondrous mood, palette of warm porcelain white, deep ink blue-violet, cobalt blue and soft iridescent touches of peach, lilac and mint, soft diffused daylight mixed with gentle projected coloured light, tactile pale oak, matte plaster, frosted glass and soft wool felt, set in a bright contemporary studio in a large city on a clear late-autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "about-ouverture",
+      "fichier": "about-ouverture.jpg",
+      "page": "About",
+      "emplacement": "ouverture (image qui s'ouvre en plein écran sous le titre) (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Wide view of a large bright studio prepared for an immersive learning session: a long pale oak table with stools, tall windows on the left, and across the far wall a soft projection of drifting light specks in peach, lilac and cobalt blue, plenty of calm empty space, expectant atmosphere, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, luminous, calm and quietly wondrous mood, palette of warm porcelain white, deep ink blue-violet, cobalt blue and soft iridescent touches of peach, lilac and mint, soft diffused daylight mixed with gentle projected coloured light, tactile pale oak, matte plaster, frosted glass and soft wool felt, set in a bright contemporary studio in a large city on a clear late-autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "about-ouverture",
+      "fichier": "about-ouverture-portrait.jpg",
+      "page": "About",
+      "emplacement": "ouverture (image qui s'ouvre en plein écran sous le titre) (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Wide view of a large bright studio prepared for an immersive learning session: a long pale oak table with stools, tall windows on the left, and across the far wall a soft projection of drifting light specks in peach, lilac and cobalt blue, plenty of calm empty space, expectant atmosphere, nobody. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Cinematic editorial photograph, luminous, calm and quietly wondrous mood, palette of warm porcelain white, deep ink blue-violet, cobalt blue and soft iridescent touches of peach, lilac and mint, soft diffused daylight mixed with gentle projected coloured light, tactile pale oak, matte plaster, frosted glass and soft wool felt, set in a bright contemporary studio in a large city on a clear late-autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "contact-studio",
+      "fichier": "contact-studio.jpg",
+      "page": "Contact",
+      "emplacement": "ouverture, cadre à côté du formulaire",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [
+        "texte parasite"
+      ],
+      "consigne": "A sunlit corner of a contemporary studio ready for a first conversation: two comfortable chairs facing each other across a small round pale oak table, two glasses of water and a closed notebook, a small glass sphere catching the light and casting tiny rainbow sparkles, welcoming and quiet, nobody. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Cinematic editorial photograph, luminous, calm and quietly wondrous mood, palette of warm porcelain white, deep ink blue-violet, cobalt blue and soft iridescent touches of peach, lilac and mint, soft diffused daylight mixed with gentle projected coloured light, tactile pale oak, matte plaster, frosted glass and soft wool felt, set in a bright contemporary studio in a large city on a clear late-autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. Pages completely blank, blank book spines, abstract unreadable marks, plain unmarked surfaces, dials with tick marks only and no numbers. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "page-404",
+      "fichier": "page-404.jpg",
+      "page": "404",
+      "emplacement": "page introuvable",
+      "role": "404",
+      "format": "3:2",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A single glass sphere resting on an empty pale floor in a vast white room, a faint trail of glittering dust leading away from it toward the edge of the frame, soft light, a gentle touch of humour, as if something drifted off course. Landscape composition, aspect ratio 3:2. Cinematic editorial photograph, luminous, calm and quietly wondrous mood, palette of warm porcelain white, deep ink blue-violet, cobalt blue and soft iridescent touches of peach, lilac and mint, soft diffused daylight mixed with gentle projected coloured light, tactile pale oak, matte plaster, frosted glass and soft wool felt, set in a bright contemporary studio in a large city on a clear late-autumn morning, soft volumetric light, subtle film grain, calm and contemplative, medium-format look, natural realistic colours, generous negative space. No charts with numbers, no readable documents, no handshake, no puzzle pieces, no chess pieces, no arrows pointing up, nobody looking at the camera, no flags. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

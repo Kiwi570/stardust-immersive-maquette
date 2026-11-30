@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en" data-v="1" data-page="cas" data-curseur>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tiny Treasures: a music and dramatic arts curriculum, by Stardust Immersive</title>
+<meta name="description" content="An early childhood learning ecosystem for educators, built from the ground up for children ages 0–5.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://stardust-immersive-maquette.vercel.app/work/tiny-treasures">
+<style>:root{--fond:#F6F3EE;--texte:#1B1733;--voile-fond:#14122B;--ouverture-fond:#14122B;--menu-fond:#14122B}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/syne-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/modules.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#F6F3EE">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stardust Immersive">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Tiny Treasures: a music and dramatic arts curriculum, by Stardust Immersive">
+<meta property="og:description" content="An early childhood learning ecosystem for educators, built from the ground up for children ages 0–5.">
+<meta property="og:url" content="https://stardust-immersive-maquette.vercel.app/work/tiny-treasures">
+<meta property="og:image" content="https://stardust-immersive-maquette.vercel.app/assets/partage/cas-tiny-treasures-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tiny Treasures case study">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Stardust Immersive","legalName":"Stardust Immersive LLC","url":"https://stardust-immersive-maquette.vercel.app/","email":"anna@stardustimmersive.io","description":"A New York-based creative strategy and learning experience consultancy, with offices in New York and Paris.","areaServed":["New York","Paris"],"founder":{"@type":"Person","name":"Anna Cley","url":"https://www.annacley.com"},"sameAs":["https://www.linkedin.com/company/stardust-immersive"],"knowsAbout":["Creative strategy","Program strategy","Learning experience design","Corporate learning","Multisensory design","Impact evaluation"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="vague" aria-hidden="true"><svg class="voile-vague voile-vague--haut" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 C 240 20 480 20 720 70 S 1200 130 1440 40 V 120 H 0 Z"/></svg><svg class="voile-vague voile-vague--bas" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 C 240 100 480 100 720 50 S 1200 -10 1440 80 V 0 H 0 Z"/></svg><div class="voile-contenu"><img src="/assets/images/marque.png" alt="" width="64" height="55"><span data-voile-libelle>Tiny Treasures</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <canvas class="ouverture-canvas" data-poussiere-intro></canvas>
+  <img class="ouverture-logo" src="/assets/images/marque.png" alt="" width="128" height="110" data-ouverture-objet>
+  <p class="ouverture-nom">Stardust Immersive</p>
+  <p class="ouverture-ligne">From strategy to experience</p>
+</div>
+<a class="evitement" href="#contenu">Skip to content</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Home" aria-label="Stardust Immersive, home">
+      <img src="/assets/images/logo-fonce.png" alt="" width="160" height="48">
+    </a>
+    <nav data-nav aria-label="Main navigation">
+      <ul>
+        <li><a href="/#what-we-do" data-libelle="Home">What we do</a></li>
+        <li><a href="/work" data-libelle="Our work" aria-current="page">Our work</a></li>
+        <li><a href="/about" data-libelle="About">About</a></li>
+      </ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton" href="/contact" data-libelle="Contact" data-survol="magnetique">Let’s talk</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Close"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Close</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Home">Home</a></li><li style="--i:1"><a href="/work" class="menu-lien" data-libelle="Our work">Our work</a></li><li style="--i:2"><a href="/about" class="menu-lien" data-libelle="About">About</a></li><li style="--i:3"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-pied"><span class="menu-villes">New York | Paris</span><span class="email-texte">anna@stardustimmersive.io</span></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="cas-tete sombre" id="debut">
+  <div class="conteneur cas-tete-grille">
+    <div class="cas-tete-texte">
+      <p class="fil masque-ecran-tres-bas" data-anime="gsap"><a href="/work" data-libelle="Our work">All projects</a> <span aria-hidden="true">/</span> <span>Tiny Treasures</span></p>
+      <h1 class="titre-ouverture cas-titre" data-anime="gsap"><span class="ligne-masque"><span class="ligne">Early childhood learning ecosystem for educators</span></span></h1>
+      <p class="cas-sous masque-ecran-bas" data-anime="gsap">Building a music and dramatic arts curriculum from the ground up.</p>
+      <p class="cas-resultat" data-info-cle data-anime="gsap"><span class="etoile" aria-hidden="true"></span>A curriculum that became core to the school’s identity.</p>
+      <p class="cas-actions" data-anime="gsap"><a href="/contact?projet=tiny-treasures" class="bouton" data-libelle="Contact" data-action-principale data-survol="magnetique">Start a similar project</a></p>
+    </div>
+    <figure class="media cas-media" data-iris-centre data-fx="parallaxe" data-fx-force="6" style="--cadrage:50% 58%;aspect-ratio:4 / 3;--cadrage-mobile:50% 58%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAeABgDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUCAwQG/8QAIRAAAgICAQUBAQAAAAAAAAAAAQIAAwQRIQUSEzFRMkH/xAAWAQEBAQAAAAAAAAAAAAAAAAADAgT/xAAaEQADAQEBAQAAAAAAAAAAAAAAARECITGB/9oADAMBAAIRAxEAPwDo6mux1Uk7Ttm3HyFu/BBMWjJDVFW/g0JV0/qApuKWV6J4BEDOlKK07B41y1nTsAYRbmZKeQOQda+bhL+kUR43UmakbKByPepetlmRpm0WA44lNYrrZm8Y7VHqTTPfQKKFHzUz+cNOcvXUa7jYU8IYhmHPEJKrLZm7WHOt7hES4E9RyH//2Q==);background-size:cover;background-position:50% 58%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/tt-salle-mobile-640.webp 640w, /assets/images/tt-salle-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 46vw">
+    <img src="/assets/images/tt-salle-1280.webp" srcset="/assets/images/tt-salle-640.webp 640w, /assets/images/tt-salle-960.webp 960w, /assets/images/tt-salle-1280.webp 1280w" sizes="(max-width: 760px) 92vw, 46vw" alt="A calm early childhood classroom with soft colours, low tables and small chairs" width="1280" height="1599" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <dl class="conteneur cas-fiche" data-anime="cascade">
+    <div><dt>Client</dt><dd>A wellness daycare in New York for babies, toddlers and preschoolers, whose philosophy centers on warmth, safety and imagination.</dd></div>
+    <div><dt>Audience</dt><dd>Children ages 0–5; early childhood teachers and caregivers.</dd></div>
+    <div><dt>Our role</dt><dd>Anna Cley designed, directed and taught the curriculum.</dd></div>
+  </dl>
+</section>
+<section class="cas-enjeux" id="context">
+  <div class="conteneur cas-enjeux-grille">
+    <div class="enjeu" data-anime>
+      <p class="surtitre"><span class="puce-num">01</span>The context</p>
+      <p class="enjeu-texte">Tiny Treasures wanted a specialized arts curriculum that would support cognitive development and make learning joyful.</p>
+    </div>
+    <div class="enjeu enjeu--defi" data-anime>
+      <p class="surtitre"><span class="puce-num">02</span>The challenge</p>
+      <p class="enjeu-texte">Most early childhood arts programs are either too passive, with children watching rather than doing, or too structured to allow genuine creative expression. The curriculum had to meet very young children where they are: sensory, playful, embodied and drawn to story.</p>
+    </div>
+    <svg class="enjeux-trait" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true" data-fx="trace" data-visuel><path d="M0 30 C 200 30, 260 8, 500 8 S 820 30, 1000 12"/></svg>
+  </div>
+</section>
+<section class="cas-construit" id="what-we-built">
+  <div class="conteneur">
+    <div class="tete-section">
+      <p class="surtitre"><span class="puce-num">03</span>What we built</p>
+      <p class="construit-texte" data-anime="mots">A music and dramatic arts curriculum for children ages 0–5, designed, directed and taught by Anna Cley. The classroom became a stage of discovery: original role-play, multisensory storytelling, classical music and sensory activities, all aimed at foundational cognitive, social and creative skills. Classical music was an active learning tool, not background, used to train attention and emotional response from the earliest months.</p>
+    </div>
+    <h2 class="sous-titre-section">From the project</h2>
+    <div class="galerie-cas galerie-cas--1">
+      <figure class="media galerie-cas-media" data-grok data-anime="rideau" style="--cadrage:54% 49%;--cadrage-mobile:50% 49%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/cas-tiny-treasures-illustration-mobile-640.webp 640w, /assets/images/grok/cas-tiny-treasures-illustration-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 45vw">
+    <img src="/assets/images/grok/cas-tiny-treasures-illustration-1280.webp" srcset="/assets/images/grok/cas-tiny-treasures-illustration-640.webp 640w, /assets/images/grok/cas-tiny-treasures-illustration-960.webp 960w, /assets/images/grok/cas-tiny-treasures-illustration-1280.webp 1280w, /assets/images/grok/cas-tiny-treasures-illustration-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 45vw" alt="A soft music corner for toddlers with small wooden instruments" width="1280" height="960" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">AI-generated illustration</figcaption>
+</figure>
+    </div>
+    <h2 class="sous-titre-section">From the project</h2>
+    <ul class="documents" data-anime="cascade">
+      <li><button type="button" class="document" data-visionneuse-ouvrir="/assets/images/tt-affiche-960.webp" data-visionneuse-alt="Poster of The Tiny Sailors Show, presented by Tiny Treasures" aria-label="Enlarge: Poster of The Tiny Sailors Show, presented by Tiny Treasures"><figure class="media document-media" style="--cadrage:50% 40%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/tt-affiche-960.webp" srcset="/assets/images/tt-affiche-480.webp 480w, /assets/images/tt-affiche-960.webp 960w" sizes="(max-width: 760px) 44vw, 220px" alt="Poster of The Tiny Sailors Show, presented by Tiny Treasures" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure></button></li><li><button type="button" class="document" data-visionneuse-ouvrir="/assets/images/tt-programme-960.webp" data-visionneuse-alt="Programme of The Tiny Sailors Show" aria-label="Enlarge: Programme of The Tiny Sailors Show"><figure class="media document-media" style="--cadrage:52% 40%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/tt-programme-960.webp" srcset="/assets/images/tt-programme-480.webp 480w, /assets/images/tt-programme-960.webp 960w" sizes="(max-width: 760px) 44vw, 220px" alt="Programme of The Tiny Sailors Show" width="960" height="1280" loading="lazy" decoding="async">
+  </picture>
+</figure></button></li>
+    </ul>
+  </div>
+</section>
+<section class="cas-issue sombre" id="outcome">
+  <div class="conteneur cas-issue-grille">
+    <div>
+      <p class="surtitre"><span class="puce-num">04</span>The outcome</p>
+      <ul class="issue-liste" data-anime="cascade"><li>The curriculum became a core part of Tiny Treasures’ program identity.</li><li>It laid the groundwork for TINY, an EdTech platform developed with the school’s leadership team.</li></ul>
+    </div>
+    <figure class="cas-citation" data-anime="rideau">
+      <blockquote><p>Anna Cley possesses a rare combination of artistic talent and organizational discipline.</p></blockquote>
+      <figcaption><figure class="media cas-citation-photo" style="--cadrage:48% 33%;aspect-ratio:1 / 1">
+  <picture>
+    <img src="/assets/images/temoin-alina-320.webp" srcset="/assets/images/temoin-alina-160.webp 160w, /assets/images/temoin-alina-320.webp 320w" sizes="56px" alt="Alina Nevradakis" width="320" height="320" loading="lazy" decoding="async">
+  </picture>
+</figure><span><strong>Alina Nevradakis</strong> CEO, Tiny Treasures</span></figcaption>
+    </figure>
+  </div>
+</section>
+<section class="cas-capacites" id="capabilities">
+  <div class="conteneur">
+    <p class="surtitre"><span class="puce-num">05</span>Capabilities</p>
+    <ul class="capacites" data-anime="cascade"><li>Artistic Direction &amp; Curriculum Development</li><li>Experiential Learning Design for Early Childhood</li><li>Dramatic Play &amp; Original Role-Play Design</li><li>Music Integration &amp; Education</li><li>Multisensory Experience Design</li><li>Soundscape Design</li></ul>
+    <p class="cas-publics"><a href="/work?public=education" class="etiquette" data-libelle="Our work">Children &amp; Education</a></p>
+  </div>
+</section>
+<section class="cas-suivant" id="next">
+  <a class="conteneur suivant-lien" href="/work/tiny" data-libelle="TINY">
+    <span class="surtitre">Next project</span>
+    <span class="suivant-titre" data-anime="lignes">TINY: Educational ecosystem for parents &amp; caregivers</span>
+    <figure class="media suivant-media" data-fx="zoom" style="--cadrage:50% 47%;aspect-ratio:16 / 9;--cadrage-mobile:50% 47%;background-image:url(data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAUDBP/EACMQAAEEAgIABwAAAAAAAAAAAAEAAgQRAzEFIRITFCIyUWH/xAAXAQEBAQEAAAAAAAAAAAAAAAADAQAE/8QAHxEAAgICAQUAAAAAAAAAAAAAAQIAAwQRITM0QUJx/9oADAMBAAIRAxEAPwDiczP8MjfD7rqtqpC5YQXjG1hDdfhXbIDLqtmgspkKO2McgI6Wq022PEl1YoYKvJM288SpYy5RbK0EUXFOeHktFN+wURMj7nQt2ORw2pQnkg4qNdpyBPoh2iJa+lByu4PyRtZMAGiiIofELH9p/9k=);background-size:cover;background-position:50% 47%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/tiny-ecrans-mobile-640.webp 640w, /assets/images/tiny-ecrans-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 40vw">
+    <img src="/assets/images/tiny-ecrans-1280.webp" srcset="/assets/images/tiny-ecrans-640.webp 640w, /assets/images/tiny-ecrans-960.webp 960w, /assets/images/tiny-ecrans-1280.webp 1280w, /assets/images/tiny-ecrans-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 40vw" alt="" width="1280" height="960" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <span class="lien-fleche" aria-hidden="true">Concept, framework, brand and UX architecture: complete. <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+  </a>
+</section>
+<section class="appel" id="appel" data-effet="rassemblement">
+  <canvas class="appel-canvas" data-poussiere="rassemblement" aria-hidden="true"></canvas>
+  <div class="conteneur appel-contenu">
+    <h2 class="appel-titre" data-anime="lignes">Ready to build what grows your business?</h2>
+    <p class="appel-texte" data-anime>You have a program, an experience or a brand idea you haven’t launched yet, or a sense that your organization needs to change direction. Let’s talk about it.</p>
+    <p class="appel-actions" data-anime>
+      <a class="bouton bouton--grand" href="/contact?projet=tiny-treasures" data-libelle="Contact" data-survol="magnetique" data-cible-poussiere>Let’s talk</a>
+      <span class="appel-email">Or write to <a href="mailto:anna@stardustimmersive.io">anna@stardustimmersive.io</a></span>
+    </p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-clair.png" alt="Stardust Immersive" width="200" height="60" loading="lazy">
+      <p>A creative strategy and learning experience consultancy.</p>
+      <p class="pied-villes">New York | Paris</p>
+    </div>
+    <nav aria-label="Site map">
+      <p class="pied-titre">Site map</p>
+      <ul><li><a href="/" data-libelle="Home">Home</a></li><li><a href="/work" data-libelle="Our work">Our work</a></li><li><a href="/about" data-libelle="About">About</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Contact</p>
+      <ul>
+        <li><a href="mailto:anna@stardustimmersive.io">anna@stardustimmersive.io</a></li>
+        <li><a href="https://www.linkedin.com/company/stardust-immersive" target="_blank" rel="noopener">LinkedIn<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
+        <li><a href="https://www.annacley.com" target="_blank" rel="noopener">Founded by Anna Cley<span class="visuellement-cache"> (opens in a new tab)</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="pied-titre">Legal</p>
+      <ul class="pied-legal">
+        <li>Legal notice: to be completed</li>
+        <li id="confidentialite">Privacy policy: to be completed</li>
+        <li><a href="#haut" data-sans-transition>Back to top</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mock-up: forms are simulated and nothing is sent.</p><p>© 2026 Stardust Immersive LLC</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="mailto:anna@stardustimmersive.io">Email</a>
+  <a class="bouton" href="/contact" data-libelle="Contact">Let’s talk</a>
+</div>
+<dialog class="visionneuse" data-visionneuse data-recouvrement aria-label="Enlarge">
+  <button type="button" class="visionneuse-fermer" data-visionneuse-fermer>Close</button>
+  <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" data-visionneuse-image>
+</dialog>
+</body>
+</html>

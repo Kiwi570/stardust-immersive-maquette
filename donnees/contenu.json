@@ -1,0 +1,32 @@
+{
+ "piliers": [
+  { "id": "advise", "nom": "Advise", "texte": "We help organizations clarify opportunities, understand their audiences, shape ideas and make informed decisions about what to build.", "services": ["Creative Strategy", "Program Strategy", "Audience & Market Insights", "Business Development", "Innovation Consulting"] },
+  { "id": "design", "nom": "Design", "texte": "We turn strategy into programs and experiences built around the people who will engage with them.", "services": ["Educational Programs", "Learning Experiences", "Corporate Programs", "Community Experiences & Events", "Multisensory Design & Storytelling", "Branding"] },
+  { "id": "implement", "nom": "Implement & Measure", "texte": "We take ideas past the concept stage: we support execution, coordinate delivery and use data to assess performance and guide next steps.", "services": ["Implementation Oversight", "Program Management", "Data & Analytics", "Impact Evaluation", "Continuous Improvement"] }
+ ],
+ "etapes": [
+  { "num": "01", "nom": "Discovery", "texte": "Understand the objective, the audience, the context and the opportunity.", "forme": "nuage" },
+  { "num": "02", "nom": "Storytelling", "texte": "Identify the core idea and build a narrative that gives the experience meaning and coherence.", "forme": "ligne" },
+  { "num": "03", "nom": "Design", "texte": "Translate strategy into a structured program or experience, combining learning principles, creativity, multisensory design and business thinking.", "forme": "figure" },
+  { "num": "04", "nom": "Implementation", "texte": "Support the move from concept to reality, keeping the vision intact while adapting to practical constraints.", "forme": "structure" },
+  { "num": "05", "nom": "Measure & Evolve", "texte": "Use data, observation and feedback to assess engagement and impact, find improvements and inform next steps.", "forme": "pulsation" }
+ ],
+ "science": [
+  { "nom": "Executive Function & Working Memory", "texte": "Building programs that stick.", "glyphe": "memoire" },
+  { "nom": "Narrative Transportation", "texte": "Using story to get past resistance and drive lasting change.", "glyphe": "recit" },
+  { "nom": "Sensory Integration & Gamification", "texte": "Creating engagement that goes beyond slides and decks.", "glyphe": "sens" },
+  { "nom": "Enriched Environments & Ecological Design", "texte": "Creating the conditions in which transformation can happen.", "glyphe": "milieu" }
+ ],
+ "capacites": ["Curiosity.", "Creativity.", "Adaptability.", "Communication.", "Critical thinking.", "Empathy.", "Confidence.", "Human connection."],
+ "ingredients": ["Strategy", "Program architecture", "Business thinking", "Multisensory design", "Storytelling", "Implementation", "Data-informed evaluation"],
+ "logos": [
+  { "nom": "French-American Chamber of Commerce New York", "image": "facc" },
+  { "nom": "Scrpt", "image": "scrpt" },
+  { "nom": "LEAP", "image": "leap" },
+  { "nom": "Tiny Treasures", "image": "tiny-treasures" },
+  { "nom": "Thrive with Gaia", "image": "gaia" },
+  { "nom": "NYSTA", "image": "nysta" },
+  { "nom": "New York Fashion Week", "image": "nyfw" },
+  { "nom": "IoE", "image": "ioe" }
+ ]
+}
